@@ -9,6 +9,10 @@ EuroLens can use? (CRUX_SOURCE_CHECK_TASK.md, Part B.)
     python crux_check.py --trial-budget 0.50  USD cap for the trial (default 0.50)
     python crux_check.py --gdelt-hours 72     a longer GDELT window (default 24)
 
+Use --gdelt-hours 72 for real runs: on 17 Dec 2026 the 24-hour window missed more than 5 of the brief's
+test outlets (the brief's fallback). Run again a day or two later to judge "too few" outlets: the trial
+pools each feed's headlines across runs.
+
 Run it locally, not in Actions: Google News answers the Actions runner with HTTP 429. Besides
 requirements.txt it needs `pip install openpyxl tldextract` (5.3 or later), in a local venv only,
 never in the live collector. The trial uses score.py's production prompt and needs OPENROUTER_API_KEY;
@@ -26,14 +30,17 @@ without the key it is skipped and the report says so.
    section feeds first), else a Google News site: search. A route passes with 5 or more dated items,
    the newest under 48 hours old, and 5 or more items a day.
 5. Is it relevant: up to 60 of the newest headlines per passing feed, scored with the production
-   prompt, beside one feed EuroLens already holds per country as a yardstick. Five sample headlines
-   per outlet are translated into English.
+   prompt, beside one feed EuroLens already holds per country as a yardstick. Headlines scored in
+   the last 30 days (exports/crux_trial.jsonl) are pooled and not scored again, so a feed showing 20
+   items at a time reaches the 30-headline minimum over two runs. Five sample headlines per outlet are
+   translated into English.
 6. The shortlist: recommended outlets only, at most 5 per country, 40 in all, 10 Google routes.
 
-Writes only exports/crux_check_<YYYYMM>_<time>.md and .xlsx, exports/crux_candidates_<time>.yaml and
-the CrUX files in .crux_cache/. Never writes sources.yaml, archive/, scores/ or runs/, and popularity
-never touches a relevance or significance score. CrUX data: Chrome UX Report (CC BY-SA 4.0), through
-github.com/InternetHealthReport/crux-top-lists-country; internal use only for now.
+Writes only exports/crux_check_<YYYYMM>_<time>.md and .xlsx, exports/crux_candidates_<time>.yaml,
+exports/crux_trial.jsonl (appended) and the CrUX files in .crux_cache/. Never writes sources.yaml,
+archive/, scores/ or runs/, and popularity never touches a relevance or significance score. CrUX data:
+Chrome UX Report (CC BY-SA 4.0), through github.com/InternetHealthReport/crux-top-lists-country;
+internal use only for now.
 """
 import argparse
 import csv
@@ -80,6 +87,8 @@ MIN_SCORED = 30
 SHORT_PER_COUNTRY, SHORT_MAX, SHORT_GOOGLE = 5, 40, 10
 WEAKEST = ["HR", "DK", "LU", "MT", "HU", "CY", "SK"]   # filled first, in this order
 GLOSS_BUDGET = 0.10       # USD for the sample headlines' English translations
+TRIAL_LOG = EXPORTS / "crux_trial.jsonl"   # every run's scored headlines, pooled by the next runs
+POOL_DAYS = 30
 SCORE_COST = 0.000018     # USD a headline with the production prompt (brief, section 5)
 GOOGLE_PAUSE = 2          # seconds between Google News requests (it answers bursts with HTTP 429)
 LOCAL_SEARCH = "https://news.google.com/rss/search?q={q}&hl={hl}&gl={gl}&ceid={gl}:{hl}"
@@ -447,12 +456,86 @@ def run_trial(jobs, budget):
     return meter
 
 
+def load_pool(now):
+    """{feed URL: {id: (title, relevance)}}: headlines earlier runs scored with this prompt, last 30 days."""
+    pool = defaultdict(dict)
+    if TRIAL_LOG.exists():
+        cutoff = iso(now - timedelta(days=POOL_DAYS))
+        with TRIAL_LOG.open(encoding="utf-8") as f:
+            for line in f:
+                x = json.loads(line)
+                if x["prompt"] == PROMPT_VERSION and x["scored_at"] >= cutoff:
+                    pool[x["feed_url"]][x["id"]] = (x["title"], x["relevance"])
+    return pool
+
+
+def to_score(records, carried):
+    """The records no earlier run scored.
+
+    >>> [r["id"] for r in to_score([{"id": "a"}, {"id": "b"}], {"a": ("Old", 7)})]
+    ['b']
+    """
+    return [r for r in records if r["id"] not in carried]
+
+
+def pooled(carried, records, scores):
+    """{id: (title, relevance)}: earlier runs' scored headlines plus this run's (unscored ones left out).
+
+    >>> pooled({"a": ("Old", 7)}, [{"id": "b", "title": "New"}, {"id": "c", "title": "Unscored"}], {"b": 3})
+    {'a': ('Old', 7), 'b': ('New', 3)}
+    """
+    out = dict(carried)
+    out.update({r["id"]: (r["title"], scores[r["id"]]) for r in records if r["id"] in scores})
+    return out
+
+
+def log_scores(jobs, now):
+    """Append this run's new scores to exports/crux_trial.jsonl, the pool the next run reads."""
+    lines = [{"feed_url": j["feed_url"], "id": r["id"], "title": r["title"], "relevance": j["scores"][r["id"]],
+              "prompt": PROMPT_VERSION, "model": MODEL, "scored_at": iso(now)}
+             for j in jobs for r in j["records"] if r["id"] in j["scores"]]
+    EXPORTS.mkdir(exist_ok=True)
+    with TRIAL_LOG.open("a", encoding="utf-8") as f:
+        f.writelines(json.dumps(l, ensure_ascii=False) + "\n" for l in lines)
+    return len(lines)
+
+
 def trial_result(job):
-    scored = [(r, job["scores"][r["id"]]) for r in job["records"] if r["id"] in job["scores"]]
-    relevant = sum(1 for _, s in scored if s >= RELEVANT_MIN)
+    scored = pooled(job["carried"], job["records"], job["scores"])
+    relevant = sum(1 for _, s in scored.values() if s >= RELEVANT_MIN)
     job["scored"], job["share"] = len(scored), (relevant / len(scored) if scored else None)
     job["verdict"] = verdict(relevant, len(scored)) if scored else "not scored (budget)"
-    job["samples"] = spread(sorted(scored, key=lambda x: -x[1]))
+    job["samples"] = spread(sorted(scored.items(), key=lambda kv: -kv[1][1]))
+
+
+def trial(outlets, yardsticks, budget, now):
+    """Step 5 for outlets that passed step 4 and for yardstick jobs, each with "feed_url" and "records"
+    (as fetch_feed returns them). Pools with earlier runs, scores only new headlines (weakest countries
+    first), logs them, and sets scored, share, verdict, samples, relevant_per_day and english. Returns
+    the report's trial line."""
+    pool = load_pool(now)
+    order = {cc: i for i, cc in enumerate(WEAKEST)}
+    outlets = sorted(outlets, key=lambda o: (order.get(o["country"], len(WEAKEST)), -o["articles"]))
+    jobs = outlets + yardsticks
+    for job in jobs:
+        job["carried"] = pool.get(job["feed_url"], {})
+        job["records"] = to_score(newest(job["records"]), job["carried"])
+    meter = run_trial(jobs, budget)
+    new = log_scores(jobs, now)
+    for job in jobs:
+        trial_result(job)
+    for o in outlets:
+        o["relevant_per_day"] = round(o["items_per_day"] * o["share"], 1) if o["share"] is not None else None
+    samples = [{"id": i, "title": t} for o in outlets if o["lang"] != "en" for i, (t, _) in o["samples"]]
+    gmeter = Meter(GLOSS_BUDGET)
+    english = gloss(samples, gmeter) if samples else {}
+    for o in outlets:
+        o["english"] = english
+    carried = sum(len(j["carried"]) for j in jobs)
+    return (f"prompt {PROMPT_VERSION}, {MODEL}, {new:,} headlines scored this run and {carried:,} carried over "
+            f"from earlier runs, {len(outlets)} outlets plus {len(yardsticks)} yardsticks, "
+            f"${meter.spent:.3f} of ${budget:.2f}{' (budget reached)' if meter.exhausted() else ''}; "
+            f"English samples ${gmeter.spent:.3f}")
 
 
 # ---------------------------------------------------------------- step 6: shortlist
@@ -483,8 +566,7 @@ def pct(x):
 
 
 def sample_text(o, english=False):
-    return "\n".join(f"{s} | {(o['english'].get(r['id'], r['title']) if english else r['title'])}"
-                     for r, s in o.get("samples", []))
+    return "\n".join(f"{s} | {o['english'].get(i, t) if english else t}" for i, (t, s) in o.get("samples", []))
 
 
 def write_outputs(ctx):
@@ -553,11 +635,11 @@ def write_outputs(ctx):
     gdelt_gal.add_sheet(wb, "Missing", [
         "country", "domain", "outlet name", "CrUX band", "status", "items in 30 days", "days seen",
         "GDELT articles", "route", "feed URL", "items a day", "has descriptions", "newest item",
-        "relevant share", "relevant headlines a day", "verdict", "note", "sample headlines (score)",
+        "relevant share", "headlines scored", "relevant headlines a day", "verdict", "note", "sample headlines (score)",
         "sample headlines in English"], [
         [o["country"], o["domain"], o["name"], band_text(o["band"]), o["status"], o["items"], o["days"],
          o["articles"], o.get("route"), o.get("feed_url"), o.get("items_per_day"), o.get("has_descriptions"),
-         o.get("newest"), o.get("share"), o.get("relevant_per_day"), o.get("verdict"),
+         o.get("newest"), o.get("share"), o.get("scored"), o.get("relevant_per_day"), o.get("verdict"),
          "; ".join(x for x in (o.get("note"), o.get("reason")) if x) or None,
          sample_text(o) or None, sample_text(o, english=True) or None] for o in outs])
     gdelt_gal.add_sheet(wb, "Held", ["country", "domain", "CrUX band in home country", "status", "items",
@@ -709,25 +791,9 @@ def main():
     else:
         for y in yardsticks.values():
             recs, _ = fetch_feed(feeds[y["feed_id"]], iso(now))
-            y["records"] = newest(recs)
-        for o in passing:
-            o["records"] = newest(o["records"])
-        order = {cc: i for i, cc in enumerate(WEAKEST)}
-        jobs = sorted(passing, key=lambda o: (order.get(o["country"], len(WEAKEST)), -o["articles"]))
-        meter = run_trial(jobs + list(yardsticks.values()), a.trial_budget)
+            y.update(feed_url=feeds[y["feed_id"]]["url"], records=recs)
+        trial_note = trial(passing, list(yardsticks.values()), a.trial_budget, now)
         trial_ran = True
-        for job in jobs + list(yardsticks.values()):
-            trial_result(job)
-        for o in passing:
-            o["relevant_per_day"] = round(o["items_per_day"] * o["share"], 1) if o["share"] is not None else None
-        samples = [r for o in passing for r, _ in o["samples"] if o["lang"] != "en"]
-        gmeter = Meter(GLOSS_BUDGET)
-        english = gloss([{"id": r["id"], "title": r["title"]} for r in samples], gmeter) if samples else {}
-        for o in passing:
-            o["english"] = english
-        trial_note = (f"prompt {PROMPT_VERSION}, {MODEL}, {sum(j['scored'] for j in jobs):,} headlines from "
-                      f"{len(jobs)} outlets plus {len(yardsticks)} yardsticks, ${meter.spent:.3f} of ${a.trial_budget:.2f}"
-                      f"{' (budget reached)' if meter.exhausted() else ''}; English samples ${gmeter.spent:.3f}")
     for o in missing:
         if o["route"] == "not collectable":
             o["verdict"] = "not collectable"
