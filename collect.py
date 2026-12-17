@@ -85,6 +85,40 @@ def unwrap_google(url):
     return url
 
 
+def host_of(url):
+    """Lowercase host without a leading 'www.' or a port. None when there is no usable name: no
+    host, an IP address or a bare name such as localhost (the EEA's feeds link to its internal servers).
+
+    >>> host_of("https://WWW.LeMonde.fr/a?b=1"), host_of("https://wiadomosci.onet.pl/x")
+    ('lemonde.fr', 'wiadomosci.onet.pl')
+    >>> host_of("https://www.example.com:8443/a"), host_of("https://www.timesofmalta.com")
+    ('example.com', 'timesofmalta.com')
+    >>> host_of(""), host_of(None), host_of("http://localhost:3000/a"), host_of("http://10.140.186.162/a")
+    (None, None, None, None)
+    """
+    host = urlsplit(url or "").hostname
+    if not host or "." not in host or host.replace(".", "").isdigit():
+        return None
+    return host[4:] if host.startswith("www.") else host
+
+
+def source_domain(entry, link, via_google):
+    """The publisher's domain for one item. Google News links are news.google.com redirects, so its
+    items use the <source url="..."> Google gives (feedparser: source.href); other feeds use the link.
+
+    >>> source_domain({"source": {"title": "SeeNews", "href": "https://seenews.com"}},
+    ...               "https://news.google.com/rss/articles/x", True)
+    'seenews.com'
+    >>> source_domain({}, "https://news.google.com/rss/articles/x", True) is None
+    True
+    >>> source_domain({}, "https://vijesti.hrt.hr/a/1", False)
+    'vijesti.hrt.hr'
+    """
+    if via_google:
+        return host_of((entry.get("source") or {}).get("href"))
+    return host_of(link)
+
+
 def strip_html(text):
     """Strip tags and entities, collapse whitespace.
 
@@ -212,6 +246,7 @@ def fetch_feed(feed, fetched_at):
             "fetched_at": fetched_at,
             "feed_id": feed["id"],
             "source_name": source_name,
+            "source_domain": source_domain(e, link, "news.google.com" in feed["url"]),
             "source_country_raw": feed.get("country"),
             "tier": feed.get("tier"),
             "lang": feed.get("lang"),
