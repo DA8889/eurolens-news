@@ -40,6 +40,16 @@ def to_canonical(code):
     return upper if upper in NAMES else None
 
 
+def crux_code(code):
+    """The CrUX country file's code for one of the 28: lowercase ISO, so Greece is gr. The other way
+    is to_canonical("gr").
+
+    >>> crux_code("EL"), crux_code("GB"), crux_code("HR")
+    ('gr', 'gb', 'hr')
+    """
+    return "gr" if code == "EL" else code.lower()
+
+
 def pair_key(code_a, code_b):
     """Alphabetical pair key: the same pair is never stored twice.
 

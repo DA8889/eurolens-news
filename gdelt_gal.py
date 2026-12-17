@@ -62,6 +62,7 @@ KNOWN_OUTLETS = {
     "irishtimes.com": "IE", "cyprus-mail.com": "CY", "timesofmalta.com": "MT",
     "lovinmalta.com": "MT", "novinite.com": "BG", "sofiaglobe.com": "BG",
     "romania-insider.com": "RO", "notesfrompoland.com": "PL", "brusselstimes.com": "BE",
+    "philenews.com": "CY", "sigmalive.com": "CY",
 }
 
 log = logging.getLogger("gdelt_gal")

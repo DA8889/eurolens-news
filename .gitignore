@@ -13,3 +13,5 @@ logs/
 .events_cache/
 site/story/
 site/pairs/
+# crux_check.py: downloaded CrUX country files
+.crux_cache/
