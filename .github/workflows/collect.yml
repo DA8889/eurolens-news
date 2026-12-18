@@ -24,10 +24,13 @@ jobs:
       HEALTHCHECK_URL: ${{ secrets.HEALTHCHECK_URL }}   # healthchecks.io emails if pings stop
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy_retry.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
         with:
+          # main as it is when the job starts. Without it, a run queued behind another checks out
+          # the commit from when it was queued, misses that run's push and conflicts on rebase.
+          ref: main
           fetch-depth: 1
 
       - uses: actions/setup-python@v5
@@ -112,7 +115,18 @@ jobs:
         with:
           path: site
 
+      # GitHub sometimes reports "0 artifacts" just after the upload, or "Deployment failed, try
+      # again later": try once more after a minute. Only a second failure fails the run.
       - id: deploy
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      - name: Wait before retrying the Pages deploy
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 60
+
+      - id: deploy_retry
+        if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v4
 
       - name: Ping healthchecks.io
