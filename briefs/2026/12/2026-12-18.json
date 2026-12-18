@@ -1,0 +1,1598 @@
+{
+ "date": "2026-12-18",
+ "made_at": "2026-12-18T17:43:47Z",
+ "window_hours": 24,
+ "model": "anthropic/claude-sonnet-5.5",
+ "prompt": "daily_brief_v1",
+ "checker": "anthropic/claude-haiku-5.5",
+ "check_prompt": "summary_check_v1",
+ "bottom_line": [
+  {
+   "text": "The EU opened the last two negotiating clusters, or groups of topics, in accession talks with Ukraine and Moldova on 18 December.",
+   "sources": [
+    "L33"
+   ]
+  },
+  {
+   "text": "A Moscow-installed official said Ukraine attacked the bridge linking Crimea to Russia again, and traffic on it was suspended.",
+   "sources": [
+    "L25",
+    "L30"
+   ]
+  },
+  {
+   "text": "The European Central Bank raised its key interest rate to 2.75% on 17 December.",
+   "sources": [
+    "L53"
+   ]
+  },
+  {
+   "text": "Twelve of Germany's 16 states backed a working group to examine whether the far-right AfD could be banned.",
+   "sources": [
+    "L78"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "candidate": "K3",
+   "title": "EU opens last negotiating clusters for Ukraine and Moldova",
+   "bottom_line": [
+    {
+     "text": "On 18 December the EU opened the last two negotiating clusters with Ukraine and Moldova, at intergovernmental accession conferences.",
+     "sources": [
+      "L33"
+     ]
+    },
+    {
+     "text": "Europa Press wrote that both countries have now opened all negotiation chapters.",
+     "sources": [
+      "L34"
+     ]
+    }
+   ],
+   "details": [
+    {
+     "text": "The two clusters cover EU environment, energy and transport policy, plus agriculture and cohesion, RTV SLO reported.",
+     "sources": [
+      "L33"
+     ]
+    },
+    {
+     "text": "Hungarian outlet ORIGO wrote that Péter Magyar broke another promise by lifting the Hungarian veto.",
+     "sources": [
+      "L41"
+     ]
+    }
+   ],
+   "background": [
+    {
+     "text": "EU leaders agreed on 17 December to open the last two topics by the end of the year, BNT reported.",
+     "sources": [
+      "E8"
+     ]
+    },
+    {
+     "text": "BNT also reported that Bulgaria backs Ukraine's membership but wants additional guarantees.",
+     "sources": [
+      "E8"
+     ]
+    }
+   ],
+   "why_it_matters": [
+    {
+     "text": "Accession talks with Ukraine and Moldova now cover every negotiating area, according to Europa Press.",
+     "sources": [
+      "L34"
+     ]
+    },
+    {
+     "text": "WP Wiadomości reported that EU states were unanimous on the negotiations.",
+     "sources": [
+      "E7"
+     ]
+    }
+   ],
+   "next": [],
+   "open": {
+    "text": "It is not clear what extra guarantees Bulgaria wants.",
+    "sources": [
+     "E8"
+    ]
+   },
+   "visual": null,
+   "storyline": "ee5b1e7a1f92384433a382164f4b956195556c88",
+   "event": null
+  },
+  {
+   "candidate": "K2",
+   "title": "Ukraine attacks Crimean bridge again; traffic halted",
+   "bottom_line": [
+    {
+     "text": "A Moscow-installed official said Ukraine attacked the bridge linking Crimea to Russia on 18 December, and traffic on it was suspended.",
+     "sources": [
+      "L25",
+      "L30"
+     ]
+    },
+    {
+     "text": "The BBC reported that the extent of the damage is unclear.",
+     "sources": [
+      "L25"
+     ]
+    }
+   ],
+   "details": [
+    {
+     "text": "Sergei Aksyonov, the Moscow-installed head of Crimea, said the enemy had attacked the bridge again and that traffic had stopped.",
+     "sources": [
+      "L20"
+     ]
+    },
+    {
+     "text": "ERT said the attack followed similar strikes in the previous month.",
+     "sources": [
+      "L17"
+     ]
+    },
+    {
+     "text": "HRT reported that the bridge's central arch was reportedly hit by six missiles.",
+     "sources": [
+      "L27"
+     ]
+    },
+    {
+     "text": "bankingnews.gr quoted a Russian general who said the strike may have been organised from several directions, using aerial drones and uncrewed sea vessels.",
+     "sources": [
+      "L19"
+     ]
+    }
+   ],
+   "background": [],
+   "why_it_matters": [
+    {
+     "text": "Deutsche Welle calls the bridge a key supply road between Russia and the peninsula.",
+     "sources": [
+      "L18"
+     ]
+    },
+    {
+     "text": "Tagesschau reported that the Russian army moves military equipment across it.",
+     "sources": [
+      "L22"
+     ]
+    }
+   ],
+   "next": [],
+   "open": {
+    "text": "Reports of six missiles and of sea drones are unconfirmed.",
+    "sources": [
+     "L27",
+     "L19"
+    ]
+   },
+   "visual": null,
+   "storyline": "dcef848ae1653e35b334b107e8ba74afbbe6a735",
+   "event": null
+  },
+  {
+   "candidate": "K4",
+   "title": "European Central Bank raises key rate to 2.75%",
+   "bottom_line": [
+    {
+     "text": "The European Central Bank raised its key interest rate by a quarter of a percentage point to 2.75% on 17 December.",
+     "sources": [
+      "L48",
+      "L53"
+     ]
+    },
+    {
+     "text": "RTVE reported that this takes borrowing costs to their highest level in almost two years.",
+     "sources": [
+      "L52"
+     ]
+    }
+   ],
+   "details": [
+    {
+     "text": "Sveriges Radio reported that the bank gave as its reason a need to limit the effect of higher energy prices on broader inflation.",
+     "sources": [
+      "E9"
+     ]
+    },
+    {
+     "text": "ANSA quoted Lagarde as saying inflation would be higher and last longer, and reported that the bank made no commitment about the future.",
+     "sources": [
+      "L54"
+     ]
+    },
+    {
+     "text": "Les Echos wrote that the bank surprised by anticipating persistent inflation.",
+     "sources": [
+      "L55"
+     ]
+    }
+   ],
+   "background": [
+    {
+     "text": "It is the third rise this year, according to Sveriges Radio.",
+     "sources": [
+      "E9"
+     ]
+    },
+    {
+     "text": "AP linked the inflation to the war in Iran.",
+     "sources": [
+      "E12"
+     ]
+    },
+    {
+     "text": "DR reported that Denmark's central bank followed the ECB and raised its rate.",
+     "sources": [
+      "E11"
+     ]
+    }
+   ],
+   "why_it_matters": [
+    {
+     "text": "Outlets in Italy and Greece looked at what the rise means for mortgage and loan payments.",
+     "sources": [
+      "L48",
+      "L47"
+     ]
+    }
+   ],
+   "next": [],
+   "open": {
+    "text": "ANSA says the bank made no commitment on future moves, while analysts quoted by swissinfo expect rates to reach 3% by March 2027.",
+    "sources": [
+     "L54",
+     "L46"
+    ]
+   },
+   "visual": null,
+   "storyline": "a04d1406f0613eefb19ecd65e28a179dedc589d0",
+   "event": null
+  },
+  {
+   "candidate": "K7",
+   "title": "German states back working group to examine AfD ban",
+   "bottom_line": [
+    {
+     "text": "On 18 December twelve of Germany's 16 states in the Federal Council backed a federal-state working group to examine whether a ban on the AfD would be possible.",
+     "sources": [
+      "L77",
+      "L78"
+     ]
+    },
+    {
+     "text": "It is a review, not an application to ban the party.",
+     "sources": [
+      "L83",
+      "L89"
+     ]
+    }
+   ],
+   "details": [
+    {
+     "text": "The proposal came from the state of Hamburg and won a broad majority, NOS reported.",
+     "sources": [
+      "L84"
+     ]
+    },
+    {
+     "text": "Several speakers stressed that the review is open-ended, according to dpa via Tageblatt.",
+     "sources": [
+      "L82"
+     ]
+    },
+    {
+     "text": "Federal Interior Minister Dobrindt proposed an independent panel of judges instead, which drew clear criticism, Tagesschau reported.",
+     "sources": [
+      "L86",
+      "L91"
+     ]
+    },
+    {
+     "text": "ZDFheute said exclusion from state party funding is also conceivable.",
+     "sources": [
+      "L81"
+     ]
+    }
+   ],
+   "background": [],
+   "why_it_matters": [
+    {
+     "text": "It bears on how Germany's federal and state governments handle the AfD, which the states describe as a danger to democracy, according to NOS.",
+     "sources": [
+      "L84"
+     ]
+    }
+   ],
+   "next": [],
+   "open": {
+    "text": "Tagesschau says the working group is to assess whether a ban application would have a chance, and the outcome is not yet known.",
+    "sources": [
+     "L89"
+    ]
+   },
+   "visual": null,
+   "storyline": "45f67e3346338f5c4ec23ddc65b37326c35cd852",
+   "event": null
+  },
+  {
+   "candidate": "K5",
+   "title": "Putin orders more military infrastructure near NATO borders",
+   "bottom_line": [
+    {
+     "text": "Putin ordered Russia's defence ministry to prepare military infrastructure for additional troops near the borders of NATO's newest members, LSM reported.",
+     "sources": [
+      "L59"
+     ]
+    },
+    {
+     "text": "Outlets in Slovakia and Lithuania carried the same report.",
+     "sources": [
+      "L57",
+      "L58"
+     ]
+    }
+   ],
+   "details": [
+    {
+     "text": "Gazeta quoted Putin as saying: \"We must deploy appropriate troops.\"",
+     "sources": [
+      "L63"
+     ]
+    },
+    {
+     "text": "STVR wrote that Moscow is reacting to NATO's enlargement with Finland and Sweden.",
+     "sources": [
+      "L56"
+     ]
+    },
+    {
+     "text": "Digi24 reported that Putin ordered garrisons to be prepared.",
+     "sources": [
+      "L60"
+     ]
+    },
+    {
+     "text": "Kaleva reported that the order covers infrastructure near Finland and that work began last year.",
+     "sources": [
+      "L61"
+     ]
+    }
+   ],
+   "background": [],
+   "why_it_matters": [
+    {
+     "text": "It concerns Finland and Sweden, the NATO members STVR names, and Kaleva says the order covers infrastructure near Finland.",
+     "sources": [
+      "L56",
+      "L61"
+     ]
+    }
+   ],
+   "next": [],
+   "open": {
+    "text": "The lines do not say how many troops would be sent or where.",
+    "sources": [
+     "L59"
+    ]
+   },
+   "visual": null,
+   "storyline": "ca7b22092ee26960f0a0c86e5b4569b752f98732",
+   "event": null
+  }
+ ],
+ "also": [
+  {
+   "candidate": "K1",
+   "text": "Russia's defence ministry said it intercepted 341 Ukrainian drones overnight, and Romania's defence ministry said it had thwarted several sabotage attempts coordinated by Russia.",
+   "sources": [
+    "L3",
+    "L14"
+   ],
+   "storyline": "2c7c5f19f567194a5fa16dd76bcd40970293c5b4",
+   "event": null
+  },
+  {
+   "candidate": "K8",
+   "text": "De Telegraaf reported explosions and fierce fires as oil tankers hit mines in the Strait of Hormuz, and SVT linked it to the war between Iran, the US and Israel.",
+   "sources": [
+    "L93",
+    "L94"
+   ],
+   "storyline": null,
+   "event": "b4e7d5f35c71089d73f4083083eae212890fadbb"
+  },
+  {
+   "candidate": "K13",
+   "text": "Orlen closed all its petrol stations in Slovakia after a cyberattack, and Český rozhlas reported they were still shut on 18 December.",
+   "sources": [
+    "L129",
+    "L128"
+   ],
+   "storyline": "7d47b5872dd034b9cc9ddb332c1da5d2e7d57f6c",
+   "event": null
+  },
+  {
+   "candidate": "K12",
+   "text": "Commission President Ursula von der Leyen said the EU will give Serbia €60 million after the Barič factory explosions, and release €225 million in frozen funds in January.",
+   "sources": [
+    "L120",
+    "L127"
+   ],
+   "storyline": "e3b69f3ef8fe8907d5ce110bb6eb0391ba15776b",
+   "event": null
+  },
+  {
+   "candidate": "K14",
+   "text": "Denmark plans to buy French-Italian SAMP/T air defence systems and to produce French missiles, and outlets give the price as about €1 billion or $1.1 billion to $1.2 billion.",
+   "sources": [
+    "L133",
+    "L135",
+    "L136",
+    "L137"
+   ],
+   "storyline": "d1ce1cc534e81d6285e5172e94140a52c702ef89",
+   "event": null
+  },
+  {
+   "candidate": "K11",
+   "text": "ERT reported that UK Prime Minister Andy Burnham appeared determined to abolish the House of Lords and plans to replace it with an elected Senate, after Buckingham Palace commented on the plan.",
+   "sources": [
+    "L111",
+    "L112"
+   ],
+   "storyline": "111109e4097191cf20a448c92cfad7a5decf2976",
+   "event": null
+  },
+  {
+   "candidate": "K6",
+   "text": "CNN, citing US officials, reports military planning for a possible operation in Cuba, and AFP quotes a US official saying some Cuban leaders asked for help leaving.",
+   "sources": [
+    "L64",
+    "L69"
+   ],
+   "storyline": "428f398fd2179ab964050b99cb8c50da2903ffd4",
+   "event": null
+  },
+  {
+   "candidate": "K18",
+   "text": "Former Serbian president Aleksandar Vucic returned as leader of the Serbian Progressive Party, elected unanimously by 3,517 delegates, and promised purges, according to ENIKOS.",
+   "sources": [
+    "L153",
+    "L154"
+   ],
+   "storyline": null,
+   "event": "3b643e98c48ae0791df0cbfdb63a0555a0287a0b"
+  },
+  {
+   "candidate": "K16",
+   "text": "Volvo Cars is selling shares worth more than €340 million in its Ghent plant, giving Geely 75%, and is also selling its Chengdu plant to Geely Auto.",
+   "sources": [
+    "L141",
+    "L144"
+   ],
+   "storyline": "9367bc062d8d4f2687542265495e5f43a1d4ea05",
+   "event": null
+  },
+  {
+   "candidate": "K9",
+   "text": "The US Congress passed a law banning Chinese-linked vehicles for at least 15 years, and China's foreign ministry urged Washington to stop using trade as a political weapon.",
+   "sources": [
+    "L96",
+    "L99"
+   ],
+   "storyline": "62b0e9294001755041db73420dee49e99e471ae8",
+   "event": null
+  },
+  {
+   "candidate": "K17",
+   "text": "An analysis on the government site PensionStat.be shows that nearly 4 in 10 Belgians aged 57 to 59 see their earliest retirement date pushed back, more often women, usually by a few months.",
+   "sources": [
+    "L148"
+   ],
+   "storyline": "9cdc87bdd35994eac5170e1018ce3881d952ba81",
+   "event": null
+  }
+ ],
+ "sources": {
+  "E7": {
+   "kind": "earlier",
+   "candidate": "K3",
+   "id": "532ffc8ee9511114c0f5a78399e7ad633baed2c8",
+   "title": "Negocjacje akcesyjne z Ukrainą i Mołdawią. Państwa UE jednomyślne",
+   "title_en": null,
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaTRyZWxmZWluVVRRdndHMHpRdHlMVnYwdU14SU5fcFFFSmpBNWlHQVJaODZuUG5McGw0amRpOTY0WE1LdDZCZGNaTEgwZWg4bHFoejFyRkpJZXp2TDNxSmlSaWdKSVVibmhoZ19NanBWSG5RR3ZJRE16cXdkeW1oQjZpbU9IakJKQUxGYXJMLU82TVpHUWZlUG1SdEtTZXJwcFRNX29mV2hab2M?oc=5",
+   "outlet": "WP Wiadomości (via Google News)",
+   "country": "PL",
+   "date": "2026-12-17"
+  },
+  "E8": {
+   "kind": "earlier",
+   "candidate": "K3",
+   "id": "38dd4c14a8e3676715ae6413d5241590b150eb31",
+   "title": "България подкрепя членството на Украйна в ЕС, но иска допълнителни гаранции",
+   "title_en": null,
+   "url": "https://bntnews.bg/news/balgariya-podkrepya-chlenstvoto-na-ukraina-v-es-no-iska-dopalnitelni-garancii-1428080news.html",
+   "outlet": "BNT",
+   "country": "BG",
+   "date": "2026-12-17"
+  },
+  "E9": {
+   "kind": "earlier",
+   "candidate": "K4",
+   "id": "bbbabd352bb126b868cbaa1eb548b0c8e5b4ee2d",
+   "title": "ECB höjer styrräntan för tredje gången i år",
+   "title_en": null,
+   "url": "https://www.sverigesradio.se/artikel/9367195",
+   "outlet": "Sveriges Radio (Ekot)",
+   "country": "SE",
+   "date": "2026-12-17"
+  },
+  "E11": {
+   "kind": "earlier",
+   "candidate": "K4",
+   "id": "808dfde1f45f279a8ce290dcbc893df56612bdcd",
+   "title": "Nationalbanken følger ECB og hæver renten",
+   "title_en": null,
+   "url": "https://www.dr.dk/nyheder/seneste/nationalbanken-foelger-ecb-og-haever-renten-3",
+   "outlet": "DR",
+   "country": "DK",
+   "date": "2026-12-17"
+  },
+  "E12": {
+   "kind": "earlier",
+   "candidate": "K4",
+   "id": "dd31b66d9db61f939caa0af261aeb06c97928c85",
+   "title": "El Banco Central Europeo sube tasa de interés para frenar la inflación causada por la guerra en Irán",
+   "title_en": "The European Central Bank raises interest rates to curb inflation caused by the war in Iran",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYzlMYktRTWZ0Qkt1M280RWhIal9Ec0tCczhoTnY0c3ZZUmt5aGFpdVdHTWg4N21lVGNGRWtONjhlWVVERnJzTWczemw3MjRUeXZIaWZxclJIWXAyWkFYNnRhYm5SRnNBSHc2NEhwNWpmaVNyamxuRDh6YzFyMVJkMG9TZU1OMklSamRLM2NlXzZ4X0R2Nm1ZNWNUTEZyQmgzcDY1STlzNDhVbDBkNXZIM09iTQ?oc=5",
+   "outlet": "AP News (via Google News)",
+   "country": "ES",
+   "date": "2026-12-17"
+  },
+  "L3": {
+   "kind": "new",
+   "candidate": "K1",
+   "id": "0e3fdb922b7f4d2faeb5eb4b7728ae5bf85e7d0d",
+   "title": "«341 drones μέσα σε μία νύχτα!» - Μαζική ουκρανική επίθεση στη Ρωσία: Τι συνέβη πάνω από τη Μαύρη Θάλασσα και την Κριμαία;",
+   "title_en": "341 drones in one night! Massive Ukrainian attack on Russia: what happened over the Black Sea and Crimea?",
+   "url": "https://www.bankingnews.gr/diethni/articles/917875/341-drones-mesa-se-mia-nychta-mazike-oukranike-epithese-ste-rosia-ti-synebe-pano-apo-te-maure-thalassa-kai-ten-krimaia",
+   "outlet": "bankingnews.gr",
+   "country": "EL",
+   "date": "2026-12-18"
+  },
+  "L14": {
+   "kind": "new",
+   "candidate": "K1",
+   "id": "ecf763075fba5bed8b8be3160f43d353c0c68e01",
+   "title": "Sabotage attempts coordinated by Russian Federation on Romanian territory (Ministry of National Defence)",
+   "title_en": "Sabotage attempts coordinated by Russia on Romanian territory, says the Ministry of National Defence",
+   "url": "https://www.stiripesurse.ro/sabotage-attempts-coordinated-by-russian-federation-on-romanian-territory-ministry-of-national-defence_3945656",
+   "outlet": "Stiripesurse",
+   "country": "RO",
+   "date": "2026-12-17"
+  },
+  "L17": {
+   "kind": "new",
+   "candidate": "K2",
+   "id": "5def86c664d61227d6ca209cb7c6ac643deb370b",
+   "title": "Ουκρανία: Επιτέθηκε στη σιδηροδρομική γέφυρα του Κερτς που συνδέει την προσαρτημένη Κριμαία με τη Ρωσία",
+   "title_en": "Ukraine attacked the Kerch railway bridge connecting annexed Crimea to Russia",
+   "url": "https://www.ertnews.gr/roi-idiseon/oukrania-epitethike-sti-sidirodromiki-gefyra-tou-kerts-pou-syndeei-tin-prosartimeni-krimaia-me-ti-rosia/",
+   "outlet": "ERT (ertnews)",
+   "country": "EL",
+   "date": "2026-12-18"
+  },
+  "L18": {
+   "kind": "new",
+   "candidate": "K2",
+   "id": "0fd02264ebcda3854f85187d8fca450d9b067677",
+   "title": "Ukraine reportedly strikes Kerch Bridge linking Crimea with Russia",
+   "title_en": null,
+   "url": "https://www.dw.com/en/ukraine-reportedly-strikes-kerch-bridge-linking-crimea-with-russia/a-80261172?maca=en-rss-en-all-1573-rdf",
+   "outlet": "Deutsche Welle (EN, all)",
+   "country": "DE",
+   "date": "2026-12-18"
+  },
+  "L19": {
+   "kind": "new",
+   "candidate": "K2",
+   "id": "9e2b371e03618449ebdabc6f7fb49e9b5abe2258",
+   "title": "Ασυνήθιστη η επίθεση των Ουκρανών στη Γέφυρα της Κριμαίας - Τι αποκαλύπτει Ρώσος στρατηγός",
+   "title_en": "Unusual Ukrainian attack on the Crimea Bridge: what a Russian general reveals",
+   "url": "https://www.bankingnews.gr/diethni/articles/917907/asynethiste-e-epithese-ton-oukranon-ste-gephyra-tes-krimaias-ti-apokalyptei-rosos-strategos",
+   "outlet": "bankingnews.gr",
+   "country": "EL",
+   "date": "2026-12-18"
+  },
+  "L20": {
+   "kind": "new",
+   "candidate": "K2",
+   "id": "85fb4d6102cae366ad2bdd1019be60af3f804fa6",
+   "title": "Украйна отново атакува Кримския мост",
+   "title_en": "Ukraine attacks the Crimean Bridge again",
+   "url": "https://fakti.bg/world/1112610-ukraina-otnovo-atakuva-krimskia-most",
+   "outlet": "Fakti.bg",
+   "country": "BG",
+   "date": "2026-12-18"
+  },
+  "L22": {
+   "kind": "new",
+   "candidate": "K2",
+   "id": "3098579bc6a5f8592c95132a96e69c056383898b",
+   "title": "Krim-Brücke: Ukraine greift offenbar erneut an",
+   "title_en": "Crimean Bridge: Ukraine reportedly attacks again.",
+   "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krimbruecke-104.html",
+   "outlet": "ARD Tagesschau",
+   "country": "DE",
+   "date": "2026-12-18"
+  },
+  "L25": {
+   "kind": "new",
+   "candidate": "K2",
+   "id": "a23ede57b57acccdde57024e729a655584a5154a",
+   "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+   "title_en": null,
+   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+   "outlet": "BBC News",
+   "country": "GB",
+   "date": "2026-12-18"
+  },
+  "L27": {
+   "kind": "new",
+   "candidate": "K2",
+   "id": "99d34d83178ab8330494a23b0a591dca8e8c5eb1",
+   "title": "Ukrajinske snage ponovno napale Krimski most",
+   "title_en": "Ukrainian forces attacked the Crimean bridge again",
+   "url": "https://vijesti.hrt.hr/svijet/ukrajinske-snage-ponovno-napale-krimski-most-13067424",
+   "outlet": "HRT vijesti",
+   "country": "HR",
+   "date": "2026-12-18"
+  },
+  "L30": {
+   "kind": "new",
+   "candidate": "K2",
+   "id": "add6f837064e3bd9cad4f73860965891aad3a51f",
+   "title": "Ukraine attacks Russia’s bridge to Crimea, Moscow-installed official says",
+   "title_en": null,
+   "url": "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says",
+   "outlet": "France 24 (EN)",
+   "country": "FR",
+   "date": "2026-12-18"
+  },
+  "L33": {
+   "kind": "new",
+   "candidate": "K3",
+   "id": "4f3834abef51f46c679eb50319038a75e7b4c07e",
+   "title": "Ukrajina in Moldavija v okviru pristopnih pogajanj k EU-ju odprla še preostala pogajalska sklopa",
+   "title_en": "Ukraine and Moldova open the last two negotiation clusters in their EU accession talks.",
+   "url": "https://www.rtvslo.si/evropska-unija/ukrajina-in-moldavija-v-okviru-pristopnih-pogajanj-k-eu-ju-odprla-se-preostala-pogajalska-sklopa/803708",
+   "outlet": "RTV SLO (MMC)",
+   "country": "SI",
+   "date": "2026-12-18"
+  },
+  "L34": {
+   "kind": "new",
+   "candidate": "K3",
+   "id": "28ad188a4fd8d3c5a6e66ee4d1f02ea7199e2ce1",
+   "title": "Ucrania y Moldavia despejan su camino a la adhesión a la UE abriendo todos los capítulos de negociación",
+   "title_en": "Ukraine and Moldova clear their path to EU accession by opening all negotiation chapters",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOYXhHRFdVUEVRWDNQNjdTR0g5TnpDcFhueWtyOUV1Zm1SZnRyUDY3TllJZHk1czhtd0lXdEFOa1lXdTJNeGVlSndSYjVGTlVsbG5iWkdTVFFfRzhWSjRHVWlrZE5GUUZZbU52NUgtcTl0ODlyaUgyRnIzelQxQlZ4MWdEU2I2c25NRUFBMjFlV0JwTXl5Vm1ILUcxVURKMEU2LUR2X0VCX2pWRnR3MVhlUXVJLUh4MFpBQmI4U1NlSm5UeGc3ZEdsV3NzdWdOTm5vcVRNV3JZMkc3X3EzYzd1dWtIbEo?oc=5",
+   "outlet": "Europa Press (via Google News)",
+   "country": "ES",
+   "date": "2026-12-18"
+  },
+  "L41": {
+   "kind": "new",
+   "candidate": "K3",
+   "id": "c4bba108d42be47f711ed9ce5297d1fac27c2c8a",
+   "title": "Ukrán EU-csatlakozás: A magyar vétó feloldásával újabb ígéretét szegte meg Magyar Péter",
+   "title_en": "Ukraine's EU accession: by lifting the Hungarian veto, Péter Magyar broke another promise.",
+   "url": "https://www.origo.hu/belpol/2026/12/magyar-peter-ukran-eu-csatlakozas-igeret",
+   "outlet": "ORIGO",
+   "country": "HU",
+   "date": "2026-12-18"
+  },
+  "L46": {
+   "kind": "new",
+   "candidate": "K4",
+   "id": "781c47a225395c5a891c1b400ed87876c639cb48",
+   "title": "Los analistas prevén que el BCE subirá los tipos hasta el 3 % en marzo de 2027",
+   "title_en": "Analysts expect the ECB to raise interest rates to 3% by March 2027",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWUhEZGQtQk1zdFpTUjRBRFYwbEJUaVdoSG45ZUFHdzVRaEtzR2Y3STh4SEVMSk1jQW5TNTE5cGR1TVVkOFp3U3dDQUcxajlNeFl2RXpvNWk3aVJvNnJkT1AtSU9rQmY5a1RiZjZrTWpsV0YzMWszUDlxcnZhYnQwYkxLWFZsTXduTDVNQXdQNEZrT04yVDMxZzY5UkRJWGpvVm1WVERpeHJsVDJKQmwxeE5JbUtaLXdfNF8xWW5QWVhpU2JrM25F?oc=5",
+   "outlet": "SWI swissinfo.ch (via Google News)",
+   "country": "ES",
+   "date": "2026-12-18"
+  },
+  "L47": {
+   "kind": "new",
+   "candidate": "K4",
+   "id": "c7754df6043bdca4d9efee9eec97470d12d40d4a",
+   "title": "Πόσο θα ακριβήνουν τα κυμαινόμενα στεγαστικά δάνεια με τη νέα αύξηση των επιτοκίων της ΕΚΤ",
+   "title_en": "How much variable-rate mortgages will cost after the ECB's new interest rate increase",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeHhyUDRXQTZ0Smw3RE9KLWJlbnBCeDE5M3dWak45WHVieUtFdHRiRnZfUDRCSG1OaVBDNGFNSVpjcVNMSVVTVl8xckNVVE1IYzR1WmpCRzM3WTVoOXBwUU1aZHVDRnNHdjdOS2I4Mlh6MGVDWDlia1JESnNZZHE1REFTNUtvUmN0TTFzZmZjcVZLaGxUSkN4dkxhbVZ4X3ZWWUdWS2ZlTUxNNExDbXRieko5b2lqbnU2V2RId04tQlFWZzZxOUhod0pzaHZNTmYzV3FmS0kzVGs4Zw?oc=5",
+   "outlet": "η ναυτεμπορικη (via Google News)",
+   "country": "EL",
+   "date": "2026-12-18"
+  },
+  "L48": {
+   "kind": "new",
+   "candidate": "K4",
+   "id": "ce312136ba22d0d58d8ea429b63fe6ddcb17b254",
+   "title": "La Bce alza i tassi di un quarto di punto: gli effetti sulle rate di mutui e prestiti",
+   "title_en": "The ECB raises interest rates by a quarter point: effects on mortgage and loan payments",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPazRFemxzRVRJYjFIdDdyWTE4SWhsMld2QWxTcnlpVWlNcGJQY2VjZkxzUGtsM2M3X0tDTGxBeTk0VktmeHZnTENnMzJNS3hObDFKWnFlNEhfMDNnTVNaV2JqQ0NnUFB5MDdLZUsyMXJGVDlFN3lNVnhVbFE4WVRpdVJZOGpPUV83TExBVm5QOEotcjFRdFZORXdB0gGfAUFVX3lxTE5VYktxaWRVaGdKM0NnRjlyQkxpT3ZDTzlYV1NpblFZNHhudlZONjBkRlpBR0NTVUt1Z1kxS2pEdWFXSGFNZDN3bXF5T3RnNzV2enBaMzlETFRTb3M0WUtBVTB6SC01SWpZOEduSmNtMUdZSTdjNGtWVjkwc2EwYzEzM1N4Nmk2MVYtbW5yRmhzUWZxTWpwdmp6NkJoQzQ4dw?oc=5",
+   "outlet": "Europa Today (via Google News)",
+   "country": "IT",
+   "date": "2026-12-18"
+  },
+  "L52": {
+   "kind": "new",
+   "candidate": "K4",
+   "id": "fb61728496eac47ad64b8cb8c93f92d30d4a2b3c",
+   "title": "El BCE sube los tipos de interés 25 puntos básicos y coloca el precio del dinero en su nivel más alto en casi dos años",
+   "title_en": "The ECB raises interest rates by 25 basis points, bringing borrowing costs to their highest level in almost two years",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSkJtTlJLUHRGaGpIQkE0SGNtX2E4SE5VcDBVdjZnNkJ1bF96aW1uckFadHpESWZoSDlXSHhjQVFmTEUtejZfSTVJZ0VMck5majJmOVBISl9aWUtuRjM5NHV2aHlfR1BxZVFKeDNQdkE5S05NTFI4NFlfT1RMUmRHak9kU2tKbUlnaC1Na1h0b0FUdklhT2ZjckUyVEsyR2VWRU5UTWduQUFHbTBnYVhNUEtsM3Z4dWkyVDNzZy1GdEpvanlIMzRsZUZBQQ?oc=5",
+   "outlet": "RTVE.es (via Google News)",
+   "country": "ES",
+   "date": "2026-12-17"
+  },
+  "L53": {
+   "kind": "new",
+   "candidate": "K4",
+   "id": "40b8efcd05be42f2750a77321a492b26a1e22c6c",
+   "title": "EZB erhöht Leitzins auf 2,75 Prozent",
+   "title_en": "ECB raises key interest rate to 2.75%",
+   "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1703270.html",
+   "outlet": "ARD Tagesschau",
+   "country": "DE",
+   "date": "2026-12-17"
+  },
+  "L54": {
+   "kind": "new",
+   "candidate": "K4",
+   "id": "306ff087e8c4d38d5e3d5be985f355a73c3a6924",
+   "title": "La Bce alza ancora i tassi e non si impegna sul futuro",
+   "title_en": "The ECB raises rates again and makes no commitment about the future",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/la-bce-alza-ancora-i-tassi-e-non-si-impegna-sul-futuro_524ab908-9b2e-42d2-abe3-474f757968fb.html",
+   "outlet": "ANSA",
+   "country": "IT",
+   "date": "2026-12-17"
+  },
+  "L55": {
+   "kind": "new",
+   "candidate": "K4",
+   "id": "ddcd54606af34726ae3482e3874cedfd2bf76252",
+   "title": "La BCE surprend en anticipant une inflation persistante",
+   "title_en": "The ECB surprises by anticipating persistent inflation",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaEtjMHA0Y3dPOGZKVGVsbW5zcXhPVlBiVEJSOUFjNzQ0eHVlVWtxejctbXAwYVpFbkh0OHRlSjkzY2JFcUJTdTFxZGNOcVVNcTNlWko0MUxZVVhOS2plVjZkWnRPaXM4N185cnlPMHU1NndMNWpnN3FObndRTHVpRk0ySnE5a3JvTi1vUWNCWWMwSjhIdHpGYTBqSGh6UUVTZEROOGlUUjh5enNUVG0zbkhNUjVGdU1rcC0zX2pPaw?oc=5",
+   "outlet": "Les Echos (via Google News)",
+   "country": "FR",
+   "date": "2026-12-17"
+  },
+  "L56": {
+   "kind": "new",
+   "candidate": "K5",
+   "id": "7751a41a50f7d976890eeaac6ba8dff4062df855",
+   "title": "Putin poveril ministerstvo obrany, aby rozmiestnilo ďalšie jednotky v blízkosti hraníc NATO",
+   "title_en": "Putin orders the defense ministry to deploy more troops near NATO's border",
+   "url": "https://spravy.stvr.sk/2026/12/putin-poveril-ministerstvo-obrany-aby-rozmiestnilo-dalsie-jednotky-v-blizkosti-hranic-nato/",
+   "outlet": "STVR (ex-RTVS)",
+   "country": "SK",
+   "date": "2026-12-18"
+  },
+  "L57": {
+   "kind": "new",
+   "candidate": "K5",
+   "id": "f1bc0cc2fa97101089b73ebfe161cb3cd3257335",
+   "title": "Putin nariadil rozšírenie vojenského zázemia pri hraniciach s krajinami NATO",
+   "title_en": "Putin orders expansion of military facilities near borders with NATO countries",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdWwyQ0d1ZUFUMnZKX2pSNVZCVnlSY3dQMXZhXzJkYXJtLXczQ2x6SWNWa2xVMGxPM3EwNDZHLUlac3FEUW40cjR4ejRONVVHN1NBZ1MzaW1TS2RHa015WUhiT0ttVy1SWWRwTk5ZSm9QVHVCcGY3OHpkMVFPZ2xzVmdsY0Z3bml3cjQ1U2RrSWM3VHd5N3Z1Qm1ITnhDTWI2LWxGVWtMaw?oc=5",
+   "outlet": "Noviny.sk (via Google News)",
+   "country": "SK",
+   "date": "2026-12-18"
+  },
+  "L58": {
+   "kind": "new",
+   "candidate": "K5",
+   "id": "3889f23576345fe259c827796f52a0c8d36c50f7",
+   "title": "Putinas įsakė plėsti karinę infrastruktūrą prie NATO sienų",
+   "title_en": "Putin orders expansion of military infrastructure near NATO borders",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWC1OdTNfcm5TNXVteV9sS0paazF6SW9aNUhlbVhlMTNGTndwSjBMdWV3Tm1uUm43c1NidGJXWnV6SlFTc2N6OGE5blpENzE1X1ZpNENQaXduSTkzb21CSGFIUC0wYnJPQy1pM3I1WVBEZGJWWk5IckJjaG52RXRPa015WTJfOXV3dkpkQkV1bG9BOU5RYUxiQzZ0NlJFWXJCVW4yaDd5SGtlMWM?oc=5",
+   "outlet": "LRT (via Google News)",
+   "country": "LT",
+   "date": "2026-12-18"
+  },
+  "L59": {
+   "kind": "new",
+   "candidate": "K5",
+   "id": "4414be359fda8651ba24e97bf29a3df6a907735a",
+   "title": "Putins devis rīkojumu paplašināt militāro infrastruktūru pie NATO jaunāko dalībvalstu robežām",
+   "title_en": "Putin orders expansion of military infrastructure near the borders of the newest NATO members",
+   "url": "https://www.lsm.lv/raksts/zinas/arzemes/18.12.2026-putins-devis-rikojumu-paplasinat-militaro-infrastrukturu-pie-nato-jaunako-dalibvalstu-robezam.a676756/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+   "outlet": "LSM (LV)",
+   "country": "LV",
+   "date": "2026-12-18"
+  },
+  "L60": {
+   "kind": "new",
+   "candidate": "K5",
+   "id": "679821277711968986c7831582d636c32fc9c72b",
+   "title": "Putin cere pregătirea garnizoanelor pentru desfășurarea de trupe la granițele cu NATO: „Suntem nevoiți să...",
+   "title_en": "Putin orders garrisons prepared to deploy troops at NATO borders: 'We are forced to...'",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQTktLYXRDWEVvNzhqVWpWOTk5SURkT200THg3OWlSeGdxeURIbDV5aGdOMEZpVDlxYlNfWC1IWHhsWm8xODN1TEpYN24wQTBQT29OaFhaclZJZl90QTlmcVd6aUFsSlpnazdodzBPZzZsWFpFUWNtdTdPaVp4YXRJdzFUX0tiUklGdVVJRUZ3clhXOXdIcmVRekZxQUlWSTQxWDVDN0h4R0NjWTQ5V2d3VVVERDRJekE2ZjdXVlg5blR1d1dsRlVNZVBtQlFIczJXVFMwTjNtR3dsRzBEV0h5MEVWMlo4R1pVVENXZHZRZ2hTZXpJdmNv0gGCAkFVX3lxTE53b1paUUVlUE4tOUpIekxSRFJMRDYyRU1hRG5XVXdzMUlRUUVIT2xRV2FVaEFyZ05LS3N0eWJSOURLYnItc2JRemxxR0tXMnFUay1qYWNhUHZkWXVUREV0aUJFZWE2aEJhdFh0R1luOE1DempMYzRZbFA5YkYzcVBWWEE0OE4zbXh2SXNDRW1BX3NNa2l4b3hQUGx3RnJveUpEcmplOEZrWjJxT056MVQzWlloUVlOREhzS016NmFjREFaNUVUeHBMUDZPNUxfTmxQeWNQcnJ3X3NRYVNPOHA2YlVWUzVmM21QMTBVY3pwNW5Db1BjbEVuTjVKMU9QN01fUQ?oc=5",
+   "outlet": "Digi24 (via Google News)",
+   "country": "RO",
+   "date": "2026-12-18"
+  },
+  "L61": {
+   "kind": "new",
+   "candidate": "K5",
+   "id": "85dc9ef245b98281e4e87868cdf1f515e7a47b94",
+   "title": "Putin antoi käskyn sotilasinfrastruktuurin laajentamisesta Suomen lähellä – urakka alkoi jo viime vuonna",
+   "title_en": "Putin orders expansion of military infrastructure near Finland; work began last year",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNM0lEWkpuTzlmbzhtYVZwcm93VDAtSVhpN2tGZUtqeElnNlVYTkN6cHRPNTZfMHRxRk8tcHM3Um00QnQ3UHR3ajFJUjVxSmNxYjhUb1pyazNmdU9WSlBEZHU3SkNza2plaHhWeHBURGo2YW5TRW51OEZsQzhWNmJ3RFpYMjllLVps?oc=5",
+   "outlet": "Kaleva (via Google News)",
+   "country": "FI",
+   "date": "2026-12-18"
+  },
+  "L63": {
+   "kind": "new",
+   "candidate": "K5",
+   "id": "ca7b22092ee26960f0a0c86e5b4569b752f98732",
+   "title": "Putin zapowiada rozbudowę baz przy granicach NATO. \"Musimy rozmieścić odpowiednie wojska\"",
+   "title_en": "Putin announces expansion of bases near NATO borders: 'We must deploy appropriate troops'",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQS1MNzUxdUV5UVFUU0JManJWQ0VMZWFWTUFNeVNMbEV0YUpTTWJ3c2tHWDFQcnprNHRCemtBcDZPaW44dlpPMkd6Nml5em1CVWs3WUYweDAxNC1XT1ZWV2VTX19ub2pnclJfZThXQjVHYmdJZUk2ekdyRS12VHJOSXdKSU5xVnVGbkN3RUE3THVfVzhYa19Gd0lXVVBuU2IwYWhUUGhWU3dGcDVOSE9laHFhaEVIR1hYbWhZc29DMDI5a1E?oc=5",
+   "outlet": "Gazeta (via Google News)",
+   "country": "PL",
+   "date": "2026-12-17"
+  },
+  "L64": {
+   "kind": "new",
+   "candidate": "K6",
+   "id": "4c66b0c77b64fc6b6da8fea4afd9c27dcbe1eeda",
+   "title": "Οι ΗΠΑ εξετάζουν στρατιωτική επίθεση στην Κούβα – Εξετάζεται η μεταφορά της ηγεσίας σε άλλη χώρα",
+   "title_en": "The US is considering a military attack on Cuba, and moving the leadership to another country is under consideration.",
+   "url": "https://www.ertnews.gr/eidiseis/diethni/oi-ipa-eksetazoun-stratiotiki-epithesi-stin-kouva-eksetazetai-i-metafora-tis-igesias-se-alli-xora/",
+   "outlet": "ERT (ertnews)",
+   "country": "EL",
+   "date": "2026-12-18"
+  },
+  "L69": {
+   "kind": "new",
+   "candidate": "K6",
+   "id": "ae2952264b10417b26ae51f6d58f8a93dbe0e520",
+   "title": "Cuba : des dirigeants ont demandé l’aide des États-Unis pour quitter le pays, selon un responsable américain",
+   "title_en": "Cuba: some leaders asked the US for help to leave the country, a US official says",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNmY5XzhnSUtOV2hPN25tR3VEZXFvcmFFa1oxdHpvSzktU3JKcnQ3RFNpeFV5b2NGRjl5VG5JOGV6OEdPOEwyZFQ5V21MWWxVM3d2VzJoYXMtVFkwalM2UkN2OUpfN0trV3BPWURtR0ZNOWR0MWMzajFwVU1xZElVdHhvbEpKdm9Lb2xnUm11WlZJQ0hxd0VrX0pCWVF6ZW5jQ0c0dkhiRnhueHZhZ3d4S0MwSWdiUDRzR0FHcjhkOFF0ejZNcEtXMmpPVU9kbzlUMVQ0X0U3RXMwTWZQWnVJUTV5MDZFSm8?oc=5",
+   "outlet": "Le Figaro (via Google News)",
+   "country": "FR",
+   "date": "2026-12-18"
+  },
+  "L77": {
+   "kind": "new",
+   "candidate": "K7",
+   "id": "3796d6dbb78a82591d7e98d54f12545a0ef7ba96",
+   "title": "Verbotsverfahren gegen AfD wird geprüft",
+   "title_en": "Proceedings to ban AfD will be examined",
+   "url": "https://orf.at/stories/3451403/",
+   "outlet": "ORF news",
+   "country": "AT",
+   "date": "2026-12-18"
+  },
+  "L78": {
+   "kind": "new",
+   "candidate": "K7",
+   "id": "ed1af532a82ca4734f6fb5f18c29b0070eb07b7f",
+   "title": "German states back commission to assess possible AfD ban",
+   "title_en": null,
+   "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+   "outlet": "BBC News",
+   "country": "GB",
+   "date": "2026-12-18"
+  },
+  "L81": {
+   "kind": "new",
+   "candidate": "K7",
+   "id": "7f05db91d796e1b9a5f518deaa8d47ebffc46bbb",
+   "title": "Erster Schritt zum AfD-Verbot",
+   "title_en": "First step toward banning the AfD",
+   "url": "https://www.zdfheute.de/video/zdfheute-live/afd-verbot-bundesrat-initiative-pruefverfahren-video-100.html",
+   "outlet": "ZDFheute",
+   "country": "DE",
+   "date": "2026-12-18"
+  },
+  "L82": {
+   "kind": "new",
+   "candidate": "K7",
+   "id": "555b1ddb44dd08a19ded243beecedf91f7453bdf",
+   "title": "Bundesrat beschließt Prüfung eines AfD-Verbotsantrags",
+   "title_en": "Federal Council decides to examine an AfD ban application",
+   "url": "https://www.tageblatt.lu/International/Bundesrat-beschliesst-Pruefung-eines-AfD-Verbotsantrags-115714.html",
+   "outlet": "Tageblatt.lu",
+   "country": "LU",
+   "date": "2026-12-18"
+  },
+  "L83": {
+   "kind": "new",
+   "candidate": "K7",
+   "id": "d5c059c2e55c094a88b79012523022622ee39de6",
+   "title": "Bundesrat beschließt Plan zur Prüfung eines AfD-Verbotsverfahrens",
+   "title_en": "Federal Council adopts plan to examine AfD ban proceedings",
+   "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-pruefung-afd-verbotsverfahren-100.html",
+   "outlet": "ARD Tagesschau",
+   "country": "DE",
+   "date": "2026-12-18"
+  },
+  "L84": {
+   "kind": "new",
+   "candidate": "K7",
+   "id": "29bdaaa42e11545f8fbb54772e4e7e05f4f84c6d",
+   "title": "Duitse Bondsraad stemt voor onderzoek naar AfD-verbod",
+   "title_en": "German Federal Council votes to investigate AfD ban",
+   "url": "https://nos.nl/l/2644492",
+   "outlet": "NOS",
+   "country": "NL",
+   "date": "2026-12-18"
+  },
+  "L86": {
+   "kind": "new",
+   "candidate": "K7",
+   "id": "1038ec34ff89fb66758d762b8978793b323a72e9",
+   "title": "Länder-Antrag im Bundesrat zur AfD: Dobrindt legt Gegenvorschlag vor",
+   "title_en": "States' motion on AfD in Federal Council: Dobrindt presents counterproposal",
+   "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-afd-gegenvorschlag-dobrindt-100.html",
+   "outlet": "ARD Tagesschau",
+   "country": "DE",
+   "date": "2026-12-18"
+  },
+  "L89": {
+   "kind": "new",
+   "candidate": "K7",
+   "id": "50e254c6380f18756ee6d487d3e189050ed39330",
+   "title": "Bund-Länder-Arbeitsgruppe prüft: Hätte ein AfD-Verbotsantrag eine Chance?",
+   "title_en": "Federal-state working group examines: Would an AfD ban application have a chance?",
+   "url": "https://www.tagesschau.de/inland/innenpolitik/faq-afd-verbot-bundesrat-100.html",
+   "outlet": "ARD Tagesschau",
+   "country": "DE",
+   "date": "2026-12-18"
+  },
+  "L91": {
+   "kind": "new",
+   "candidate": "K7",
+   "id": "8bd8ccce2fe4be9ec1b57ad3fcfe51f133215b3f",
+   "title": "Initiative von zehn Bundesländern: Bundesrat berät über AfD-Prüfverfahren",
+   "title_en": "Ten German states push for Bundesrat to review proceedings to ban the AfD party",
+   "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-afd-100.html",
+   "outlet": "ARD Tagesschau",
+   "country": "DE",
+   "date": "2026-12-18"
+  },
+  "L93": {
+   "kind": "new",
+   "candidate": "K8",
+   "id": "09ea1817ae09e276142c3479bea8893979140d03",
+   "title": "Iran: explosies en hevige branden doordat olietankers stuiten op mijnen in Straat van Hormuz",
+   "title_en": "Iran: explosions and fierce fires as oil tankers hit mines in the Strait of Hormuz",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPb1FSOTllSndRUU9EMldzUUFOc213NE5EVEJvdF9paXNoTzdLdDRzWE1BaFVOdUxkN0Nid25feFJVYVRhbTlpWmtkUWF6ZzQzZWFyY1RTT2VRRkJGM1BmNm5qMXpkZUNnendFNzdXbVIzajJEUnBwOTJUenhIN2JxWW9aYzd2UUh2QURjSXB0R3B6MTRKMFI0UlR2TkxlQnJSU2VacDNsUXotYTYxelVEd3BxRW1uUEl6cFkzSjdXMkdNLWhjWFNwazhocGJlRUM3TDZJS0J2WWV4RzZCajRUdA?oc=5",
+   "outlet": "De Telegraaf (via Google News)",
+   "country": "NL",
+   "date": "2026-12-18"
+  },
+  "L94": {
+   "kind": "new",
+   "candidate": "K8",
+   "id": "9d7bcdb82612d88cc61706f96a4aba079f148dde",
+   "title": "Iran: Tankrar exploderade i Hormuz – Senaste nytt om kriget mellan Iran, USA och Israel",
+   "title_en": "Iran: Tankers explode in Hormuz – latest news on the war between Iran, US and Israel",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQ0tqR05fMXV2dmVzUUk2ZjRUSTJtUDMtcVJOU0V2QW96ZmRoT2V5a0lHV1JRVk1Ec2VvVE1xNVF5RDdHalowS2liSDc4WGUwZjhLbk9FWDllaXN6UjZxVzdWRVZJWUppT0Z2VFZQUzNlc2NHUldRNERkMDBncjJ5cWh3SC1hblR6RUdCejVoSk5yNmwzR0VZYjhNaFJlVXVnckdZRGFqV3VEcF9EdG1xeHhsdW1IV1BHdzhwWDJTU0dDZUs5RGdQdQ?oc=5",
+   "outlet": "SVT Nyheter (via Google News)",
+   "country": "SE",
+   "date": "2026-12-18"
+  },
+  "L96": {
+   "kind": "new",
+   "candidate": "K9",
+   "id": "d2e34bade2988ece0f362aff3b398310c3dfd55e",
+   "title": "Le Congrès américain adopte une loi interdisant les importations de véhicules chinois",
+   "title_en": "US Congress passes a law banning imports of Chinese vehicles",
+   "url": "https://www.franceinfo.fr/monde/usa/le-congres-americain-adopte-une-loi-interdisant-les-importations-de-vehicules-chinois_8334420.html#xtor=RSS-3-[lestitres]",
+   "outlet": "France Televisions (franceinfo)",
+   "country": "FR",
+   "date": "2026-12-18"
+  },
+  "L99": {
+   "kind": "new",
+   "candidate": "K9",
+   "id": "3fdbede4ff56e4f73d514793278916ab7554cecc",
+   "title": "Kina om USA:s bilförbud: ”Politiskt vapen”",
+   "title_en": "China reacts to US car import ban: 'political weapon'",
+   "url": "https://www.sverigesradio.se/artikel/9367565",
+   "outlet": "Sveriges Radio (Ekot)",
+   "country": "SE",
+   "date": "2026-12-18"
+  },
+  "L111": {
+   "kind": "new",
+   "candidate": "K11",
+   "id": "4ce77d998611cd62d6e1914cc4f8dec1c26acf54",
+   "title": "Βρετανία: Επιμένει ο Μπέρναμ στην κατάργηση της Βουλής των Λόρδων παρά την παρέμβαση του Παλατιού",
+   "title_en": "Britain: Burnham insists on abolishing the House of Lords despite Palace intervention",
+   "url": "https://www.ertnews.gr/eidiseis/diethni/vretania-epimenei-o-mpernam-stin-katargisi-tis-voulis-ton-lordon-para-tin-paremvasi-tou-palatiou/",
+   "outlet": "ERT (ertnews)",
+   "country": "EL",
+   "date": "2026-12-18"
+  },
+  "L112": {
+   "kind": "new",
+   "candidate": "K11",
+   "id": "8558934a7ab56fdf3bf233897f1c7eb602466c1e",
+   "title": "Britanija: Burnham želi ukinuti Dom lordova i osnovati novi izabrani Senat",
+   "title_en": "Britain: Burnham wants to abolish House of Lords and create a new elected Senate",
+   "url": "https://vijesti.hrt.hr/svijet/britanija-burnham-zeli-ukinuti-dom-lordova-i-osnovati-novi-izabrani-senat-13067591",
+   "outlet": "HRT vijesti",
+   "country": "HR",
+   "date": "2026-12-18"
+  },
+  "L120": {
+   "kind": "new",
+   "candidate": "K12",
+   "id": "952afa200d864ff2f2df4ba35ce8672a828cff7f",
+   "title": "ES piešķirs Serbijai 60 miljonus eiro pēc nāvējošajiem sprādzieniem munīcijas rūpnīcā",
+   "title_en": "The EU will give Serbia 60 million euros after deadly explosions at an ammunition factory.",
+   "url": "https://www.lsm.lv/raksts/zinas/arzemes/18.12.2026-es-pieskirs-serbijai-60-miljonus-eiro-pec-navejosajiem-spradzieniem-municijas-rupnica.a676744/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+   "outlet": "LSM (LV)",
+   "country": "LV",
+   "date": "2026-12-18"
+  },
+  "L127": {
+   "kind": "new",
+   "candidate": "K12",
+   "id": "e3b69f3ef8fe8907d5ce110bb6eb0391ba15776b",
+   "title": "Von der Leyen v Beogradu: Evropa stoji Srbiji ob strani, pomagali bomo s 60 milijoni evrov",
+   "title_en": "Von der Leyen in Belgrade: Europe stands by Serbia, will help with 60 million euros",
+   "url": "https://www.rtvslo.si/svet/evropa/von-der-leyen-v-beogradu-evropa-stoji-srbiji-ob-strani-pomagali-bomo-s-60-milijoni-evrov/803631",
+   "outlet": "RTV SLO (MMC)",
+   "country": "SI",
+   "date": "2026-12-17"
+  },
+  "L128": {
+   "kind": "new",
+   "candidate": "K13",
+   "id": "bf32e4167b3d0f85647b99f44e72c97ad90506a0",
+   "title": "Čerpací stanice Orlenu jsou na Slovensku dál zavřené. Jde o čtvrtou největší síť v zemi",
+   "title_en": "Orlen petrol stations in Slovakia are still closed; it is the country's fourth-largest network.",
+   "url": "https://www.irozhlas.cz/zpravy-svet/cerpaci-stanice-orlenu-jsou-na-slovensku-dal-zavrene-jde-o-ctvrtou-nejvetsi-sit_2612181339_mst",
+   "outlet": "Cesky rozhlas (iROZHLAS)",
+   "country": "CZ",
+   "date": "2026-12-18"
+  },
+  "L129": {
+   "kind": "new",
+   "candidate": "K13",
+   "id": "29ff55d03a6ed52527245381cd66dd8ec1ac3960",
+   "title": "Orlen kvůli kybernetickému útoku uzavřel čerpací stanice na Slovensku",
+   "title_en": "Orlen closed petrol stations in Slovakia because of a cyberattack.",
+   "url": "https://ct24.ceskatelevize.cz/clanek/svet/orlen-kvuli-kybernetickemu-utoku-uzavrel-cerpaci-stanice-na-slovensku-380577",
+   "outlet": "Ceska televize (CT24)",
+   "country": "CZ",
+   "date": "2026-12-17"
+  },
+  "L133": {
+   "kind": "new",
+   "candidate": "K14",
+   "id": "a0f7fe044b0c7c20d4e597d6815a1180abaf49b6",
+   "title": "Denmark to buy €1B air defense systems and work with France",
+   "title_en": null,
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbjJwcUd4dnUyWWtJVC1PODZUQnVRREt1U0FnbFpaaUxGOTRDbnNPZXdLV3J4T0o1d1JuaGVCdWhxS1FtUmV3QkJPWUNIR2JXZVI5SUdmbk1SZWZsaUgxYXp1MEpNajliODFiRl94QTdiMEtWMVpXeG92eWUzSkdRQW1sMk96QQ?oc=5",
+   "outlet": "Latest news from Azerbaijan (via Google News)",
+   "country": "DK",
+   "date": "2026-12-18"
+  },
+  "L135": {
+   "kind": "new",
+   "candidate": "K14",
+   "id": "a1ffa217e2bf2bdf11f68f0771fddae6d015cb45",
+   "title": "Denmark will purchase SAMP/T air defense systems from France for $1.2 billion",
+   "title_en": null,
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZDcta1lXSmFJbVo3ZlNlWUNPSnpZRzk1aFN6UTdXUkV6S2NidlFhS3Vza3A1LWh6S3hCdUZaSmNsb3pZbmhWQnZwckc5T3E4a2syblA0VndPSHVtZGlXeUFJWkdYV2JBdXlGZVBXSDZLTWdQQV9tNTJFV1ZLN2NlSmEteGxRUUw1d0FzV0luNlg5RWJoX1BKOE5XdHAtdnJHUld1TnFn0gGkAUFVX3lxTE5kTnQ0cjdOTEtpUVdVdmswVUZjZk5yUUVMaFZaUk0wakV3ZVNXWDVMc2hLMHNMNWFRbWxhM1RXY19RU05ibjNMeldDUTZTMHVTMUdkUEVwakp4Y2JFdW83bHFKZ3d6bFMyZko3TnZkY1FUM1BaNzd2X2ppekJrbktPc1o1V3BRVWY3ZW1qTi1GMjRQM28yWFVjMFdzbG5QUGgyYkdf?oc=5",
+   "outlet": "Українські Національні Новини (УНН) (via Google News)",
+   "country": "DK",
+   "date": "2026-12-18"
+  },
+  "L136": {
+   "kind": "new",
+   "candidate": "K14",
+   "id": "42085bfbd0d9584876fcca434f8986b7d807d928",
+   "title": "Denmark to buy $1.1 billion of French-Italian air defence systems",
+   "title_en": null,
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmlZekN5NlVubEJxYTdKZG5Jdm5xMHhiZVNXZ0pUdXYxd1l5Tk82Q2pORHNHaDJ5U0g2bTY5U0lEcEZkSUZkZU9lLVk1MC0yWkI3bjRTM3FpTkh1ZmtneThaSXh6anlZZHdENUpodGI5YzVmUENFNE5CZ1BfVjFpejFpc1dJVURMemZJOTV0TUhSOEJOVWxtdjJkTXFEZw?oc=5",
+   "outlet": "The Local Denmark (via Google News)",
+   "country": "DK",
+   "date": "2026-12-18"
+  },
+  "L137": {
+   "kind": "new",
+   "candidate": "K14",
+   "id": "954dd68bfe6ff54a54b426e3dbfba15a2843efbc",
+   "title": "Denmark to Produce French Missiles, Expand Franco-Italian Air Defence",
+   "title_en": null,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOU1M0blYtWWFPbWZRRFRlWmNKWnN2dWNXSC1zVHFFdG5ua2hrVGhJdzlRV0N0YVR2N3gwZml1Mk1vcHh1ekhFdWNsSlZkaXdnSVdxNzFmUlp0cjRWdTFFbVAyMm12YWhpRk5IUnZIRDU4RHY1UUs3RG93UjQtbGh1b1dxN3NsNFJBVm9KbXVUTVZESHNHTW1BUzVGdw?oc=5",
+   "outlet": "Global Banking & Finance Review (via Google News)",
+   "country": "DK",
+   "date": "2026-12-18"
+  },
+  "L141": {
+   "kind": "new",
+   "candidate": "K16",
+   "id": "d8d809e6b8e894cf9b98eb71e63bf55faee2899f",
+   "title": "Chinese autobouwer Geely neemt Volvo-site in Gent grotendeels over: \"Zekere productie van Volvo's én andere merken\"",
+   "title_en": "Chinese carmaker Geely takes over most of Volvo's Ghent site: 'Certain Volvo production and other brands'",
+   "url": "https://vrtnws.be/p.JN4bVnY1Q",
+   "outlet": "VRT NWS (NL)",
+   "country": "BE",
+   "date": "2026-12-18"
+  },
+  "L144": {
+   "kind": "new",
+   "candidate": "K16",
+   "id": "a676b00b73e92e0a2920847e225a3acb72a43505",
+   "title": "Volvo Cars säljer Chengdufabriken till Geely Auto",
+   "title_en": "Volvo Cars sells its Chengdu factory to Geely Auto",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMFFuR2N2bkUteWZDeHIyVjg3RW1veldranctOHBKMTBqUXBBQlN3SF9NUjlZOGltTWJWN0E4R3I5RUJSNnJJbTZrTHltc2lNVVZUNzktZTREbVlxV241VDZxTXR6YkZJTy1ocmtTZUpDcTVFdGdheWpnbjEtTEtMcWNFUlJvNUdocnhnb05YZGNmY3c?oc=5",
+   "outlet": "Svensk Verkstad (via Google News)",
+   "country": "SE",
+   "date": "2026-12-18"
+  },
+  "L148": {
+   "kind": "new",
+   "candidate": "K17",
+   "id": "f8e0f93ba42aebf0d7e569657c1b8f3475e60f4a",
+   "title": "Bijna helft toekomstige gepensioneerden ziet vroegste pensioendatum opschuiven, vaker vrouwen dan mannen",
+   "title_en": "Nearly half of future pensioners expect their earliest retirement date to be pushed back, more women than men.",
+   "url": "https://vrtnws.be/p.bDoReY74L",
+   "outlet": "VRT NWS (NL)",
+   "country": "BE",
+   "date": "2026-12-18"
+  },
+  "L153": {
+   "kind": "new",
+   "candidate": "K18",
+   "id": "a084a949f6ff1cd6117a0c8dfaa555c270b7237f",
+   "title": "Σερβία: Πολιτικό comeback Βούτσιτς – Επιστρέφει στην ηγεσία του SNS μετά την εκλογική πανωλεθρία και προαναγγέλλει εκκαθαρίσεις",
+   "title_en": "Serbia: Political comeback for Vucic, who returns to lead the SNS after the election defeat and promises purges.",
+   "url": "https://www.enikos.gr/international/servia-politiko-comeback-voutsits-epistrefei-stin-igesia-tou-sns-meta-tin-eklogiki-panolethria-kai-proanangellei-ekkathariseis/2694408/",
+   "outlet": "ENIKOS",
+   "country": "EL",
+   "date": "2026-12-18"
+  },
+  "L154": {
+   "kind": "new",
+   "candidate": "K18",
+   "id": "27e282a619c142ab73be44ebfd21368f22401363",
+   "title": "Σερβία: Επιστρέφει στην ηγεσία του Σερβικού Προοδευτικού Κόμματος (SNS) ο Αλεξάνταρ Βούτσιτς",
+   "title_en": "Serbia: Aleksandar Vucic returns to lead the Serbian Progressive Party (SNS)",
+   "url": "https://www.ertnews.gr/eidiseis/diethni/servia-epistrefei-stin-igesia-tou-servikou-proodeytikou-kommatos-sns-o-aleksantar-voutsits/",
+   "outlet": "ERT (ertnews)",
+   "country": "EL",
+   "date": "2026-12-17"
+  }
+ },
+ "run": {
+  "candidates": [
+   {
+    "id": "K1",
+    "name": "Russia–Ukraine war",
+    "storyline": "2c7c5f19f567194a5fa16dd76bcd40970293c5b4",
+    "event": null,
+    "rank": 21.33,
+    "trend": "cooling",
+    "outlets": 50,
+    "countries": [
+     "AT",
+     "BE",
+     "BG",
+     "CZ",
+     "DE",
+     "DK",
+     "EE",
+     "EL",
+     "FI",
+     "FR",
+     "HU",
+     "IT",
+     "LT",
+     "NL",
+     "PL",
+     "PT",
+     "RO",
+     "SE",
+     "SK"
+    ],
+    "named": [],
+    "followed": [
+     "cyberattacks"
+    ],
+    "new": 75
+   },
+   {
+    "id": "K2",
+    "name": "Ukraine strikes on Crimean Bridge",
+    "storyline": "dcef848ae1653e35b334b107e8ba74afbbe6a735",
+    "event": null,
+    "rank": 20.58,
+    "trend": "rising",
+    "outlets": 58,
+    "countries": [
+     "AT",
+     "BE",
+     "BG",
+     "CZ",
+     "DE",
+     "EL",
+     "ES",
+     "FI",
+     "FR",
+     "GB",
+     "HR",
+     "HU",
+     "IT",
+     "LT",
+     "NL",
+     "PL",
+     "PT",
+     "RO",
+     "SI",
+     "SK"
+    ],
+    "named": [],
+    "followed": [
+     "cyberattacks"
+    ],
+    "new": 63
+   },
+   {
+    "id": "K3",
+    "name": "Ukraine and Moldova EU accession",
+    "storyline": "ee5b1e7a1f92384433a382164f4b956195556c88",
+    "event": null,
+    "rank": 17.89,
+    "trend": "cooling",
+    "outlets": 13,
+    "countries": [
+     "BG",
+     "CZ",
+     "ES",
+     "FR",
+     "HU",
+     "PL",
+     "SE",
+     "SI"
+    ],
+    "named": [],
+    "followed": [
+     "serbia-enlargement"
+    ],
+    "new": 14
+   },
+   {
+    "id": "K4",
+    "name": "ECB interest rate hikes",
+    "storyline": "a04d1406f0613eefb19ecd65e28a179dedc589d0",
+    "event": null,
+    "rank": 17.38,
+    "trend": "cooling",
+    "outlets": 11,
+    "countries": [
+     "DE",
+     "EL",
+     "ES",
+     "FR",
+     "IT"
+    ],
+    "named": [
+     "IT"
+    ],
+    "followed": [],
+    "new": 12
+   },
+   {
+    "id": "K5",
+    "name": "Putin military buildup near NATO",
+    "storyline": "ca7b22092ee26960f0a0c86e5b4569b752f98732",
+    "event": null,
+    "rank": 17.23,
+    "trend": "new",
+    "outlets": 9,
+    "countries": [
+     "FI",
+     "LT",
+     "LV",
+     "PL",
+     "RO",
+     "SK"
+    ],
+    "named": [],
+    "followed": [],
+    "new": 9
+   },
+   {
+    "id": "K6",
+    "name": "US pressure on Cuba",
+    "storyline": "428f398fd2179ab964050b99cb8c50da2903ffd4",
+    "event": null,
+    "rank": 16.99,
+    "trend": "rising",
+    "outlets": 16,
+    "countries": [
+     "CZ",
+     "EL",
+     "FI",
+     "FR",
+     "NL",
+     "RO"
+    ],
+    "named": [],
+    "followed": [],
+    "new": 17
+   },
+   {
+    "id": "K7",
+    "name": "Germany's AfD ban proceedings",
+    "storyline": "45f67e3346338f5c4ec23ddc65b37326c35cd852",
+    "event": null,
+    "rank": 16.67,
+    "trend": "rising",
+    "outlets": 16,
+    "countries": [
+     "AT",
+     "CZ",
+     "DE",
+     "GB",
+     "IT",
+     "LU",
+     "NL",
+     "SK"
+    ],
+    "named": [],
+    "followed": [],
+    "new": 29
+   },
+   {
+    "id": "K8",
+    "name": "Iran: tankers exploded in Hormuz.",
+    "storyline": null,
+    "event": "b4e7d5f35c71089d73f4083083eae212890fadbb",
+    "rank": 16.61,
+    "trend": "new",
+    "outlets": 4,
+    "countries": [
+     "NL",
+     "SE"
+    ],
+    "named": [],
+    "followed": [
+     "ai-markets"
+    ],
+    "new": 5
+   },
+   {
+    "id": "K9",
+    "name": "US ban on Chinese cars",
+    "storyline": "62b0e9294001755041db73420dee49e99e471ae8",
+    "event": null,
+    "rank": 16.54,
+    "trend": "steady",
+    "outlets": 10,
+    "countries": [
+     "CZ",
+     "DE",
+     "EL",
+     "ES",
+     "FI",
+     "FR",
+     "PT",
+     "SE"
+    ],
+    "named": [],
+    "followed": [
+     "companies"
+    ],
+    "new": 10
+   },
+   {
+    "id": "K10",
+    "name": "NATO military aid for Ukraine",
+    "storyline": "6dcd553666aff5a06e4c8d1826c956d58aefc65a",
+    "event": null,
+    "rank": 16.08,
+    "trend": "new",
+    "outlets": 5,
+    "countries": [
+     "BG",
+     "EL",
+     "HR"
+    ],
+    "named": [],
+    "followed": [],
+    "new": 5
+   },
+   {
+    "id": "K11",
+    "name": "UK House of Lords abolition",
+    "storyline": "111109e4097191cf20a448c92cfad7a5decf2976",
+    "event": null,
+    "rank": 15.67,
+    "trend": "steady",
+    "outlets": 8,
+    "countries": [
+     "DE",
+     "EL",
+     "ES",
+     "FR",
+     "HR",
+     "NL",
+     "PL"
+    ],
+    "named": [],
+    "followed": [],
+    "new": 9
+   },
+   {
+    "id": "K12",
+    "name": "EU aid to Serbia after explosion",
+    "storyline": "e3b69f3ef8fe8907d5ce110bb6eb0391ba15776b",
+    "event": null,
+    "rank": 15.29,
+    "trend": "new",
+    "outlets": 12,
+    "countries": [
+     "AT",
+     "BG",
+     "CZ",
+     "DE",
+     "GB",
+     "LV",
+     "RO",
+     "SI"
+    ],
+    "named": [],
+    "followed": [
+     "companies",
+     "serbia-enlargement"
+    ],
+    "new": 13
+   },
+   {
+    "id": "K13",
+    "name": "Orlen petrol stations cyberattack",
+    "storyline": "7d47b5872dd034b9cc9ddb332c1da5d2e7d57f6c",
+    "event": null,
+    "rank": 15.17,
+    "trend": "rising",
+    "outlets": 8,
+    "countries": [
+     "CZ",
+     "PL",
+     "SK"
+    ],
+    "named": [
+     "PL",
+     "SK"
+    ],
+    "followed": [
+     "companies",
+     "cyberattacks"
+    ],
+    "new": 8
+   },
+   {
+    "id": "K14",
+    "name": "Denmark air defence purchase from France",
+    "storyline": "d1ce1cc534e81d6285e5172e94140a52c702ef89",
+    "event": null,
+    "rank": 15.0,
+    "trend": "new",
+    "outlets": 7,
+    "countries": [
+     "DK"
+    ],
+    "named": [
+     "DK",
+     "FR",
+     "IT"
+    ],
+    "followed": [
+     "companies"
+    ],
+    "new": 7
+   },
+   {
+    "id": "K15",
+    "name": "Iran attacked eight tankers in the Strait of Hormuz within a single day.",
+    "storyline": null,
+    "event": "a3268a0b88efb9a6654851ebf918b8f83b595b97",
+    "rank": 15.0,
+    "trend": "rising",
+    "outlets": 1,
+    "countries": [
+     "EE"
+    ],
+    "named": [],
+    "followed": [],
+    "new": 2
+   },
+   {
+    "id": "K16",
+    "name": "Volvo sells factories to Geely",
+    "storyline": "9367bc062d8d4f2687542265495e5f43a1d4ea05",
+    "event": null,
+    "rank": 14.96,
+    "trend": "new",
+    "outlets": 8,
+    "countries": [
+     "BE",
+     "SE"
+    ],
+    "named": [],
+    "followed": [
+     "companies"
+    ],
+    "new": 8
+   },
+   {
+    "id": "K17",
+    "name": "Belgian pension and retirement reform",
+    "storyline": "9cdc87bdd35994eac5170e1018ce3881d952ba81",
+    "event": null,
+    "rank": 14.46,
+    "trend": "rising",
+    "outlets": 8,
+    "countries": [
+     "BE",
+     "PL"
+    ],
+    "named": [],
+    "followed": [
+     "flemish-budget-cuts"
+    ],
+    "new": 9
+   },
+   {
+    "id": "K18",
+    "name": "Serbia: Aleksandar Vucic returns to lead the Serbian Progressive Party (SNS)",
+    "storyline": null,
+    "event": "3b643e98c48ae0791df0cbfdb63a0555a0287a0b",
+    "rank": 14.38,
+    "trend": "new",
+    "outlets": 5,
+    "countries": [
+     "EL",
+     "HU"
+    ],
+    "named": [],
+    "followed": [
+     "serbia-enlargement"
+    ],
+    "new": 5
+   }
+  ],
+  "recalled": {},
+  "answers": [
+   [
+    "sentence \"The European Central Bank raised its key interest rate by 25 basis points (0.25 percentage\" has a number (025) none of its lines gives",
+    "sentence \"France 24 reported that the rise responds to an ongoing energy shock pushing up inflation.\" uses \"shock\", a judging word: drop it or attribute it",
+    "sentence \"Commission President Ursula von der Leyen said the EU will give Serbia €60 million after d\" has 40 words; at most 35",
+    "sentence \"The US Congress passed a bill banning Chinese-linked vehicles for at least 15 years, which\" has 38 words; at most 35"
+   ],
+   []
+  ],
+  "dropped": [],
+  "cost_usd": 0.1654
+ }
+}

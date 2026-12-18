@@ -1,0 +1,6 @@
+{"date": "2026-12-18", "run_at": "2026-12-18T14:57:12Z", "cost": 0.000468, "calls": 2, "pending": 6949, "titles": 60, "scored": 65, "unscored": 6884, "budget_hit": false}
+{"date": "2026-12-18", "run_at": "2026-12-18T15:05:35Z", "cost": 0.14382, "calls": 573, "pending": 18349, "titles": 17180, "scored": 18349, "unscored": 0, "budget_hit": false}
+{"date": "2026-12-18", "run_at": "2026-12-18T15:18:16Z", "job": "tag", "cost": 0.058225, "calls": 294, "checked": 12468, "tagged": 1779, "pending": 12468, "complete": true, "version": "b6afe0f93be2"}
+{"date": "2026-12-18", "run_at": "2026-12-18T15:26:09Z", "job": "pairs", "cost": 0.174298, "calls": 492, "checked": 9850, "proposed": 1118, "tagged": 211, "tagged_eu": 183, "pending": 9850, "complete": true, "version": "4cdf12e8245b"}
+{"date": "2026-12-18", "run_at": "2026-12-18T15:26:24Z", "job": "summaries", "cost": 0.01687, "calls": 92}
+{"date": "2026-12-18", "run_at": "2026-12-18T15:26:24Z", "job": "stories", "cost": 0.011958, "calls": 44}

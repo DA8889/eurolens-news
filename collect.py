@@ -385,6 +385,10 @@ def build_site(now):
         if scores:
             write_atom(SITE / "feeds" / f"{cc}-relevant.xml", f"EuroLens news: {cc}, most relevant",
                        SITE_URL + f"feeds/{cc}-relevant.xml", relevant(items), updated)
+    # The newest Daily Brief (daily_brief.py, committed under briefs/), so every Pages deploy keeps it
+    briefs = sorted((ROOT / "briefs").glob("*/*/*.json"))
+    if briefs:
+        (SITE / "brief.json").write_bytes(briefs[-1].read_bytes())
     return latest, by_country
 
 

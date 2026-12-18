@@ -49,6 +49,7 @@ import math
 import os
 import re
 import time
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 
 import numpy as np
@@ -57,7 +58,7 @@ import cluster
 import pair_news
 import summarize
 from collect import ARCHIVE, ROOT, SCORES, SITE, iso, read_archive, read_tags, tidy_title
-from score import (COSTS, DAILY_BUDGET, MODEL, Meter, chat, gloss, parse_json, spent_today,
+from score import (COSTS, DAILY_BUDGET, MODEL, WORKERS, Meter, chat, gloss, parse_json, spent_today,
                    strip_em_dashes)
 
 DAYS = 30
@@ -362,11 +363,10 @@ def assign_sections(now, events, sections, english, meter, save=True):
         if e["id"] not in seen and not section_of(e, sections):
             seen.add(e["id"])
             todo.append(e)
-    got = {}
-    for i in range(0, len(todo), SECTION_CHUNK):
+
+    def one(chunk):
         if meter.exhausted():
-            break
-        chunk = todo[i:i + SECTION_CHUNK]
+            return {}
         lines = []
         for n, e in enumerate(chunk, 1):
             title = e.get("title_en") or english_title(e, english) or e["title"]
@@ -378,8 +378,14 @@ def assign_sections(now, events, sections, english, meter, save=True):
         try:
             data = parse_json(content)
         except (ValueError, json.JSONDecodeError):
-            continue
-        got.update((e["id"], data[str(n)]) for n, e in enumerate(chunk, 1) if data.get(str(n)) in SECTION_IDS)
+            return {}
+        return {e["id"]: data[str(n)] for n, e in enumerate(chunk, 1) if data.get(str(n)) in SECTION_IDS}
+
+    # chunks in parallel, so that in batch mode (score.py) they go in one batch
+    got = {}
+    with ThreadPoolExecutor(WORKERS) as pool:
+        for x in pool.map(one, [todo[i:i + SECTION_CHUNK] for i in range(0, len(todo), SECTION_CHUNK)]):
+            got.update(x)
     if save and got:
         SECTIONS.mkdir(parents=True, exist_ok=True)
         with (SECTIONS / f"{now:%Y-%m}.jsonl").open("a", encoding="utf-8") as f:
@@ -414,10 +420,10 @@ def name_stories(stories, english, meter):
     """Haiku names storylines of 2+ events that have no name yet, or have doubled since."""
     system = (ROOT / "prompts" / f"{NAME_PROMPT}.txt").read_text(encoding="utf-8")
     todo = [s for s in stories if s["n_events"] >= 2 and not (s.get("name") and s["n_events"] < 2 * (s.get("named_size") or 1))]
-    for i in range(0, len(todo), 20):
+
+    def one(chunk):
         if meter.exhausted():
-            break
-        chunk = todo[i:i + 20]
+            return
         lines = []
         for n, s in enumerate(chunk, 1):
             top = sorted(s["events"], key=lambda e: -e["rank"])[:8]
@@ -427,11 +433,15 @@ def name_stories(stories, english, meter):
         try:
             data = parse_json(content)
         except (ValueError, json.JSONDecodeError):
-            continue
+            return
         for n, s in enumerate(chunk, 1):
             name = clean_name(data.get(str(n)))
             if name:
                 s["name"], s["named_size"] = name, s["n_events"]
+
+    # chunks in parallel, as in assign_sections; each storyline is in one chunk
+    with ThreadPoolExecutor(WORKERS) as pool:
+        list(pool.map(one, [todo[i:i + 20] for i in range(0, len(todo), 20)]))
 
 
 def clean_name(name):

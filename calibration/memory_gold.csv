@@ -1,0 +1,247 @@
+story,role,item,id,date,outlet,country,title
+cyprus-schengen,memory,cyprus-schengen:w41,2d5d5e62c6feecacb0ac5b01ecd248a18007e5c5,2026-10-10,Cyprus Inform (via Google News),CY,Cyprus expects full Schengen membership in 2027
+cyprus-schengen,memory,cyprus-schengen:w42,216a1d508499c474bf6a698a4029e9b84dd8c05f,2026-10-12,"Deutsche Welle (EN, all)",DE,Cyprus closer than ever to joining Schengen but political hurdles relating to the Green Line and British Sovereign Base Areas remain
+cyprus-schengen,memory,cyprus-schengen:w42,2f5f3517ceb32e66c036b4e3a334bf6ce2f9fa24,2026-10-12,DW.com (via Google News),CY,Cyprus closer than ever to joining Schengen but political hurdles remain
+cyprus-schengen,memory,cyprus-schengen:w42,8f4fce6ecf427669090644f5c4d54f47f657f032,2026-10-12,IMI Daily (via Google News),CY,"Cyprus Schengen Entry Now Expected in 2027, Not 2026"
+cyprus-schengen,memory,cyprus-schengen:w43,1c166704afcafee09bcf2f171d79483384a65af5,2026-10-24,Cyprus Inform (via Google News),CY,Kombos says Schengen membership would not alter eligibility at Cyprus crossing points
+cyprus-schengen,memory,cyprus-schengen:w46,04cea63b747ca8ba90be6b70c95a5a3a42f6f09b,2026-11-12,Cyprus Inform (via Google News),CY,Christodoulides says Greece aims for Cyprus to enter Schengen zone by July 1 next year
+cyprus-schengen,memory,cyprus-schengen:w46,fed7b173f8956f4ba0e015f82f32cdab92f6b5fc,2026-11-12,UA.NEWS (via Google News),CY,Greece sets July 1 target for Cyprus to join Schengen — Cyprus Mail
+cyprus-schengen,memory,cyprus-schengen:w46,e2403fd6ae84fbf623902e6933af91331748d446,2026-11-12,Kıbrıs Postası (via Google News),CY,"Greece Aims for Cyprus to Join Schengen on July 1, Christodoulides Says"
+cyprus-schengen,memory,cyprus-schengen:w47,36bab917bbd2daf850f4291fbf9be0573b62f9b5,2026-11-16,eKathimerini.com (via Google News),CY,Cyprus heads to Schengen entrance
+cyprus-schengen,memory,cyprus-schengen:w47,151d470a2619a88bacc2f220ae2752337f31830b,2026-11-16,Greek City Times (via Google News),CY,"Cyprus Schengen Talks ""Proceeding Normally"", Says Christodoulides"
+cyprus-schengen,memory,cyprus-schengen:w47,e0b209e42777384bcfb19193419470707b39ccef,2026-11-16,Parikiaki (via Google News),CY,"Cyprus progressing towards Schengen membership, President says"
+cyprus-schengen,query,cyprus-schengen:q,125b8f8adece12890d4d5b04394363584417824e,2026-12-10,Stockwatch (via Google News),CY,"EPRS: Cyprus targets full Schengen accession by July 1, 2027"
+cyprus-schengen,query,cyprus-schengen:q,01d87357e1502ebde614b5edea5eddf89e555494,2026-12-15,Stockwatch (via Google News),CY,"Fourlas: Germany, Netherlands, Austria still have reservations about Cyprus joining Schengen"
+cyprus-schengen,query,cyprus-schengen:q,5692c60e8bd4b8c05a6f90e4286fd921635ec714,2026-12-18,Cyprus Business News (via Google News),CY,"No EU member state objects to Cyprus joining Schengen, Foreign Ministry official tells the parliament"
+-,distractor,near-cyprus-schengen:0,e32e419c9471f4f60ca8a36a84813e9ba714954e,2026-10-22,Cyprus Inform (via Google News),CY,Cyprus plastic packaging recycling rate among EU’s lowest at 27.8 per cent
+-,distractor,near-cyprus-schengen:0,c54e381e77e6b73373b5bce43be03e8f903cb273,2026-10-14,POLITIS - To the point (via Google News),CY,Severe Weather Batters Cyprus as Flooding and Power Cuts Hit Paphos
+-,distractor,near-cyprus-schengen:1,0901bb9b6491a1fc7f07eda7a5d734f1b6fa04e5,2026-10-26,POLITIS - To the point (via Google News),CY,"Holguín Warns Cyprus Leaders: ""We Are Both Very Close and Very Far From a Solution"""
+-,distractor,near-cyprus-schengen:1,bf7c02e99fb5d60975d6d8be8db780bdb65bc225,2026-11-07,Turkish Minute (via Google News),CY,Cyprus condemns Turkish foreign minister’s visit to Turkish Republic of Northern Cyprus
+-,distractor,near-cyprus-schengen:2,18b482f3505ceead46687c98565f5b8ac0e1d01d,2026-10-08,Philenews (via Google News),CY,New RAF helicopters give UK 24-hour response capability in Cyprus
+-,distractor,near-cyprus-schengen:2,f27b360043d5908f68e66161dbc1ecf8cb1bf86f,2026-10-10,lovin.co (via Google News),CY,Lebanese Freediver Marc Bou Mansour Sets New National Records In Cyprus
+-,distractor,near-cyprus-schengen:3,f5c52cffd096bf57b3a127f9f270029de1981945,2026-11-17,Cyprus Inform (via Google News),CY,Foreign residents of Cyprus can now keep residence document and children’s ID cards in Digital Citizen app
+-,distractor,near-cyprus-schengen:3,6a14f724eb8814aaec921b120c3fd75d4b10685d,2026-11-02,CBN.com.cy (via Google News),CY,"Cyprus has taken all necessary steps on GSI, the President says"
+cyprus-talks,memory,cyprus-talks:w41,96c265fa692511cdabe1deee94029251d99b7982,2026-10-07,Cyprus Inform (via Google News),CY,Christodoulides seeks meeting with Erhurman next week
+cyprus-talks,memory,cyprus-talks:w41,ad0e2ac11cc428b1ec840c05dc9e04acf6934047,2026-10-07,CBN.com.cy (via Google News),CY,"Cyprus issue, EastMed and energy at the heart of the Split MED9 Declaration"
+cyprus-talks,memory,cyprus-talks:w43,baad7ec63afe0239a30980d42606622d0cfbdc86,2026-10-19,EU Today (via Google News),CY,EU and Turkey Plan Cyprus Talks as New Dispute Threatens Diplomatic Opening
+cyprus-talks,memory,cyprus-talks:w43,04be8ed0ed4e594a08af578c264b15e2c8dad705,2026-10-19,Cyprus Inform (via Google News),CY,Christodoulides and Erhurman to meet Tuesday as differences over talks persist
+cyprus-talks,memory,cyprus-talks:w43,a2411330c507f9deaf4b665f12dbb54c8b5509e1,2026-10-19,Philenews (via Google News),CY,Christodoulides and Erhurman to meet on Tuesday in bid to restart Cyprus talks
+cyprus-talks,memory,cyprus-talks:w44,e42bb523d71e30c4fe66dba62330731545ddde98,2026-10-26,Κυβερνητική Πύλη - Gov.cy (via Google News),CY,President of the Republic of Cyprus – Special Representative of the UN Secretary-General in Cyprus
+cyprus-talks,memory,cyprus-talks:w44,9ee025ce685b17ecb8b61bf3980f409a46208281,2026-10-26,Cyprus Inform (via Google News),CY,Government urges talks on making Varosha proposal acceptable to Turkish Cypriots
+cyprus-talks,memory,cyprus-talks:w45,4705a07de50924d371e9502e21119c2bfac65bb3,2026-11-02,"Knews, Kathimerini (via Google News)",CY,Holguin meets Erhurman today ahead of Nov. 9 Cyprus talks
+cyprus-talks,memory,cyprus-talks:w45,735d6cee0506e99d0e601380591cb03e37369106,2026-11-02,POLITIS - To the point (via Google News),CY,Holguín Voices Optimism After Erhürman Meeting Ahead of 9 November Cyprus Talks
+cyprus-talks,memory,cyprus-talks:w47,ba7155668065df3dc2632355a42a50934e398e50,2026-11-16,UA.NEWS (via Google News),CY,Cyprus President Christodoulides calls for island reunification — Cyprus Mail
+cyprus-talks,memory,cyprus-talks:w47,cfd6852b44376322ec5223759f80941723c71f6e,2026-11-16,"Knews, Kathimerini (via Google News)",CY,"More Cyprus crossings to be discussed at next UN meeting, Erhurman says"
+cyprus-talks,memory,cyprus-talks:w47,c557939d768bbaf18fa3fe7cf61e9ad7be89f0f4,2026-11-16,EUalive (via Google News),CY,"The Cyprus issue: the grand bargain with Turkey, GSI, gas and Eastern Mediterranean balances"
+cyprus-talks,query,cyprus-talks:q,a93e48741ad5b4db243b128fa26cee10c131a7ea,2026-12-12,Bugün Kıbrıs (via Google News),CY,Politis calls for direct trade: Brussels should consider Erhürman's port proposal.
+cyprus-talks,query,cyprus-talks:q,93aa9cf79cac490a7f5536db4d50ca16acdde9cb,2026-12-18,Cyprus Mail,CY,Stefanou: Guterres’ retirement ‘exacerbates’ Cyprus problem difficulties
+-,distractor,near-cyprus-talks:0,2c8fcd9aad08851215939049bb02740b3e05ad42,2026-10-12,Cyprus Inform (via Google News),CY,Central Bank of Cyprus official outlines rationale for digital euro
+-,distractor,near-cyprus-talks:0,2a0a8e920f4611c26a29d5c0fe376abb13ecd9d7,2026-10-24,Jordan Times (via Google News),CY,"King receives condolences from UAE, Palestine, Greece, Cyprus leaders after Karak church attack"
+-,distractor,near-cyprus-talks:1,ab228373723ae054ccc999691c33d2641ceec8f4,2026-11-04,ΚΥΠΕ (via Google News),CY,Cyprus among countries with highest electricity prices for non-household consumers
+-,distractor,near-cyprus-talks:1,997fc53b6161ad7044e37ec688b53345f8e56ee9,2026-10-09,Cyprus Inform (via Google News),CY,Foreign-controlled enterprises accounted for 10% of Cyprus jobs in 2024
+-,distractor,near-cyprus-talks:2,aa824bfc0249fb6565214e2ce2ec028ee5a745d3,2026-10-31,POLITIS - To the point (via Google News),CY,"Tanzania-Flagged Cargo Ship Sinks Off Cyprus, All 10 Crew Rescued"
+-,distractor,near-cyprus-talks:2,726253629ef4b6e6e6497a2c28309e0a3ea73e19,2026-10-17,GreekReporter.com (via Google News),CY,Pro-Israel Lobby Launch Sparks Political Brawl in Cyprus
+-,distractor,near-cyprus-talks:3,62f7ee32e3ffb18ae5d37b79472eba5a8ce93198,2026-10-08,Cyprus Shipping News (via Google News),CY,Satellite monitoring reveals recurring vessel activity across three of Cyprus’s marine protected areas
+-,distractor,near-cyprus-talks:3,4fab60c769f66e057f76160233afb65ddfc4ddc4,2026-10-11,Κυβερνητική Πύλη - Gov.cy (via Google News),CY,President of the Republic of Cyprus – National memorial of EOKA hero Dimitrios Charalambous
+greenland,memory,greenland:w41,6c6d5a7dc9cec6dea1d4cfb5a5d726f5780872c5,2026-10-07,Table.Briefings (via Google News),DK,Denmark sends conscripts to Greenland for the first time
+greenland,memory,greenland:w41,605f174923a73b76eeb866b106686a5b7279d945,2026-10-07,Arctic Portal (via Google News),DK,"Iceland is a good friend of the United States,” Marco Rubio visiting Iceland after US -Denmark-Greenland deal"
+greenland,memory,greenland:w43,a3b72fec5b315644ac084504b33b536876cb6fd6,2026-10-19,Euronews,—,EU eyes Arctic cable linking Greenland to Europe amid growing security threats
+greenland,memory,greenland:w43,8fe8e71fdd905e7f5609e7974e7122788a7a1f35,2026-10-19,The Business Standard (via Google News),DK,"Trump says massive oil, gas, mineral exploration to begin in Greenland"
+greenland,memory,greenland:w44,1811429df47d582cb263339ffacf7066a6c710b0,2026-10-26,The Times of India (via Google News),DK,'WE OWN GREENLAND!' Trump Makes Explosive Claim About Denmark Deal; Says US Has 'Every Right'
+greenland,memory,greenland:w44,e65b68fd58147a53ac569b73f635a53e61b17e03,2026-10-26,inkl (via Google News),DK,Trump Calls Greenland 'The Greatest Real Estate Deal in History' After Claiming Denmark 'Gave' It to the US
+greenland,memory,greenland:w44,66398decb43ef06cd8bca3ab8a114b2c7fdf75f6,2026-10-28,Informat.ro (via Google News),DK,"Kirill Dmitriev attacks Mette Frederiksen, the Prime Minister of Denmark / “She deserves to lose Greenland. Those who incite war will lose.”"
+greenland,memory,greenland:w45,03c97eff02c7572a8f32fc3bf56dfa35cb5d32a8,2026-11-02,X (via Google News),DK,"Trump: ""We have Greenland now. We want to thank Denmark and Europe. We got Greenland on an unlimited basis."""
+greenland,memory,greenland:w45,68da7d046ba7425ca7840a555f96ac5e5df1e63b,2026-11-03,Українські Національні Новини (УНН) (via Google News),DK,Greenland will ratify an agreement with the United States on expanding the American military presence on the island
+greenland,memory,greenland:w45,cd78112444896abd5e74e55fdaafa8d3ec13acce,2026-11-03,larongeNOW (via Google News),DK,Greenland approves security deal with Denmark and US following months of Trump pressure
+greenland,query,greenland:q,9e5dde90f780fbedd2993470930ac59f527f7e9a,2026-12-10,Bangladesh Sangbad Sangstha (BSS) (via Google News),DK,Greenland awaits US plans for new military bases: PM to AFP
+greenland,query,greenland:q,1f3c1ee40505b843112846922747f64dce3c46a5,2026-12-11,Newsweek (via Google News),DK,Russia accuses US of seizing military control of Greenland
+greenland,query,greenland:q,9a36ecf622eb2de4f828e28d284aa2361d6240ee,2026-12-16,The Copenhagen Post (via Google News),DK,Greenland’s leader rebukes Trump over claim that US owns island ‘forever’
+-,distractor,near-greenland:0,c3f33f5f155bed179c9de6213a186ac1c92b1566,2026-11-01,Facebook (via Google News),DK,"PV Sindhu wins opening game 21-12!! 🔥🙌 Seven consecutive points to close the game for Sindhu, who has little to sweat against the WR-25 Danish opponent. Live Blog in comments."
+-,distractor,near-greenland:0,cce91ec25c68e824194754dc905d474eac4d2c5c,2026-10-30,Power Technology (via Google News),DK,"Thor Offshore Wind Farm, Denmark"
+-,distractor,near-greenland:1,e6b00063a36a5e81f3da3e4222e19b526747e39b,2026-10-11,Scandasia (via Google News),DK,IKEA stores in Denmark prepare to serve as emergency shelters
+-,distractor,near-greenland:1,3ed9cfdef92e8ef99b0f6eb4729bd0f4eee767af,2026-10-19,MorungExpress (via Google News),DK,Badminton: An Se-young makes history with 47th title at Denmark Open
+-,distractor,near-greenland:2,3bc9d7c673abcd2ffdf4762ba8db09a187a3a8d0,2026-10-13,YouTube (via Google News),DK,Kanye West Live In Europe Belfort France/ Denmark Roskilde Full & Uncut Set 2009
+-,distractor,near-greenland:2,ecec33dc100e76882d2b1904dd117c0d5a228816,2026-11-11,Menafn (via Google News),DK,Denmark Announces Major Military Aid Package for Ukraine
+-,distractor,near-greenland:3,359ee5b595ea2cf57318c416b722710fbdfd131e,2026-10-30,bankingnews.gr (via Google News),DK,Indian firm pockets millions in Danish funds meant for Ukraine grenade purchases
+-,distractor,near-greenland:3,6b64ee2951cc02817e1e985d9715f1206de1ae67,2026-10-09,PPC Land (via Google News),DK,Denmark's deepfake bill makes publishers prove consent from January 2027
+belgium-budget,memory,belgium-budget:w41,ab14faec053f67f485a94382bfd750fbaf1a0ea1,2026-10-09,rapporteur.com (via Google News),—,Students bolster Belgian anti-austerity protest
+belgium-budget,memory,belgium-budget:w42,f70625cd151d1ed1d1fd7ef181731a9cea33304e,2026-10-12,VRT NWS (EN),BE,No State of the Union on Tuesday as De Wever struggles to draft multi-year budget
+belgium-budget,memory,belgium-budget:w42,10c64f69674b4a89af7568d5ce4ecf856fbd143b,2026-10-15,VRT NWS (EN),BE,Prime Minister De Wever insists on ‘debt brake’ if multi-year budget accord fails to materialise
+belgium-budget,memory,belgium-budget:w43,29108d4b3f7fbda8251b60325139dcb5c5e2e08f,2026-10-19,VRT NWS (EN),BE,De Wever to resume bilateral talks after budget negotiations end without agreement
+belgium-budget,memory,belgium-budget:w46,ccd1638cf87ac59034522095fb891777d8d27d72,2026-11-09,VRT NWS (EN),BE,King has asked Prime Minister De Wever to resume budget talks
+belgium-budget,memory,belgium-budget:w46,8b411595233c355ac48503a04dad0ca258167864,2026-11-09,VRT NWS (EN),BE,PM De Wever to restart budget negotiations on Monday
+belgium-budget,memory,belgium-budget:w47,8b411595233c355ac48503a04dad0ca258167864,2026-11-16,VRT NWS (EN),BE,PM De Wever resumes budget negotiations
+belgium-budget,memory,belgium-budget:w47,bb7b3c3fd836eab57018a19523c87450ce96bf51,2026-11-16,VRT NWS (EN),BE,Empty-handed PM Bart De Wever heads to King
+belgium-budget,memory,belgium-budget:w47,c477ad3a17e01cd2fc1e635e49f62993909b092e,2026-11-16,VRT NWS (EN),BE,King Filip gives Prime Minister Bart De Wever an extra week to reach budget deal
+belgium-budget,query,belgium-budget:q,17e7cb25863debb4eb272e95bc3874db15147777,2026-12-10,VRT NWS (EN),BE,PM De Wever’s coalition totters on the brink
+belgium-budget,query,belgium-budget:q,3ae9a3c0bdec4b8ffdf90b77022a7ff6fe0fb50c,2026-12-12,BBC (via Google News),GB,Belgium's prime minister Bart De Wever resigns after failed budget negotiations
+belgium-budget,query,belgium-budget:q,e95e74274cc0719701142e43e360eb81d647c0c0,2026-12-18,The Malta Independent Online (via Google News),MT,Belgium's prime minister resigns after failing to break budget deadlock
+-,distractor,near-belgium-budget:0,efbfc6b7ed15d96437b7c9928e0d46aedce6cf0d,2026-11-16,Goal.com (via Google News),GB,'That scoreline looks better than 4-2' - Manchester United goalkeeper Senne Lammens delights in late Francesco Pio Esposito penalty save as Belgium knock Italy out of Nations League
+-,distractor,near-belgium-budget:0,aab7bdbb6a6a3a7bc4b31469263cc0252d0e5fb4,2026-11-02,VRT NWS (EN),BE,"Quarter of Belgians always go to work, even when they are ill"
+-,distractor,near-belgium-budget:1,125180009aa2d8cc63858c74eb6caad59f6746ce,2026-10-15,rapporteur.com (via Google News),—,Belgium stands up to Germany (again)
+-,distractor,near-belgium-budget:1,2065a5f117fbf5964bca1422cc2b95cd8dddeb51,2026-10-16,VOV World (via Google News),DK,"Top leader’s visits to strengthen Vietnam’s ties with Denmark, EU, and Belgium"
+-,distractor,near-belgium-budget:2,e6052dfa36f3de711840a502dab38a619e7607e9,2026-11-02,Demócrata (via Google News),LU,"Expansion | Cyberattack loses control of supermarket freezers in Belgium, Sweden and Luxembourg"
+-,distractor,near-belgium-budget:2,7321cfd39f06066ebd86ebe5e7e1cad52ed40659,2026-11-02,news.sbs.co.kr (via Google News),LU,Cyberattack Targets Refrigerators Again... Hit Belgium and Luxembourg
+-,distractor,near-belgium-budget:3,68b2e080bfeda193525059351cd3c1338d45f3ec,2026-11-02,Neowin (via Google News),LU,"Europe supermarket freezers cyberattack hits Belgium, Netherlands, Sweden, Luxembourg"
+-,distractor,near-belgium-budget:3,8b003874239ebc55346c2d8b8212d809ee41146b,2026-10-06,National Bank of Belgium,BE,Belgian economic activity expected to stagnate in Q2 2026
+montenegro-eu,memory,montenegro-eu:w41,9519a4013adeb3d6cdacdd26429c18c8ce815a15,2026-10-07,Balkanweb.com (via Google News),HR,Zagreb's request for 2.4 billion euros/ Montenegro's President responds to Croatia: We are friendly countries! Let's not focus on what divides us
+montenegro-eu,memory,montenegro-eu:w42,a714445042a57ea47277c2b77d090cabc246c912,2026-10-12,Council of the EU — Press releases,EU,"Enlargement: EU and Montenegro close accession negotiations in the areas of economic and monetary policy, statistics, and social policy and employment"
+montenegro-eu,memory,montenegro-eu:w42,d2113d02fe509fdd54a9d8422c63d6240662bd67,2026-10-12,RTE,IE,Govt to prioritise Montenegro's accession to EU
+montenegro-eu,memory,montenegro-eu:w43,94c7c55945996736f9d85eb48cfd5173b21a48d3,2026-10-19,Euronews,—,Montenegro moves to settle Croatia disputes threatening its EU membership bid
+montenegro-eu,memory,montenegro-eu:w43,dd90cadd46b29b5c399677a38c35e04127b59063,2026-10-19,Euronews Albania (via Google News),HR,Montenegro Seeks to Resolve Disputes with Croatia Ahead of EU Membership
+montenegro-eu,memory,montenegro-eu:w43,45bacd203c104291e94af44a973019225c041d12,2026-10-20,London Daily News (via Google News),HR,Montenegro’s legal changes open route to address Croatian accession disputes
+montenegro-eu,memory,montenegro-eu:w45,9f6282d16e0c00e2d93a19398ebf44f4c165564b,2026-11-02,BGNES (via Google News),HR,Thomas Waitz: 26 EU Member States Insist Croatia Must Not Block Montenegro’s Accession
+montenegro-eu,memory,montenegro-eu:w45,90ae883d2ceb52889e94912d8cbd1ef3eda8d8d8,2026-11-03,Euronews,—,"Montenegro to join EU by 2028 'very realistic', says Podgorica's representative"
+montenegro-eu,memory,montenegro-eu:w45,695f21cdc5698d0ee7f1517f9a8de8245b57034e,2026-11-03,IntelliNews (via Google News),HR,Montenegro rejects Croatian ultimatums as it seeks EU accession
+montenegro-eu,memory,montenegro-eu:w46,44b4082d421b893977df3f3de8f565db54f389da,2026-11-12,IntelliNews (via Google News),HR,Croatian PM warns Montenegro could miss EU accession targets over border dispute
+montenegro-eu,memory,montenegro-eu:w46,25b38dc7cd3a173948989dafb2f8ed817b45a053,2026-11-12,HRT (via Google News),HR,"Plenković Warns Montenegro: No Border Agreement, No EU Membership"
+montenegro-eu,memory,montenegro-eu:w46,492be4f97f8324c3425a0c2744263eb34ffca9ef,2026-11-13,vreme.com (via Google News),HR,Croatia blackmails Montenegro for EU membership: What Zagreb demands from Podgorica
+montenegro-eu,query,montenegro-eu:q,398147cf7ebfed94f1b37b6dbe419a51c96ada34,2026-12-16,HRT (via Google News),HR,Border dispute with Croatia looks likely to stall Montenegro's EU accession bid
+montenegro-eu,query,montenegro-eu:q,0a6a7fa5748b548939f2c025adb8377d623e343f,2026-12-18,Report.az (via Google News),HR,Kos: Disputes with Croatia affect Montenegro's EU accession process
+-,distractor,near-montenegro-eu:0,345f714cba8b04275d6296de19f68b80570c31c1,2026-10-30,Bioengineer.org (via Google News),HR,Croatia’s Pondweeds Mapped: Nine Years of National Water Monitoring Reveal 12 Taxa
+-,distractor,near-montenegro-eu:0,ab28e4833c5f772aee93c592f8906301698c5c95,2026-10-30,TradingView (via Google News),HR,Croatia Retail Sales Growth Eases to 3-Month Low
+-,distractor,near-montenegro-eu:1,1f77cde5b0e03d6538ae822d33f9679c3fd5fc8e,2026-10-19,vijesti.me (via Google News),HR,"Croatia is lonely, but that's not necessarily good news for Montenegro"
+-,distractor,near-montenegro-eu:1,ca17e1f04e62248d4e561b9abae922b004b1fc20,2026-10-08,Croatia Week (via Google News),HR,How much cash should you bring to Croatia? Travellers share their experiences
+-,distractor,near-montenegro-eu:2,ff4b52ac0f153e58efd4089d1df6e0ce54bf1fd9,2026-10-15,BasketNews.com (via Google News),HR,"Edon Maxhuni vs Croatia: stats, game log"
+-,distractor,near-montenegro-eu:2,ba035a0ac21b5b67fc7994279381113d22b7688f,2026-10-08,International Padel Federation (via Google News),HR,Dal Pozzo and Rodriguez aiming for glory in Croatia: their next destination is Milan
+-,distractor,near-montenegro-eu:3,bfc4e9b7e3d593d483413d520468e7ab89ff6d03,2026-10-29,파이낸셜뉴스 (via Google News),HR,LIG D&A discusses cooperation with Croatia on a multilayer air defense network
+-,distractor,near-montenegro-eu:3,2f50cf64d27c0ff3c7f547ae5822d2395b2ce3fa,2026-10-14,BasketNews.com (via Google News),HR,"Ricky Rubio vs Croatia: stats, game log"
+sakharov,memory,sakharov:w43,b37d81a8ee9fdb98e6bbab0ac06290a0c4de5e14,2026-10-19,Multimedia Centre (via Google News),EU,Sakharov Prize for freedom of thought 2026
+sakharov,memory,sakharov:w43,01550a0e4c9a0aaa0b3cace562a1d8e4e247863d,2026-10-22,"Deutsche Welle (EN, all)",DE,EU's Sakharov Prize won by the International Criminal Court
+sakharov,memory,sakharov:w43,8caad5f4610c2f93c09ee5ee8de9ada2f8d11b78,2026-10-22,France 24 (EN),FR,🔴 International Criminal Court wins EU's Sakharov human rights prize
+sakharov,memory,sakharov:w44,1221746fbc5e1e89c74e2327905b01c48173ba12,2026-10-26,European Parliament (via Google News),EU,MEPs to meet 2026 Sakharov Prize laureate representatives in The Hague
+sakharov,memory,sakharov:w44,3609ad9e0852414decbbf880c608cb9170c8e438,2026-10-26,European Parliament (via Google News),EU,MEPs to meet 2026 Sakharov Prize laureate representatives in The Hague | Uudised | Euroopa Parlament
+sakharov,memory,sakharov:w44,18876c846f7e43c2819a428af37f6cb386fd6477,2026-10-27,European Parliament (via Google News),EU,MEPs to meet 2026 Sakharov Prize laureate representatives in The Hague | Hírek | Európai Parlament
+sakharov,query,sakharov:q,52385a12cd813b2d398ba4aa9390bf949ca6d09b,2026-12-11,European Parliament (via Google News),EU,2026 Sakharov Prize: seminar and interviews with laureates and finalists | News
+sakharov,query,sakharov:q,d4e6bfee8dfd77974a4a849fd0149cc025ebfdcc,2026-12-14,European Parliament (via Google News),EU,Sakharov Prize 2026: press conference on Tuesday at 11.15
+sakharov,query,sakharov:q,f5c17a304b3ab2f704598bff8f19db6c3205d37a,2026-12-16,European Parliament (via Google News),EU,2026 Sakharov Prize honours the International Criminal Court and its officials | News
+-,distractor,near-sakharov:0,41c367757382482080a4cfaad3d8f9f68f83073c,2026-10-14,European Parliament (via Google News),EU,Home | Mary KHAN | MEPs
+-,distractor,near-sakharov:0,3f60771d8a0de1732a17cbf1ea9aaf6a37b3f05b,2026-10-21,European Parliament (via Google News),EU,2027 EU budget: press conference with lead MEPs on Wednesday at 14.30 | Actualité | Parlement européen
+-,distractor,near-sakharov:1,e5975b03077ef2a0f7c7809233cc82f57991c1e8,2026-10-08,European Parliament (via Google News),EU,Home | Beata SZYDŁO | MEPs
+-,distractor,near-sakharov:1,157bb4a5469da80694ed233218e1440e4de15236,2026-10-22,European Parliament (via Google News),EU,MEPs visit China next week to discuss trade challenges and opportunities | Zpravodajství | Evropský parlament
+-,distractor,near-sakharov:2,b06bc91b402b1dbc4fedb6f7780b95d4737a75c0,2026-10-08,European Parliament (via Google News),EU,Home | Thomas PELLERIN-CARLIN | MEPs
+-,distractor,near-sakharov:2,aa7edebc227052ed734e91ae68780c8fbee9ab94,2026-10-25,European Parliament (via Google News),EU,MEPs debate October EU summit and need for an ambitious 2028-2034 budget | Spravodajstvo | Európsky parlament
+-,distractor,near-sakharov:3,512cbe775994f7da80d2e77b0b1860c728c492dd,2026-10-15,European Parliament (via Google News),EU,European Parliament press kit for the European Council of 15 – 16 October 2026 | Nyheder | Europa-Parlamentet
+-,distractor,near-sakharov:3,3bec9f9212716db315ae8455091e8b6e5521ec9f,2026-10-22,European Parliament (via Google News),EU,Black Sea attacks: MEPs say the EU must consider a naval operation in the region | Noticias | Parlamento Europeo
+serbia-politics,memory,serbia-politics:w42,b14b99f46930bfb51cdfaa1e150cea329574b1d8,2026-10-15,vreme.com (via Google News),HR,Vučić accused Croatia of interfering in the elections in Sbia
+serbia-politics,memory,serbia-politics:w42,e7e2b5f23f88c6a319c6bb6814de3534aa378834,2026-10-15,Anadolu Ajansı (via Google News),HR,Serbia sends protest note to Croatia over alleged election interference
+serbia-politics,memory,serbia-politics:w42,02c2a141c1d281c06748c140bc0835d7d1927fca,2026-10-15,vreme.com (via Google News),HR,"Plenković: Serbia's protest note is ridiculous, Croatia does not interfere in the elections"
+serbia-politics,memory,serbia-politics:w43,65242a79b056b802a7225a359baf77e22e4df1c5,2026-10-20,Times of Malta (via Google News),MT,Hundreds gear up to vote in Malta for Serbia's general election
+serbia-politics,memory,serbia-politics:w43,0cf4e3b7e556b7f9aca8de63ce94521098dc67db,2026-10-21,rapporteur.com (via Google News),—,Serbia accuses EU election observers of political bias
+serbia-politics,memory,serbia-politics:w43,a81081823fe08bec08a85953a3cc444352511c5c,2026-10-22,EUalive (via Google News),HR,"Serbia arrests six people over alleged election-day unrest plot, hints at Croatia meddling"
+serbia-politics,memory,serbia-politics:w44,a4fa26086dbb51b407c2c63566d949e17c1c3d03,2026-10-26,BBC News,GB,How a movement of students brought down Serbia's Vučić
+serbia-politics,memory,serbia-politics:w44,ade31ebb1f7bcfd5d4441b32fd44697d01ea24ab,2026-10-26,www.rapporteur.com (via Google News),—,Serbia’s student-led movement wins parliamentary election
+serbia-politics,memory,serbia-politics:w44,97edd7b00226c8e4d2a0056341e4eb29dcdd8e42,2026-10-26,RTE,IE,Serbia's students jubilant after snap election win
+serbia-politics,memory,serbia-politics:w46,73a0e74c94ace93a5064289aac0c18fb10b81dcd,2026-11-09,Total Croatia (via Google News),HR,Research: Vučić Falling is More Important Than Price Increases and Protests for Croatia
+serbia-politics,memory,serbia-politics:w46,bb8a47f2a9e9c61b7ce8d826c4f472cc46aaa8fe,2026-11-09,www.rapporteur.com (via Google News),—,Serbia’s student victory leaves Kosovo Serbs facing uncertainty
+serbia-politics,memory,serbia-politics:w47,6678a0324d2715b9f50cb9113faa69d16ef17742,2026-11-16,Euronews,—,"Serbia to accelerate work on EU accession, Student List representative says"
+serbia-politics,memory,serbia-politics:w47,e5183a02bfb787e7220fdf6c5d3354e15073492a,2026-11-17,www.rapporteur.com (via Google News),—,Serbia’s student revolution faces first test in parliament
+serbia-politics,memory,serbia-politics:w47,be7d1915996db6131a9b046d285b0e4a2f2e593a,2026-11-17,Euronews,—,Serbia's new parliament meets for first time since student-led movement won election
+serbia-politics,query,serbia-politics:q,4bafcced16dd4c6166277a59f88c47a61f239ad6,2026-12-10,Balkan Insight (BIRN),—,"Serbia’s New Speaker Sets December Presidential Election, Vucic Signals Boycott"
+serbia-politics,query,serbia-politics:q,71101d3f0cc8b22d01343e645c8308c344370646,2026-12-11,Balkan Insight (BIRN),—,Serbia’s Student List Names University Professor as Presidential Candidate
+serbia-politics,query,serbia-politics:q,b149991cbf592c17a83beb6580a38f9f5c37670e,2026-12-16,Balkan Insight (BIRN),—,No Ordinary Tabloid: Serbian Media Owner’s Arrest Highlights Role as Vucic’s Cheerleader
+-,distractor,near-serbia-politics:0,c7afd21545e9627b27fe80e8e977507b80e2210e,2026-10-25,www.mojkraj.hr (via Google News),HR,Polls open in Serbia with high turnout and incidents
+-,distractor,near-serbia-politics:0,067b879dfad71f74fa9a0dc4d631f2c564d1dcf0,2026-10-19,RailFreight.com (via Google News),HR,Croatia-Serbia alternative route trial cuts transit time by one day
+-,distractor,near-serbia-politics:1,949ed763f2f12806231c6230ae88c405972e6716,2026-10-25,www.mojkraj.hr (via Google News),HR,Polls open in Serbia; 19.8 per cent of voters have cast ballots by 10am
+-,distractor,near-serbia-politics:1,31ad15bd5e97ccd25b172aebef302a5553651524,2026-11-04,vijesti.me (via Google News),HR,"EC: Serbia supports pro-Serbian groups, relations with Croatia intensified, efforts to combat hybrid"
+-,distractor,near-serbia-politics:2,b0a7968233733a56df862a89c251dd26c3f72e13,2026-10-18,vijesti.me (via Google News),HR,Serbia and Montenegro understand that. Does Croatia understand?
+-,distractor,near-serbia-politics:2,678b272f6dfd9970b7ad1bcdd22caa0045e2aeb3,2026-10-15,vijesti.me (via Google News),HR,"Croatia increases pressure, Montenegrin authorities begin to meet demands: Support from pro-Serbian parties as well"
+-,distractor,near-serbia-politics:3,03d58a18b2fdc37ef1fcf5f2549a990be83d226c,2026-10-13,Gazeta Express (via Google News),HR,"Croatian MP Peternel: Kosovo is an independent state, in Serbia a Chetnik race"
+-,distractor,near-serbia-politics:3,834d1bd095c761f18bce353527ffef18a117c980,2026-10-28,Cyprus Inform (via Google News),CY,Serbian Police Kill Knife-Wielding Suspect Near Israeli Embassy in Belgrade
+ukraine-peace,memory,ukraine-peace:w41,529b6fdad35c099854e197a7ce0634d59d3e6811,2026-10-09,Euronews,—,Ukrainian and European officials fly to Miami for US-led peace talks
+ukraine-peace,memory,ukraine-peace:w41,56231fed606f26c9b725caf96e4f3c0d092fcc73,2026-10-11,The Journal (via Google News),IE,"After calling for Zelenskyy to be replaced, Trump claims Putin wants peace deal with Ukraine"
+ukraine-peace,memory,ukraine-peace:w43,7fb08565766d3648a16fe948cea8ddfb814e096c,2026-10-21,France 24 (EN),FR,Zelensky proposes freezing front with Russia as first step to peace talks
+ukraine-peace,memory,ukraine-peace:w43,31638525b590b54bc127c00736715241e536dbc6,2026-10-22,France 24 (EN),FR,Russia and Ukraine trade strikes overnight as Moscow signals readiness for peace talks
+ukraine-peace,memory,ukraine-peace:w43,37031c64407544b42a3513dd0f16aff12185cacd,2026-10-22,Euronews,—,"Europe Today: France under fire as Macron faces backlash, Putin opens door to Ukraine peace talks"
+ukraine-peace,memory,ukraine-peace:w44,d2e1e1d05173b2091ada7055d4b2163262f902a4,2026-10-27,Euronews,—,"Finnish and Norwegian leaders call Putin, urge restart of peace talks"
+ukraine-peace,memory,ukraine-peace:w45,0cbf01ccdf303deabd333dd796eb42cb5c9b7b53,2026-11-03,"Deutsche Welle (EN, all)",DE,Merz sees no sign Russia is serious about a ceasefire as he and Zelenskyy call for Europe to help shape a peace deal
+ukraine-peace,memory,ukraine-peace:w45,e470ae053faebbff11fc07c2b270f4141d62a56e,2026-11-05,Euronews,—,Italian PM slams EU’s fragmented approach to Ukraine peace talks
+ukraine-peace,memory,ukraine-peace:w45,ca3a0519b68ce49e9cc60260231ce964521b131d,2026-11-06,Euronews,—,Cracks emerge over Europe’s fragmented approach to Ukraine peace talks
+ukraine-peace,memory,ukraine-peace:w47,c24a40d6f8fad9020c5e2f1f6853079b4485720b,2026-11-16,www.rapporteur.com (via Google News),—,Kallas: Ceasefire must come before Ukraine peace talks
+ukraine-peace,memory,ukraine-peace:w47,867a20d327459627e477301c496f5717fb0a4571,2026-11-16,ERR (EN),EE,Kaja Kallas' role in Ukraine peace talks unclear
+ukraine-peace,memory,ukraine-peace:w47,15740d5288663d61bd204a846cf8482116abc614,2026-11-17,Euronews,—,Russia plays for time as Europe and US push for direct peace talks
+ukraine-peace,query,ukraine-peace:q,835635dab0e5f3edccfc7e3f8363280d34663f03,2026-12-10,Radio Prague International,CZ,PM Babiš welcomes Poland's role in Ukraine peace talks as voice for Visegrad Four
+ukraine-peace,query,ukraine-peace:q,9e9014f372b767bfd6ff2e7aec5f4eb2e6c0c9e3,2026-12-11,Politico Europe: Foreign Affairs,—,EU to hold call with Witkoff and Kushner on Ukraine peace talks
+ukraine-peace,query,ukraine-peace:q,c10984618c59d16ec0b6f4a90d769fceef3381d6,2026-12-17,BBC News,GB,"Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says"
+-,distractor,near-ukraine-peace:0,7821917754340287008664df58e66ab8d31abffe,2026-10-21,The Kyiv Independent (via Google News),DK,Denmark guarantees $113 million loan for Ukrainian defense company Fire Point
+-,distractor,near-ukraine-peace:0,2035dd10b388b649cab11cef0c54d83a4008279b,2026-11-13,The Guardian (via Google News),GB,"Ukraine war briefing: Europe to join negotiations, says Kushner, as Putin warns against peace keepers"
+-,distractor,near-ukraine-peace:1,12ce8637055b14794c360e6b5442466d5ed17e41,2026-11-16,ERR (EN),EE,Estonian military officer: Command system was key to success of Ukraine's Ust-Luga attacks
+-,distractor,near-ukraine-peace:1,4279b982f4995afa8d84389b8b6080495fa99e00,2026-11-10,Cyprus Inform (via Google News),CY,Russia and Ukraine open first US-mediated talks since February as Europe seeks a seat at the table
+-,distractor,near-ukraine-peace:2,008e0f544cd298c599a52d00eda3816ae1848295,2026-10-30,BBC News,GB,US approves sale of 500 Patriot missiles to Ukraine
+-,distractor,near-ukraine-peace:2,8a2780d8e9b068d33c2a96476054283d65d75307,2026-11-12,www.rapporteur.com (via Google News),—,German-Ukrainian duo elected to lead new EU-Ukraine drone alliance
+-,distractor,near-ukraine-peace:3,c5dca7e31e4e691b5ea5225688a952f80787b7ee,2026-11-11,Finnish govt,FI,Nordic prime ministers and Ukrainian President Zelenskyy discuss Nordic countries’ support for Ukraine
+-,distractor,near-ukraine-peace:3,0ffb1b3624f5e2bc38cc8d2ac5760cfaf88051c0,2026-11-04,LRT (EN),LT,Lithuania expels three Ukrainians accused of working for foreign intelligence services
+hungary-after-orban,memory,hungary-after-orban:w41,c5f208a076b2e1169231b530d1998d05824e5b0a,2026-10-06,"Deutsche Welle (EN, all)",DE,Hungary's reckoning with Orban's corrupt system picks up speed
+hungary-after-orban,memory,hungary-after-orban:w42,f25dba9ef681c6f2d015198e92b20f5e8ffa504f,2026-10-13,"Deutsche Welle (EN, all)",DE,Hungary's parliament votes to reverse anti-LGBTQ legislation from Orban era
+hungary-after-orban,memory,hungary-after-orban:w42,a5361385dc3e9094dcdca0cbb9d8930732a20d2c,2026-10-13,Euronews,—,Hungarian lawmakers vote to cut anti-LGBTQ+ legislation from Orbán-era law
+hungary-after-orban,memory,hungary-after-orban:w44,38e04f75cb1e12eb4562e73f64f8be1e8b948931,2026-10-26,Euronews,—,"Trump officials back Orbán bid for UN secretary-general, WSJ reports"
+hungary-after-orban,memory,hungary-after-orban:w44,61ea8f720b7a0d6dc5a0a883d6c675a9ae9d87ac,2026-10-27,Euronews,—,Europe Today: Israel votes on Netanyahu's future as Orbán is floated for UN chief
+hungary-after-orban,memory,hungary-after-orban:w44,385c23b64dd4aa3663ffa79bdbfe22a619bbac3c,2026-11-01,BBC News,GB,How the downfall of Serbia's Vučiċ mirrored that of Hungary's Orbán
+hungary-after-orban,memory,hungary-after-orban:w45,2ae4945018bea7b7024578c4030123f970e3bf57,2026-11-03,Euronews,—,Hungary appoints Péter Fejes as new top prosecutor to head anti-graft drive after Orbán downfall
+hungary-after-orban,memory,hungary-after-orban:w45,f3173fb9b13ca97b272d67d466c4cb23f4244167,2026-11-08,Luxembourg Times (via Google News),LU,Hungary elects Baka as new President in shift From Orbán era
+hungary-after-orban,memory,hungary-after-orban:w46,3be91c0005845c3925d56b4df63163f92a608d81,2026-11-09,Euronews,—,Viktor Orbán's brother reportedly detained over suspected people-smuggling
+hungary-after-orban,memory,hungary-after-orban:w46,91fa2910f356354bcdca285be6f7c1cb694789fa,2026-11-10,www.rapporteur.com (via Google News),—,Orbán’s brother reportedly linked to Hungarian police raids | Rapporteur
+hungary-after-orban,query,hungary-after-orban:q,eaba9c559120e8331dde2a82ed61fd67a8c44855,2026-12-10,Radio Prague International,CZ,PM Magyar dismisses Orbán as potential UN chief
+hungary-after-orban,query,hungary-after-orban:q,c81f7dac420c052f3a4c0b56a26757f257a98971,2026-12-15,EUobserver,—,Listen: Will Péter Magyar manage to end Hungary’s Article 7 procedure?
+hungary-after-orban,query,hungary-after-orban:q,47c616db0ab285444f27a2833d3891c368d648c6,2026-12-18,EUobserver,—,"Magyar was monitored by intelligence services, Orbán’s Fidesz support falls to a 30-year low (Day 220 of the Tisza government)"
+-,distractor,near-hungary-after-orban:0,83fa48f0c0dbe34eae56f85d3200f829b3bb2007,2026-10-24,Euronews,—,"Hungary: 70 years after Soviet crackdown, leaders honour uprising victims"
+-,distractor,near-hungary-after-orban:0,ff73fe55fdc0572f1b1b42134d0432d4b242b2e7,2026-10-23,Euronews,—,Fitch Ratings: Hungary could meet eurozone entry criteria by 2030
+-,distractor,near-hungary-after-orban:1,ce8afff264e6500b5c065bee7604d02546013ac7,2026-10-15,Euronews,—,Zelenskyy poised to visit Budapest next week as Ukraine and Hungary move towards diplomatic reset
+-,distractor,near-hungary-after-orban:1,63931436bab92e3add5274bef8bd978e203de082,2026-10-28,Euronews,—,"Zoom in, zoom out: Deeply personal and political pictures dominate Hungarian press photo exhibition"
+-,distractor,near-hungary-after-orban:2,2eb5443d5b7cf16e987274c548eb18c86c7aa194,2026-11-03,European Parliament (via Google News),EU,"Rule of law in Hungary: MEPs welcome major progress, impressive pace of reforms | News"
+-,distractor,near-hungary-after-orban:2,eb7498cd8a185c377b73cc5e10d0ac57d376f4b5,2026-10-12,KSH,HU,"Fényes 150: memorial conference honouring one of the greatest figures in Hungarian statistics, 12/10/2026"
+-,distractor,near-hungary-after-orban:3,ed07951081268f93a8e2192b99248e9e5e2a827f,2026-10-07,rapporteur.com (via Google News),—,Hungary lifts veto on Ukraine EU entry talks
+-,distractor,near-hungary-after-orban:3,0ccd45a466d1b8b9126a1bd3e04d589773a5ab55,2026-10-23,Open Banking Expo (via Google News),HR,finmid partners with Teya to bring flexible financing to merchants in Croatia and Hungary
+le-pen,memory,le-pen:w41,4abfecdb9b446d6457c40d717af6726fc9002a14,2026-10-06,RFI (EN),FR,Future of French far-right hope Bardella in balance after antisemitism claims
+le-pen,memory,le-pen:w41,e9e5351c473d73f851da39240a386276d829c279,2026-10-07,Euronews,—,'Potemkin budget’: French government slams Marine Le Pen’s plans
+le-pen,memory,le-pen:w41,54d39c7efec8915c61b5ffbdc372acab1f0caf59,2026-10-09,rapporteur.com (via Google News),—,Le Pen goes all in
+le-pen,memory,le-pen:w43,ad3bd428d55e07440d412f6cb092abfa0f0b5df9,2026-10-19,rapporteur.com (via Google News),—,Le Pen warms herself on French fires
+le-pen,memory,le-pen:w43,816c4c5405d2affdaecd7eb2500b8e9201b8b724,2026-10-19,France 24 (EN),FR,"Le Pen 'trying to use these events to push her popularity', expert says"
+le-pen,memory,le-pen:w43,13761249ce045d7b97fe1e1bb6c9cae8ef00a189,2026-10-21,France 24 (EN),FR,France: Far right leader Marine Le Pen gains popularity amid nationwide riots
+le-pen,memory,le-pen:w44,7a3835915cd9f15012225895989da68cc5248ad1,2026-10-26,www.rapporteur.com (via Google News),—,National Rally closes ranks around re-elected leader Jordan Bardella | Rapporteur
+le-pen,memory,le-pen:w44,e7ee3c7eaece6189507abf6e6735de2a4e50deb9,2026-10-26,RFI (EN),FR,Le Pen widens poll lead as Mélenchon closes in on run-off spot
+le-pen,memory,le-pen:w44,ebb63f45a04b63d220766f6cb25e45015d7e2770,2026-10-30,www.rapporteur.com (via Google News),—,Mélenchon’s ‘new France’ triggers identity clash with Le Pen | Rapporteur
+le-pen,memory,le-pen:w45,e05879b2ca9a2b7b534078b8863b0a6e34fb1cbf,2026-11-02,www.rapporteur.com (via Google News),—,Can French Riviera bling bring wealthy conservatives to Le Pen?
+le-pen,memory,le-pen:w47,b53754aca08bc6d7e7cab6b156cb1bd88e08ac07,2026-11-17,France 24 (EN),FR,France's far-right presidential candidate Le Pen to set out pension plans
+le-pen,memory,le-pen:w47,b9bfa3d5f0428606e60f6091abc47e0de2fc7828,2026-11-17,France 24 (EN),FR,French presidential debate: 'Le Pen exposed xenophobic and authoritarian aspects of her policies'
+le-pen,query,le-pen:q,2efb80d75af28163fe93846f03bb5c646ddca516,2026-12-10,Cyprus Mail,CY,France’s highest court to hear Marine Le Pen appeal on March 4
+le-pen,query,le-pen:q,2bea1834b20d4a70d42030cb9767b81135a86860,2026-12-16,Euronews,—,Frontrunner Le Pen faces high-stakes legal gamble ahead of French presidential vote
+le-pen,query,le-pen:q,5e700c765c5bba14d2b931831e8eeb5cdab6ef34,2026-12-17,France 24 (EN),FR,Top French court sets stage for Le Pen appeal ruling before election
+-,distractor,near-le-pen:0,7fc6c0ff0de885886c9967ac78ae08ba960a3bf5,2026-10-23,Euronews,—,"French kids use AI far more than their parents think, survey finds"
+-,distractor,near-le-pen:0,a3523779ea5802798777f7b37e465790749354f4,2026-11-13,RFI (EN),FR,France slams Russian ‘intimidation’ as fresh EU sanctions come into force
+-,distractor,near-le-pen:1,313b86d62c8764099a41d9ba181aa72fc62989ee,2026-11-10,European Commission — Press corner,EU,"Statement on today's meeting in Abu Dhabi between the EU, France, Germany, Italy, United Kingdom, Ukraine, United States and NATO"
+-,distractor,near-le-pen:1,274307b996d972df5aaf0d23ad15cfcb7d8eb4c9,2026-10-26,Euronews,—,Young people's household income in Europe: How does France compare?
+-,distractor,near-le-pen:2,e64371c89a93c32f03e982852febe16adc6e6848,2026-11-06,Euronews,—,Group of lawyers suing French interior minister over protesters' life-changing injuries
+-,distractor,near-le-pen:2,25fa8f94e5529496fa65f4ed6aab5f3ba2ceead5,2026-10-22,Luxembourg Times (via Google News),LU,Patient in France dies after contracting animal virus also detected in Luxembourg
+-,distractor,near-le-pen:3,71414f61031241a13e476317f0305ddcd2b5e13b,2026-10-11,France 24 (EN),FR,"The week in pictures: French student protests, October 7 anniversary and Adenot's return to Earth"
+-,distractor,near-le-pen:3,e290dfa158ead40904077df6eeee8f4f35be74b8,2026-10-14,France 24 (EN),FR,French anti-terror investigators probe True Crime Community link to school shooting
+-,distractor,random:0,b4d17f9d33f45a38ac331a294b8ace1b9e470892,2026-10-18,European Commission (via Google News),EU,- European Commission
+-,distractor,random:1,98fb856ff261288c258257269d633d993c8c3e6e,2026-10-15,BBC News,GB,Russia accuses Ukraine of attacking oil refinery after Zelensky says strikes to resume
+-,distractor,random:2,ba828bd1f7dfd96dd7b837154cf7096738180a06,2026-10-06,De Nederlandsche Bank,NL,‘Challenges for monetary policy that make us think’
+-,distractor,random:3,f255633381648f6df80cf22a92a25140f246547e,2026-10-27,Cyprus Inform (via Google News),CY,Pasyxe to Hold 47th Cyprus Hotel Summit and HORECA Expo in Nicosia on December 2
+-,distractor,random:4,677a427c3085f5f9cb85718167f81c4daafce652,2026-10-15,De Nederlandsche Bank,NL,Dutch insurers and pension funds are investing more and more in private assets.
+-,distractor,random:5,d333103b8dac538415f0a47468b145d3e12bdd99,2026-10-06,De Nederlandsche Bank,NL,Instruction issued to trust offices ABiLiTieS Trust B.V. and The Netherlands Trust Services B.V. for shortcomings in their SIRA and customer due diligence
+-,distractor,random:6,ebd31112aa40e8000e37337017a49bb75f5bfeec,2026-10-18,Vietnam.vn (via Google News),DK,Creating breakthroughs and elevating Vietnam-Denmark relations in a new era of development.
+-,distractor,random:7,8f3509bc827ebb32a2b7f091765e233879837653,2026-10-15,Euronews,—,UK's hard-right Reform party hit by fresh scandal as racist views caught on camera
+-,distractor,random:8,bf372d639c4e9f66863bbc530442d37f8d573167,2026-10-06,Radio Sweden (EN),SE,Swedish journalist's trial in Turkey postponed — again
+-,distractor,random:9,99fb37afd7cec15421f2ec5f1851b3cf58ac490b,2026-10-24,Irish Independent (via Google News),IE,How drugs gangs are using disappearing torture videos to extort cash from innocent families
+-,distractor,random:10,d223793fe1d986424becb20149ea2bc1ea2f5433,2026-10-06,Magyar Nemzeti Bank,HU,The MNB today published the April 2021 underlying inflation data
+-,distractor,random:11,fdcd94b1d7bdbe939f649d316c94e89817877fac,2026-10-27,ERR (EN),EE,Ministry cuts police and ISS access to bank data register over tracker
+-,distractor,random:12,6fe9f67c7705830c442979072802e7e4547eeedb,2026-10-21,UA.NEWS (via Google News),CY,MP George Pamboridis declares €3.37 million in assets — Cyprus Mail
+-,distractor,random:13,68ac5604eb49cd46632acad0ab25b055da1ac7f6,2026-10-21,BreakingNews.ie (via Google News),IE,‘We are abandoned’: Ukrainian family with permission to stay but nowhere to go
+-,distractor,random:14,5e357372a6b4027a38b612844fb14859b7fc321c,2026-10-27,BBC News,GB,Watch: The Mbappé-Chairman Mao controversy explained
+-,distractor,random:15,59bc667993f9abb2759b59a7707d385cf3138f04,2026-10-30,GOV.UK news,GB,Applications for the Lifelong Learning Entitlement (LLE) are now open
+-,distractor,random:16,5793bbe89a048f2898a9aba163463d83b9049c82,2026-10-30,www.rapporteur.com (via Google News),—,EXCLUSIVE: China offered European Commission to join its AI alliance | Rapporteur
+-,distractor,random:17,43ac584b0213a880d716b7376931caa1cf37dcef,2026-10-12,Irish Independent (via Google News),IE,‘Time’ season 3 review: Jimmy McGovern’s bruising prison series is the kind of drama for grown-ups that’s increasingly scarce
+-,distractor,random:18,cf10a9b3dd85bc5321b73537f7d2607afac5a25a,2026-10-15,Czech National Bank,CZ,"CNB economic data now available in a clearer, more interactive form and in one place"
+-,distractor,random:19,b9b16f3898655f432e3704035999f39eb39fef98,2026-10-27,Estonian govt,EE,Common Declaration of the Baltic States on Rail Baltica
+cyprus-schengen,name,cyprus-schengen:name,,,,,Cyprus's bid to join the Schengen area
+cyprus-talks,name,cyprus-talks:name,,,,,UN-led talks on reunifying Cyprus
+greenland,name,greenland:name,,,,,The US–Denmark deal on Greenland and Trump's claims to the island
+belgium-budget,name,belgium-budget:name,,,,,Belgium's government struggles to agree a budget
+montenegro-eu,name,montenegro-eu:name,,,,,Croatia's disputes with Montenegro block its EU accession
+sakharov,name,sakharov:name,,,,,The 2026 Sakharov Prize for the International Criminal Court
+serbia-politics,name,serbia-politics:name,,,,,Serbia after the student movement's election win
+ukraine-peace,name,ukraine-peace:name,,,,,Talks on ending Russia's war in Ukraine
+hungary-after-orban,name,hungary-after-orban:name,,,,,Hungary's new government after Orbán
+le-pen,name,le-pen:name,,,,,Marine Le Pen's presidential bid and her court appeal

@@ -15,3 +15,5 @@ site/story/
 site/pairs/
 # crux_check.py: downloaded CrUX country files
 .crux_cache/
+# batch.py: batch ids and answers of bulk runs (NEWS_BATCH=1), for resuming
+.batch/

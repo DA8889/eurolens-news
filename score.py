@@ -11,6 +11,12 @@ Then rebuilds the site (collect.build_site) so this run's scores show at once, a
 site/scoring.json (cost today and over 7 days, prompt, model, last run) for the Scoring tab.
 Needs OPENROUTER_API_KEY; without it this exits 0 with a message, so collection never breaks.
 In collect.yml this runs only when the repository variable SCORING is "on".
+
+Batch mode (bulk runs by hand, owner 2026-12-18): with NEWS_BATCH=1 every chat() call, from this
+script and from tag.py, pairs.py, stories.py, summarize.py and daily_brief.py, goes through an
+OpenRouter batch at half the price (batch.py); WORKERS is raised so a step's whole fan-out goes in one
+batch, and NEWS_BATCH_BUDGET caps the run's spend. NEWS_DAILY_BUDGET overrides DAILY_BUDGET for such a
+run. collect.yml sets neither.
 """
 import argparse
 import json
@@ -25,15 +31,16 @@ from datetime import datetime, timedelta, timezone
 
 import requests
 
+import batch
 from collect import ROOT, SITE, build_site, iso
 
 MODEL = "anthropic/claude-haiku-5.5"
 PROMPT_VERSION = "gate_v3"
 API_URL = "https://openrouter.ai/api/v1/chat/completions"
 CHUNK = 30
-WORKERS = 8
+WORKERS = 2000 if batch.enabled() else 8   # batch mode: a step's whole fan-out waits in one batch
 RUN_BUDGET = 0.20    # USD per run; RSS alone is about $0.11 a day (~6,900 headlines)
-DAILY_BUDGET = 0.50  # USD per UTC day, summed from scores/costs.jsonl
+DAILY_BUDGET = float(os.environ.get("NEWS_DAILY_BUDGET", "0.50"))  # USD per UTC day, from scores/costs.jsonl
 SOURCES = ("archive", "gdelt")   # RSS and GDELT records, same shape
 SCORES = ROOT / "scores"
 COSTS = SCORES / "costs.jsonl"
@@ -106,15 +113,25 @@ def parse_scores(content, n):
     return out
 
 
-def chat(model, system, user, max_tokens, api_key=None):
-    """One chat completion. Returns (content, finish_reason, usage). Retries transient errors."""
-    body = {"model": model, "max_tokens": max_tokens,
+def chat(model, system, user, max_tokens, api_key=None, reasoning=False):
+    """One chat completion. Returns (content, finish_reason, usage). Retries transient errors.
+    reasoning=None leaves the model's thinking at its default (Sonnet 5.5's cannot be turned off)."""
+    body = {"max_tokens": max_tokens,
             "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
             "response_format": {"type": "json_object"},
-            # Haiku 5.5 reasons by default (effort "medium"); measured live, that spent
-            # the whole output budget thinking. Reasoning bills as output, so it is off.
-            "reasoning": {"enabled": False},
             "usage": {"include": True}}
+    if reasoning is False:
+        # Haiku 5.5 reasons by default (effort "medium"); measured live, that spent
+        # the whole output budget thinking. Reasoning bills as output, so it is off.
+        body["reasoning"] = {"enabled": False}
+    if batch.enabled():
+        try:
+            return batch.ask(model, body)
+        except batch.BatchError as e:
+            if "HTTP 402" in str(e):
+                raise InsufficientCredits(str(e)[:300])
+            raise
+    body = {"model": model, **body}
     headers = {"Authorization": f"Bearer {api_key or os.environ['OPENROUTER_API_KEY']}"}
     last = None
     for attempt in range(4):

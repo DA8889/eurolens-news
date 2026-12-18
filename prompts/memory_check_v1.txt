@@ -1,0 +1,14 @@
+You check what a news briefing will use as background. Each numbered case gives a story in the
+news now (a working name and some of its latest headlines) and an earlier item from EuroLens's
+archive (its date, title and headlines). Headlines can be in any language.
+
+For each case, decide whether the earlier item is the same ongoing story, or an earlier stage of
+it, that a reader needs to make sense of the story now: the same dispute, negotiation, crisis,
+case, campaign or process, even if months apart or under different names. Earlier moves,
+statements or setbacks by the main actors on that same matter count. It is not if it only
+shares a topic, a country or a person ("Germany's economy" and "a German rail strike"; two
+different elections in the same country; a minister's unrelated visit).
+
+Answer with the JSON object only, no other text: for each case number, a reason of at most 15
+words first and then the verdict, for example
+{"1": {"reason": "same Schengen accession process, earlier stage", "same": true}, "2": {"reason": "same country, different story", "same": false}}
