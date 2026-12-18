@@ -69,3 +69,18 @@ candidates:
   - {id: eu_europol_news, tier: eu, country: EU, name: "Europol: newsroom", lang: en, license: eu_reuse, urls: ["https://www.europol.europa.eu/media-press/newsroom", "https://www.europol.europa.eu/"]}
   - {id: eu_eib_press, tier: eu, country: EU, name: "European Investment Bank: press releases", lang: en, license: eu_reuse, urls: ["https://www.eib.org/en/press/all/index.rss"]}
   - {id: pan_euobserver, tier: broadcaster, country: "—", name: "EUobserver", lang: en, license: broadcaster_snippet, urls: ["https://euobserver.com/rss.xml", "https://euobserver.com/"]}
+
+  # ===================== CRUX SOURCE CHECK: HELD BACK (owner 2026-12-18) =====================
+  # Recommended by crux_check.py (17 Dec trial: 30+ headlines scored, 20%+ relevant at gate_v3) and
+  # live in sources.yaml for one day (17 to 18 Dec), then held back to keep the scoring volume down
+  # while only the weakest countries' outlets are added. Re-add one with add_source.py, then rename
+  # it to the id below so its items already in the archive keep the same feed id.
+  # Volumes are the trial's headlines a day. Overlap = items of the outlet already arriving through
+  # a gn_ feed in the archive's last 30 days.
+  - {id: el_bankingnews_gr, tier: broadcaster, country: EL, name: "bankingnews.gr", lang: el, license: broadcaster_snippet, urls: ["https://www.bankingnews.gr/rss"]}  # 315/day, 58% relevant; overlap 6
+  - {id: ro_stiripesurse, tier: broadcaster, country: RO, name: "Stiripesurse", lang: ro, license: broadcaster_snippet, urls: ["https://www.stiripesurse.ro/rss/stiri.xml"]}  # 356/day, 28%; the GitHub runner gets 403 (17 and 18 Dec), works from home
+  - {id: bg_fakti_bg, tier: broadcaster, country: BG, name: "Fakti.bg", lang: bg, license: broadcaster_snippet, urls: ["https://fakti.bg/feed"]}  # 301/day, 27%; overlap 15
+  - {id: el_topontiki_gr, tier: broadcaster, country: EL, name: "topontiki.gr", lang: el, license: broadcaster_snippet, urls: ["https://www.topontiki.gr/feed/"]}  # 158/day, 43%; overlap 6
+  - {id: el_enikos, tier: broadcaster, country: EL, name: "ENIKOS", lang: el, license: broadcaster_snippet, urls: ["https://www.enikos.gr/feed/"]}  # 199/day, 34%; overlap 11
+  - {id: es_hoy, tier: broadcaster, country: ES, name: "Hoy", lang: es, license: broadcaster_snippet, urls: ["https://www.hoy.es/rss/2.0/?section="]}  # 194/day, 33%; overlap 6; Vocento, shares copy with its sister papers
+  - {id: nl_rd_nl, tier: broadcaster, country: NL, name: "RD.nl", lang: nl, license: broadcaster_snippet, urls: ["https://www.rd.nl/rss-feed"]}  # 152/day, 28%; 403 on its first runner run, then fine
