@@ -28,7 +28,7 @@ from datetime import datetime, timedelta, timezone
 
 import numpy as np
 
-from collect import ROOT, SCORES, SITE, iso, read_archive
+from collect import ROOT, SCORES, SITE, iso, read_archive, read_tags
 
 # Tested 4 Nov 2026 against minishlab/potion-multilingual-128M, which is 12x faster but grouped
 # almost only within one language. This model embeds about 40 headlines a second on a laptop, so
@@ -38,6 +38,8 @@ MODEL_CACHE = ROOT / ".fastembed_cache"            # kept between GitHub runs by
 EMBEDDINGS = ROOT / ".events_cache" / "embeddings.npz"   # the window's vectors, likewise
 WINDOW_HOURS = 72
 MIN_RELEVANCE = 4     # wider than "Most relevant" (6) so coverage can lift underrated stories
+AI_STRAND = "ai"      # the News page's AI tab (owner 2026-12-19): headlines tagged with this strand (tag.py) join
+AI_MIN_RELEVANCE = 3  # the events from tag.py's own floor, so global AI news that scores 3 still forms its events
 THRESHOLD = 0.85      # cosine similarity to an event's centre; 0.80 merged whole topics, 0.90 split stories
 SHOW_MAX = 200
 EVENTS = ROOT / "events"
@@ -45,14 +47,17 @@ NOT_COUNTRIES = (None, "—", "EU")        # pan-European outlets count as outle
 
 
 def load_window(now):
-    """Scored headlines first seen in the window, oldest first, scores attached."""
+    """Scored headlines first seen in the window, oldest first, scores attached, and `ai` when tagged AI
+    (from AI_MIN_RELEVANCE, the rest from MIN_RELEVANCE)."""
     cutoff, end = iso(now - timedelta(hours=WINDOW_HOURS)), iso(now)
     scores = {s["id"]: s for s in read_archive(now, 4, SCORES)}
+    tags = read_tags(now, 4)
     items = []
     for r in read_archive(now, 4):
         s = scores.get(r["id"])
-        if cutoff <= r["fetched_at"] <= end and s and s["relevance"] >= MIN_RELEVANCE:
-            items.append({**r, "relevance": s["relevance"], "significance": s["significance"]})
+        ai = AI_STRAND in tags.get(r["id"], ())
+        if cutoff <= r["fetched_at"] <= end and s and s["relevance"] >= (AI_MIN_RELEVANCE if ai else MIN_RELEVANCE):
+            items.append({**r, "relevance": s["relevance"], "significance": s["significance"], "ai": ai})
     return sorted(items, key=lambda r: (r["fetched_at"], r["id"]))
 
 
@@ -108,6 +113,24 @@ def group(vecs, threshold):
     return labels
 
 
+def outlet_key(name):
+    """An outlet read directly and through Google News is one outlet, as on the app (newsModel.outletKey).
+
+    >>> outlet_key("Spiegel (via Google News)") == outlet_key("SPIEGEL")
+    True
+    """
+    return name.removesuffix(" (via Google News)").lower()
+
+
+def rank(significance, countries):
+    """An event's rank: its best significance plus a coverage bonus, 1 country +0, 2 +1, 4 +2, 8 or more +3.
+
+    >>> rank(6, ["AT", "DE", "FR", "IT"]), rank(6, [])
+    (8.0, 6)
+    """
+    return round(significance + min(3.0, math.log2(len(countries))) if countries else significance, 2)
+
+
 def build_events(items, vecs, labels):
     """Event records, best first. `shown` marks those for the Events view."""
     members = {}
@@ -123,7 +146,7 @@ def build_events(items, vecs, labels):
         head = items[idx[max(english, key=lambda n: sims[n]) if english else best]]
         group_items = [items[i] for i in idx]
         countries = sorted({r["source_country_raw"] for r in group_items} - set(NOT_COUNTRIES))
-        outlets = {r["source_name"].lower() for r in group_items}
+        outlets = {outlet_key(r["source_name"]) for r in group_items}
         relevance = max(r["relevance"] for r in group_items)
         significance = max(r["significance"] for r in group_items)
         events.append({
@@ -133,9 +156,11 @@ def build_events(items, vecs, labels):
             "articles": len(idx), "outlets": len(outlets), "countries": countries,
             "relevance": relevance, "significance": significance,
             "days": dict(sorted(Counter(r["fetched_at"][:10] for r in group_items).items())),   # headlines per day
-            # coverage bonus: 1 country +0, 2 +1, 4 +2, 8 or more +3
-            "rank": round(significance + min(3.0, math.log2(len(countries))) if countries else significance, 2),
+            "rank": rank(significance, countries),
             "shown": len(outlets) >= 2 and (relevance >= 6 or (len(countries) >= 3 and relevance >= MIN_RELEVANCE)),
+            # the AI tab (stories.ai_events): at least half its headlines tagged AI, so a long story that one
+            # headline ties to AI (Russia's sabotage, with "AI" in one outlet's angle) stays off it
+            "ai": 2 * sum(1 for r in group_items if r.get("ai")) >= len(group_items),
             "members": sorted(({k: r[k] for k in ("id", "title", "url", "source_name", "source_country_raw",
                                                    "lang", "relevance", "significance", "published_at", "fetched_at")}
                                for r in group_items), key=lambda m: (-m["significance"], m["fetched_at"])),
@@ -149,7 +174,7 @@ def write(now, events, seconds):
     SITE.mkdir(exist_ok=True)
     (SITE / "events.json").write_text(json.dumps(
         {"updated": iso(now), "window_hours": WINDOW_HOURS, "threshold": THRESHOLD, "model": EMBED_MODEL,
-         "events": [{k: v for k, v in e.items() if k != "shown"} for e in shown[:SHOW_MAX]]},
+         "events": [{k: v for k, v in e.items() if k not in ("shown", "ai")} for e in shown[:SHOW_MAX]]},
         ensure_ascii=False), encoding="utf-8")
     snap = EVENTS / f"{now:%Y}" / f"{now:%m}" / f"{now:%Y-%m-%d}.json"
     if not snap.exists():

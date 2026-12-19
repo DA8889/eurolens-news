@@ -5,7 +5,10 @@
 
 Candidates are headlines with relevance >= MIN_RELEVANCE. Each call sends CHUNK of them with
 the strand list (prompts/PROMPT_VERSION.txt); Haiku returns the strands each belongs to, and
-most belong to none. Exact-duplicate titles are asked once. Only headlines with a strand are
+most belong to none. Exact-duplicate titles are asked once. A strand in CONFIRM is asked twice
+(owner 2026-12-19): headlines given it are sent again in calls of their own, and keep it only if
+the second answer gives it too, since a call of 40 headlines now and then marks a stray one
+(the ECB's rate rise as AI). Only headlines with a strand are
 written, to tags/YYYY/MM/<item's archive day>.jsonl:
     {"id", "strands", "version", "fetched_at", "tagged_at"}
 tags/progress.json holds the strands version (a hash of the prompt and strands.yaml), the
@@ -37,6 +40,7 @@ MIN_RELEVANCE = 3      # below "Most relevant" (6): small European company news 
 CHUNK = 40
 RUN_BUDGET = 0.05      # USD per run; about $0.03 a day (~4,300 headlines at relevance 3+)
 BACKFILL_DAYS = 3      # after a strands.yaml change; about $0.09
+CONFIRM = ("ai",)      # strands asked twice (the AI tab's); part of the version, so a change tags the back-fill again
 PROGRESS = TAGS / "progress.json"
 
 
@@ -55,7 +59,7 @@ def system_prompt(strands):
 
 
 def version(system):
-    return hashlib.sha1(system.encode("utf-8")).hexdigest()[:12]
+    return hashlib.sha1(f"{system}|confirm:{','.join(CONFIRM)}".encode("utf-8")).hexdigest()[:12]
 
 
 def parse_tags(content, n, ids):
@@ -114,6 +118,20 @@ def tag_all(records, system, ids, meter):
     return out, complete
 
 
+def confirm(got, records, system, ids, meter):
+    """`got` with each CONFIRM strand kept only where a second call gives it again, and whether that call answered.
+    A headline whose second call failed loses the strand; with the run incomplete, it is asked again next run."""
+    again = [r for r in records if set(got.get(r["id"], ())) & set(CONFIRM)]
+    if not again:
+        return got, True
+    second, complete = tag_all(again, system, ids, meter)
+    out = dict(got)
+    for r in again:
+        twice = second.get(r["id"], ())
+        out[r["id"]] = [s for s in got[r["id"]] if s not in CONFIRM or s in twice]
+    return out, complete
+
+
 def test(path, repeats):
     """Tag the gold rows `repeats` times; Y rows need their strand in most runs, N rows in none."""
     strands = load_strands()
@@ -124,7 +142,7 @@ def test(path, repeats):
                               "source_country_raw": g["country"] or None, "source_name": g["source"] or None}
                     for g in gold}.values())
     meter = Meter(budget=0.20)
-    runs = [tag_all(records, system, ids, meter)[0] for _ in range(repeats)]
+    runs = [confirm(tag_all(records, system, ids, meter)[0], records, system, ids, meter)[0] for _ in range(repeats)]
     passed = 0
     for g in gold:
         hits = sum(1 for run in runs if (run.get(g["id"]) if g["strand"] == "any" else g["strand"] in run.get(g["id"], [])))
@@ -169,6 +187,8 @@ def main():
     meter = Meter(budget)
     try:
         got, complete = tag_all(records, system, ids, meter)
+        got, confirmed = confirm(got, records, system, ids, meter)
+        complete = complete and confirmed
     except InsufficientCredits as e:
         print(f"tag: OpenRouter credits exhausted, stopping ({e})", file=sys.stderr)
         got, complete = {}, False

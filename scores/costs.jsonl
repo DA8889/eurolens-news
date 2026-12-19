@@ -4,3 +4,19 @@
 {"date": "2026-12-18", "run_at": "2026-12-18T15:26:09Z", "job": "pairs", "cost": 0.174298, "calls": 492, "checked": 9850, "proposed": 1118, "tagged": 211, "tagged_eu": 183, "pending": 9850, "complete": true, "version": "4cdf12e8245b"}
 {"date": "2026-12-18", "run_at": "2026-12-18T15:26:24Z", "job": "summaries", "cost": 0.01687, "calls": 92}
 {"date": "2026-12-18", "run_at": "2026-12-18T15:26:24Z", "job": "stories", "cost": 0.011958, "calls": 44}
+{"date": "2026-12-19", "run_at": "2026-12-19T15:23:32Z", "cost": 0.075067, "calls": 297, "pending": 9445, "titles": 8870, "scored": 9415, "unscored": 30, "budget_hit": false}
+{"date": "2026-12-19", "run_at": "2026-12-19T15:35:42Z", "job": "tag", "cost": 0.091856, "calls": 423, "checked": 17828, "tagged": 3123, "pending": 17916, "complete": false, "version": "d94a526d899a"}
+{"date": "2026-12-19", "run_at": "2026-12-19T15:54:05Z", "job": "pairs", "cost": 0.069587, "calls": 201, "checked": 4055, "proposed": 347, "tagged": 79, "tagged_eu": 18, "pending": 4055, "complete": true, "version": "4cdf12e8245b"}
+{"date": "2026-12-19", "run_at": "2026-12-19T15:54:05Z", "job": "standfirsts", "cost": 0.031395, "calls": 403}
+{"date": "2026-12-19", "run_at": "2026-12-19T15:54:05Z", "job": "summaries", "cost": 0.019145, "calls": 102}
+{"date": "2026-12-19", "run_at": "2026-12-19T15:54:05Z", "job": "stories", "cost": 0.008623, "calls": 34}
+{"date": "2026-12-19", "run_at": "2026-12-19T18:18:44Z", "job": "tag", "cost": 0.099537, "calls": 450, "checked": 17828, "tagged": 3020, "pending": 17916, "complete": false, "version": "9b4aabadb5c3"}
+{"date": "2026-12-19", "run_at": "2026-12-19T18:18:46Z", "job": "standfirsts", "cost": 0.040707, "calls": 526}
+{"date": "2026-12-19", "run_at": "2026-12-19T18:18:46Z", "job": "stories", "cost": 0.000162, "calls": 2}
+{"date": "2026-12-19", "run_at": "2026-12-19T19:05:36Z", "job": "standfirsts", "cost": 0.002742, "calls": 39}
+{"date": "2026-12-19", "run_at": "2026-12-19T19:05:36Z", "job": "stories", "cost": 8.1e-05, "calls": 1}
+{"date": "2026-12-19", "run_at": "2026-12-19T19:35:55Z", "job": "standfirsts", "cost": 0.002641, "calls": 19}
+{"date": "2026-12-19", "run_at": "2026-12-19T19:38:32Z", "job": "standfirsts", "cost": 0.000216, "calls": 2}
+{"date": "2026-12-19", "run_at": "2026-12-19T20:09:09Z", "job": "people", "cost": 0.027448, "calls": 493}
+{"date": "2026-12-19", "run_at": "2026-12-19T20:25:30Z", "job": "people", "cost": 0.003403, "calls": 25}
+{"date": "2026-12-19", "run_at": "2026-12-19T20:26:36Z", "job": "people", "cost": 0.001388, "calls": 10}

@@ -1,0 +1,1266 @@
+{
+ "date": "2026-12-19",
+ "made_at": "2026-12-19T18:06:40Z",
+ "window_hours": 24,
+ "model": "anthropic/claude-sonnet-5.5",
+ "prompt": "daily_brief_v2",
+ "checker": "anthropic/claude-haiku-5.5",
+ "check_prompt": "summary_check_v1",
+ "bottom_line": [
+  {
+   "text": "Romania's president says Russia is without doubt behind drone attacks on three merchant ships in or near Romania's Black Sea waters, and Emmanuel Macron and Antonio Costa condemned the strikes.",
+   "sources": [
+    "L33",
+    "L32"
+   ]
+  },
+  {
+   "text": "Russian attacks killed people in Ukraine, and Orlen named Russia as the most likely source of a cyberattack on its petrol stations.",
+   "sources": [
+    "L3",
+    "L1"
+   ]
+  },
+  {
+   "text": "France's parliament completed passage of the 2027 state budget after four no-confidence motions from the far left failed to win enough support.",
+   "sources": [
+    "L76"
+   ]
+  },
+  {
+   "text": "A new day of protests against the high cost of living began in France on 19 December, and authorities deployed police and gendarmes across the country.",
+   "sources": [
+    "L87"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "candidate": "K3",
+   "title": "Romania blames Russia for drone attacks on three merchant ships",
+   "bottom_line": [
+    {
+     "text": "Romanian President Nicușor Dan said Russia is without doubt responsible for drone attacks on three merchant ships in or near Romania's Black Sea waters.",
+     "sources": [
+      "L33"
+     ]
+    },
+    {
+     "text": "Emmanuel Macron and European Council President Antonio Costa condemned the strikes.",
+     "sources": [
+      "L32"
+     ]
+    }
+   ],
+   "details": [
+    {
+     "text": "Dan said the flight path of the drones is proof that they were Russian.",
+     "sources": [
+      "L124"
+     ]
+    },
+    {
+     "text": "Raed Arafat, a Romanian interior ministry official, said the attacks happened near the Romanian–Ukrainian border. The captain of one ship is missing.",
+     "sources": [
+      "L41"
+     ]
+    },
+    {
+     "text": "Romania's foreign ministry said Russia's destabilising actions have \"direct consequences for the security of Romania\".",
+     "sources": [
+      "L37"
+     ]
+    },
+    {
+     "text": "Costa called the actions reckless and said freedom of navigation in the Black Sea must be guaranteed. Pravda reported that allied fighter jets also took off.",
+     "sources": [
+      "L31",
+      "L40"
+     ]
+    }
+   ],
+   "background": [],
+   "why_it_matters": [
+    {
+     "text": "The ships were hit in Romanian territorial waters, and Romania's foreign ministry ties the attacks to its own security.",
+     "sources": [
+      "L33",
+      "L37"
+     ]
+    }
+   ],
+   "next": [],
+   "open": {
+    "text": "No Russian reply to the accusation is reported, and Yle separately reports that Russia blames Ukraine for tensions in the Black Sea.",
+    "sources": [
+     "L10"
+    ]
+   },
+   "visual": null,
+   "storyline": "d71a6203f6becb36810adb538b6399f71fc6bf9d",
+   "event": null
+  },
+  {
+   "candidate": "K1",
+   "title": "Russian strikes kill people in Ukraine; Orlen blames Russia for cyberattack",
+   "bottom_line": [
+    {
+     "text": "Russian missiles and drones killed people in the Cherkasy, Zaporizhzhia and Donetsk regions, according to Ukrainian authorities.",
+     "sources": [
+      "L3"
+     ]
+    },
+    {
+     "text": "Orlen named Russia as the most likely source of a cyberattack that has kept its petrol stations in Slovakia closed.",
+     "sources": [
+      "L1"
+     ]
+    }
+   ],
+   "details": [
+    {
+     "text": "BNT reported that Ukraine was hit overnight by three ballistic missiles and more than 150 drones, and that a residential block was struck in Zaporizhzhia.",
+     "sources": [
+      "L7"
+     ]
+    },
+    {
+     "text": "Ukraine's security service, the SBU, charged a man over the car bomb in Kyiv on 11 December that killed a senior officer and three other servicemen. It says Russian intelligence ordered it.",
+     "sources": [
+      "L5"
+     ]
+    },
+    {
+     "text": "Orlen has restored operations at 30 of its petrol stations in Lithuania.",
+     "sources": [
+      "L1"
+     ]
+    },
+    {
+     "text": "The UN says civilian deaths in Ukraine in the first ten months of the year exceeded the total for all of 2025.",
+     "sources": [
+      "L13"
+     ]
+    }
+   ],
+   "background": [
+    {
+     "text": "Earlier, Putin warned Western leaders not to provoke Moscow and promised a response to any attack. Zelensky had also spoken with Donald Trump about a ceasefire, according to Onet.",
+     "sources": [
+      "E2",
+      "E4"
+     ]
+    }
+   ],
+   "why_it_matters": [
+    {
+     "text": "The strikes hit civilians in Ukraine, and the cyberattack affects fuel sales in Slovakia and Lithuania.",
+     "sources": [
+      "L13",
+      "L1"
+     ]
+    }
+   ],
+   "next": [],
+   "open": {
+    "text": "A security expert quoted by Czech Radio said forensic evidence must be awaited before the cyberattack is pinned on Russia.",
+    "sources": [
+     "L1"
+    ]
+   },
+   "visual": null,
+   "storyline": "2c7c5f19f567194a5fa16dd76bcd40970293c5b4",
+   "event": null
+  },
+  {
+   "candidate": "K9",
+   "title": "France's parliament adopts 2027 budget as no-confidence motions fail",
+   "bottom_line": [
+    {
+     "text": "France's parliament has completed passage of the 2027 state budget after the government survived no-confidence motions.",
+     "sources": [
+      "L76"
+     ]
+    },
+    {
+     "text": "The minority government used a special constitutional provision to pass it without a vote.",
+     "sources": [
+      "L76"
+     ]
+    }
+   ],
+   "details": [
+    {
+     "text": "Four final motions from the far left failed, bringing the total survived by Prime Minister Sébastien Lecornu's government to 14.",
+     "sources": [
+      "L76",
+      "L81"
+     ]
+    },
+    {
+     "text": "Euronews reported that the National Rally acted as \"kingmaker\" in the censure votes. It said the state and social security budgets both won final approval before Christmas.",
+     "sources": [
+      "L78"
+     ]
+    }
+   ],
+   "background": [],
+   "why_it_matters": [
+    {
+     "text": "RTV SLO said the outcome was expected to calm investors who had worried about political, economic and social instability before next year's presidential election.",
+     "sources": [
+      "L79"
+     ]
+    }
+   ],
+   "next": [],
+   "open": null,
+   "visual": null,
+   "storyline": "fde3e8fbe6972aa154762e42c6057d8ea7c80b77",
+   "event": null
+  },
+  {
+   "candidate": "K10",
+   "title": "France deploys 70,000 police for 19 December cost-of-living protests",
+   "bottom_line": [
+    {
+     "text": "A new day of protests against the high cost of living began in France on 19 December.",
+     "sources": [
+      "L87"
+     ]
+    },
+    {
+     "text": "Authorities deployed police and gendarmes across the country.",
+     "sources": [
+      "L87"
+     ]
+    },
+    {
+     "text": "Authorities fear riots, according to HRT.",
+     "sources": [
+      "L91"
+     ]
+    }
+   ],
+   "details": [
+    {
+     "text": "A court confirmed the ban on the Paris route between République and Nation. The police prefecture had offered a static rally at cours de Vincennes instead.",
+     "sources": [
+      "L97"
+     ]
+    },
+    {
+     "text": "The CGT union said it is not calling on members to join the Paris rally, calling it a \"trap\".",
+     "sources": [
+      "L89",
+      "L90"
+     ]
+    },
+    {
+     "text": "Le Monde reported systematic searches at Place de la République in Paris and a tense atmosphere in Marseille.",
+     "sources": [
+      "L88"
+     ]
+    }
+   ],
+   "background": [
+    {
+     "text": "The government banned gatherings in city centres and near shopping areas. The yellow vest coordination called the ban on its route \"a declaration of war\", according to Le Figaro.",
+     "sources": [
+      "E7",
+      "E8"
+     ]
+    }
+   ],
+   "why_it_matters": [],
+   "next": [],
+   "open": {
+    "text": "Coverage so far reports preparations and the start of the day, not how it ended.",
+    "sources": [
+     "L87"
+    ]
+   },
+   "visual": null,
+   "storyline": "4fc3c79a887dbc915c18a55341473436afeb5cd7",
+   "event": null
+  },
+  {
+   "candidate": "K16",
+   "title": "German states vote to set up working group on AfD ban",
+   "bottom_line": [
+    {
+     "text": "Twelve of Germany's 16 states in the Bundesrat voted for a working group to examine a ban on the AfD.",
+     "sources": [
+      "L131"
+     ]
+    },
+    {
+     "text": "This is a review, not the start of ban proceedings.",
+     "sources": [
+      "L129"
+     ]
+    }
+   ],
+   "details": [
+    {
+     "text": "The Bundesrat is the upper house, where the 16 states are represented. The vote followed a long and lively debate, according to ARD.",
+     "sources": [
+      "L130",
+      "L131"
+     ]
+    },
+    {
+     "text": "The working group brings together the federal government and the states.",
+     "sources": [
+      "L128"
+     ]
+    },
+    {
+     "text": "Sveriges Radio said it would also look at other legal measures against the party. According to bnr.nl, the AfD reacted with pleasure.",
+     "sources": [
+      "E12",
+      "E13"
+     ]
+    }
+   ],
+   "background": [],
+   "why_it_matters": [
+    {
+     "text": "The vote opens a formal legal review of whether the AfD could be banned under Germany's constitution.",
+     "sources": [
+      "E11"
+     ]
+    }
+   ],
+   "next": [],
+   "open": {
+    "text": "The coverage does not say how long the review will take or whether a ban proceeding would follow.",
+    "sources": [
+     "L129"
+    ]
+   },
+   "visual": null,
+   "storyline": "45f67e3346338f5c4ec23ddc65b37326c35cd852",
+   "event": null
+  }
+ ],
+ "also": [
+  {
+   "candidate": "K12",
+   "text": "Valeriy Zaluzhny, Ukraine's ambassador to the UK, has reportedly resigned, but a presidential adviser said Volodymyr Zelensky had not yet received a resignation.",
+   "sources": [
+    "L103",
+    "L104"
+   ],
+   "storyline": "00b2cc8fb8fa16b7dd1478b7294abbafda19fa67",
+   "event": null
+  },
+  {
+   "candidate": "K6",
+   "text": "The Trump administration notified Congress of arms sales to Israel worth nearly $7 billion despite objections from prominent Democrats, according to the New York Times.",
+   "sources": [
+    "L61",
+    "L59"
+   ],
+   "storyline": "9e07c81cdbe5e685a0f0926ff0f55e8a8b918fba",
+   "event": null
+  },
+  {
+   "candidate": "K2",
+   "text": "Donald Trump said something \"very dramatic and positive\" will happen in Cuba within two years, while CNN reports the US is preparing a possible military operation there.",
+   "sources": [
+    "L17",
+    "L18"
+   ],
+   "storyline": "428f398fd2179ab964050b99cb8c50da2903ffd4",
+   "event": null
+  },
+  {
+   "candidate": "K18",
+   "text": "Bpost is investigating a cybersecurity incident that stops online shops creating new shipments, and De Standaard reports that personal data of more than 600,000 Belgians was hacked at the federal finance service.",
+   "sources": [
+    "L135",
+    "L136"
+   ],
+   "storyline": "c62c03b7015953937140e41d31fc2a4e02846e53",
+   "event": null
+  }
+ ],
+ "sources": {
+  "E2": {
+   "kind": "earlier",
+   "candidate": "K1",
+   "id": "3385c59e1c5bb09b16022fb51f50a13005eb2152",
+   "title": "Rússia. Putin garante resposta a qualquer agressão",
+   "title_en": "Russia: Putin promises a response to any attack",
+   "url": "https://www.rtp.pt/noticias/mundo/russia-putin-garante-resposta-a-qualquer-agressao_v1786371",
+   "outlet": "RTP noticias",
+   "country": "PT",
+   "date": "2026-12-18"
+  },
+  "E4": {
+   "kind": "earlier",
+   "candidate": "K1",
+   "id": "4d0edfadd194d668ff0a35055c96a9541594a4bb",
+   "title": "Zełenski rozmawiał z Trumpem o rozejmie z Rosją. Padła propozycja",
+   "title_en": null,
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSGhjY0p5Nm91U0hhM2taWHBJMVNMQVluRzNCZzY4aTI3ZlhUYmNYZlBnOEM1OWFZWmxXOXdlRWxYMUtGU3VoYXlTek05V1dFbHlVczhoV0JLQUo4ei1PNGxOVi02bGM5WWFtY0d3NExkOFByeWRMQ3F2V2FXZFFjbWtBR1NzSGJZT3pvTTZLd1NtOWg0c1h6dlFhcnBSOXBWSFp0YXpvdXUzMlZXbVBKTmFtU2JGZw?oc=5",
+   "outlet": "Wiadomości Onet (via Google News)",
+   "country": "PL",
+   "date": "2026-12-18"
+  },
+  "E7": {
+   "kind": "earlier",
+   "candidate": "K10",
+   "id": "0b43d814ae2cd284457f9d1ddbe155ab869ffdc8",
+   "title": "Γαλλία: Σε κατάσταση συναγερμού ενόψει κινητοποιήσεων– Επί ποδός 70.000 αστυνομικοί υπό τον φόβο νέων επεισοδίων",
+   "title_en": null,
+   "url": "https://www.enikos.gr/international/gallia-se-katastasi-synagermou-enopsei-kinitopoiiseon-epi-podos-70-000-astynomikoi-ypo-ton-fovo-neon-epeisodion/2694424/",
+   "outlet": "ENIKOS",
+   "country": "EL",
+   "date": "2026-12-18"
+  },
+  "E8": {
+   "kind": "earlier",
+   "candidate": "K10",
+   "id": "603c6d390756b5c1c07923e5ef53c6c3405876cd",
+   "title": "Manifestation du 19 décembre à Paris : les gilets jaunes dénoncent «une déclaration de guerre» après l’interdiction de leur parcours",
+   "title_en": null,
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPaTdKSDIySUpUU0NiYjVKaDR2bnMzNVdLVWtEd0ZzTUVHWkF6UVEwaW5BZ2NSeTh0X1dOS3J5NEFZWkd2bVVBOEduV3A1UnlxTkh2YkJVaWw1N2VvRGhfV1RDT2llUGFzZEhzcmVDVFZrZTljWnF5RXYtaFh4c01saXNhVVAtQmZfSFRCbmF5czZDOEJKYU1lUjZ6Y3JRN2FSWUdvMTdEX0RmaTNXc2R1N21neXY0U2I3RXFEZFJ0Y21qTXU2ekNQZlZja3BYYUpPd2VoWHllTXJjSGQ4bVdYMzg5aUNKS3A1Rmc1cmhsc2ZKUVdPcTJ5OV9YTE9fUVVuTmZtUF9OZjBXUQ?oc=5",
+   "outlet": "Le Figaro (via Google News)",
+   "country": "FR",
+   "date": "2026-12-18"
+  },
+  "E11": {
+   "kind": "earlier",
+   "candidate": "K16",
+   "id": "ed1af532a82ca4734f6fb5f18c29b0070eb07b7f",
+   "title": "German states back commission to assess possible AfD ban",
+   "title_en": null,
+   "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+   "outlet": "BBC News",
+   "country": "GB",
+   "date": "2026-12-18"
+  },
+  "E12": {
+   "kind": "earlier",
+   "candidate": "K16",
+   "id": "c4fb4d85315de0711a3662f04d8f1fd2f5404791",
+   "title": "Förbud av det tyska ytterhögerpartiet AFD ska utredas",
+   "title_en": null,
+   "url": "https://www.sverigesradio.se/artikel/9368019",
+   "outlet": "Sveriges Radio (Ekot)",
+   "country": "SE",
+   "date": "2026-12-18"
+  },
+  "E13": {
+   "kind": "earlier",
+   "candidate": "K16",
+   "id": "02ad8e0c6867af742efa17683940537a11a67cfd",
+   "title": "Duitse Bondsraad start onderzoek naar verbod AfD, partij reageert verheugd",
+   "title_en": null,
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPclRWdWJ4bk9yMFMyUjIzRzgyLVQtS1N2OGxMZlZSZ2xSeGlYTGFXTVNEMnBhZ0l3dFlJLVlZSUdmZTZnYkowUldYS0FNT3gxZFM3VTd0QXhVVEJLSVZtWHU1WW1fYlJRWEtheGRMWVpqV1RuS2FRVGpmN2FnZng0aWR6VHo1WTdqMFdiZmZMYndMYjFtMjBhNGtMRjRwYVBOZ2trVnNxai0tbTJacmxGYnRYNWlzZVlzdk0xSFFKcFM?oc=5",
+   "outlet": "bnr.nl (via Google News)",
+   "country": "NL",
+   "date": "2026-12-18"
+  },
+  "L1": {
+   "kind": "new",
+   "candidate": "K1",
+   "id": "0c4bbcfdc78928cca6e16e59218e0db2bcdbaa57",
+   "title": "Riziko ruské sabotáže je vysoké, říká expert. Je podle něj nutné počkat na forenzní důkazy",
+   "title_en": "Risk of Russian sabotage is high, says expert; forensic evidence must be awaited",
+   "url": "https://www.irozhlas.cz/zpravy-svet/riziko-ruske-sabotaze-je-vysoke-rika-expert-je-podle-nej-nutne-pockat-na_2612191406_bod",
+   "outlet": "Cesky rozhlas (iROZHLAS)",
+   "country": "CZ",
+   "date": "2026-12-19"
+  },
+  "L3": {
+   "kind": "new",
+   "candidate": "K1",
+   "id": "d69162d66cf76b3b78ddc87df23ce31efaa443e4",
+   "title": "Po ruskih napadih v Ukrajini več mrtvih",
+   "title_en": "Several dead after Russian attacks in Ukraine",
+   "url": "https://www.rtvslo.si/svet/vojna-v-ukrajini/po-ruskih-napadih-v-ukrajini-vec-mrtvih/803785",
+   "outlet": "RTV SLO (MMC)",
+   "country": "SI",
+   "date": "2026-12-19"
+  },
+  "L5": {
+   "kind": "new",
+   "candidate": "K1",
+   "id": "d384fd10e314b7e44edc6c91da471759fc0b4b83",
+   "title": "Oekraïne: Rus zat achter autobom in Kyiv waarbij officier omkwam",
+   "title_en": "Ukraine: Russian behind car bomb in Kyiv that killed an officer",
+   "url": "https://nos.nl/l/2644623",
+   "outlet": "NOS",
+   "country": "NL",
+   "date": "2026-12-19"
+  },
+  "L7": {
+   "kind": "new",
+   "candidate": "K1",
+   "id": "96e572bb5369d90c7e3a6f74a715ea76b2c64cea",
+   "title": "Нова размяна на удари между Москва и Киев с жертви и ранени",
+   "title_en": "New exchange of strikes between Moscow and Kyiv, with casualties and wounded",
+   "url": "https://bntnews.bg/news/nova-razmyana-na-udari-mezhdu-moskva-i-kiev-s-zhertvi-i-raneni-1428331news.html",
+   "outlet": "BNT",
+   "country": "BG",
+   "date": "2026-12-19"
+  },
+  "L10": {
+   "kind": "new",
+   "candidate": "K1",
+   "id": "902b00a3ae36ed9fb645b52b1edc48a872ff2e3c",
+   "title": "Venäjä syyttää Ukrainaa jännitteistä Mustallamerellä",
+   "title_en": "Russia blames Ukraine for tensions in the Black Sea",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9SekhIc0JKWjhhakp3YWNXZzU3QnRwVWRXUXV4bU5hNFpyZVRTUVQwLWxVRGZVdk9YUVZGaTlhM1pnSHRFMWJYTGpsRGM2ZzdRemc?oc=5",
+   "outlet": "Yle (via Google News)",
+   "country": "FI",
+   "date": "2026-12-19"
+  },
+  "L13": {
+   "kind": "new",
+   "candidate": "K1",
+   "id": "53065ba5a24c764dd15c8e3d4a8d6adaa2438dfd",
+   "title": "ANO pārstāve intervijā LTV: Krievijas karā pret Ukrainu būtiski aug nogalināto civiliedzīvotāju skaits",
+   "title_en": "ANO representative tells LTV: the number of civilians killed in Russia's war against Ukraine is rising sharply",
+   "url": "https://www.lsm.lv/raksts/zinas/arzemes/19.12.2026-ano-parstave-intervija-ltv-krievijas-kara-pret-ukrainu-butiski-aug-nogalinato-civiliedzivotaju-skaits.a676507/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+   "outlet": "LSM (LV)",
+   "country": "LV",
+   "date": "2026-12-19"
+  },
+  "L17": {
+   "kind": "new",
+   "candidate": "K2",
+   "id": "ff40b836a2f3af0296d14d4a60207ac27702f737",
+   "title": "Trump: Na Kubi se bo v naslednjih dveh letih zgodilo nekaj zelo dramatičnega in pozitivnega",
+   "title_en": "Trump: Something very dramatic and positive will happen in Cuba in the next two years",
+   "url": "https://www.rtvslo.si/svet/s-in-j-amerika/trump-na-kubi-se-bo-v-naslednjih-dveh-letih-zgodilo-nekaj-zelo-dramaticnega-in-pozitivnega/803805",
+   "outlet": "RTV SLO (MMC)",
+   "country": "SI",
+   "date": "2026-12-19"
+  },
+  "L18": {
+   "kind": "new",
+   "candidate": "K2",
+   "id": "00e357ec881224476ee6dd03aefa79cb38e3034b",
+   "title": "Statele Unite pregătesc o posibilă operațiune militară în Cuba, potrivit CNN",
+   "title_en": "United States preparing a possible military operation in Cuba, CNN reports",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORHlyY29OZS10N1lMOFE1RGxyNDIxWm1GcU8zYzJqbzZMaUw0dGhTVXFRemo0TXFJeXBhbEtrQ1hqeEJwUWZzYno5bkd1TWpudklfY2tfYUpWVUh3TGNXWWVRZjJDQ2E0R1k2dkVlcFF5bW1iQXVidW10c3VPbE9DMTd6bll5SkRZdFJqeFNVRkY0ODA1SE5QYXM2QVJHRGo0MXkyQ29vRVhYX3dzMFdaZl9wR25pYTF4ZG9pcE53Wm5QeVRkdkhnTGdR?oc=5",
+   "outlet": "Agerpres (via Google News)",
+   "country": "RO",
+   "date": "2026-12-19"
+  },
+  "L31": {
+   "kind": "new",
+   "candidate": "K3",
+   "id": "a0f3c5f2d48f20ee10dc52d33f6eea7b8d11cdd5",
+   "title": "Romania: 'Ad attaccare le navi mercantili sono stati droni russi'. Il presidente Dan: 'E' un'aggressione di Mosca'",
+   "title_en": "Romania: 'Russian drones attacked the merchant ships.' President Dan: 'It is an aggression by Moscow'",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/19/romania-ad-attaccare-le-navi-mercantili-sono-stati-droni-russi.-il-presidente-dan_3097370b-40df-4bce-926d-71a848eea9aa.html",
+   "outlet": "ANSA",
+   "country": "IT",
+   "date": "2026-12-19"
+  },
+  "L32": {
+   "kind": "new",
+   "candidate": "K3",
+   "id": "5c0950cac1c819df0144806db326be8703b40134",
+   "title": "Trois navires marchands attaqués par des drones en mer Noire, la Roumanie accuse Moscou",
+   "title_en": "Three merchant ships attacked by drones in the Black Sea, Romania accuses Moscow",
+   "url": "https://www.franceinfo.fr/monde/europe/trois-navires-marchands-attaques-par-des-drones-en-mer-noire-la-roumanie-accuse-moscou_8336589.html#xtor=RSS-3-[lestitres]",
+   "outlet": "France Televisions (franceinfo)",
+   "country": "FR",
+   "date": "2026-12-19"
+  },
+  "L33": {
+   "kind": "new",
+   "candidate": "K3",
+   "id": "146a86ba2e3e08568f1c8915dc2fe7d4a04eeeaf",
+   "title": "Rumunjski predsjednik optužio Rusiju za napade dronovima na brodove u Crnom moru",
+   "title_en": "Romanian president accuses Russia of drone attacks on ships in the Black Sea",
+   "url": "https://vijesti.hrt.hr/eu/rumunjski-predsjednik-nicuor-dan-u-subotu-je-izjavio-kako-je-rusija-bez-ikakve-sumnje-odgovorna-za-napade-dronovima-na-tri-trgovacka-broda-u-rumunjskim-teritorijalnim-vodama-crnog-mora-ili-u-njihovoj-blizini-koji-su-se-dogodili-u-petak-13069537",
+   "outlet": "HRT vijesti",
+   "country": "HR",
+   "date": "2026-12-19"
+  },
+  "L37": {
+   "kind": "new",
+   "candidate": "K3",
+   "id": "f320d9306612848d063ca25e1baa7f1c4fc39149",
+   "title": "Roménia condena ataques contra navios nas suas águas e denuncia \"ameaça russa\"",
+   "title_en": "Romania condemns attacks on ships in its waters and points to a 'Russian threat'",
+   "url": "https://www.rtp.pt/noticias/mundo/romenia-condena-ataques-contra-navios-nas-suas-aguas-e-denuncia-ameaca-russa_n1786688",
+   "outlet": "RTP noticias",
+   "country": "PT",
+   "date": "2026-12-19"
+  },
+  "L40": {
+   "kind": "new",
+   "candidate": "K4",
+   "id": "74b2e199ef94f127cb2d173207e1d1a5fa7bc470",
+   "title": "Drony zasiahli tri lode pri pobreží Rumunska. Do vzduchu vzlietli aj stíhačky spojencov - Svet - Správy",
+   "title_en": "Drones hit three ships off Romania's coast. Allied fighter jets also took off",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTUY5Qk9OZ0QyaEJIYWhkRmVpdEFCbkRQQUo2ckpfTkJ4RkgwRjNJXzRkMlI1OUkzRGxhZ3hHYXU4NUJjZEVBR2pvZ2xBQ3hPZkZEd21Mdlhra1RjU3VSWXhjM3VmWGZlNTB4eWUzVHh2UDVtbWdNRHcxVXFIYnFPRWk3dWZhNWM5bFcwRHpPVS1yMTREUHFnbFNHX2FYOXJoS2E5aXk2N3pXYUs4V3RYVmxCYTlzVWpOZnhYNDZmWGhGOEpYQ013dzc0ZnpIN3hJ?oc=5",
+   "outlet": "Pravda (via Google News)",
+   "country": "SK",
+   "date": "2026-12-19"
+  },
+  "L41": {
+   "kind": "new",
+   "candidate": "K4",
+   "id": "dce0b166e8da134cd833fd9cfc89fae4d86e52a1",
+   "title": "Drie schepen aangevallen door drones in Zwarte Zee, kapitein vermist",
+   "title_en": "Three ships attacked by drones in the Black Sea, a captain is missing",
+   "url": "https://nos.nl/l/2644606",
+   "outlet": "NOS",
+   "country": "NL",
+   "date": "2026-12-19"
+  },
+  "L59": {
+   "kind": "new",
+   "candidate": "K6",
+   "id": "e8c759391b915910309c4ad7dd5dd38ddc627a7b",
+   "title": "Il Nyt: 'L'amministrazione Trump spinge l'iter per 7 miliardi in armi a Israele'",
+   "title_en": "NYT: The Trump administration is pushing through a $7 billion arms deal for Israel",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/19/il-nyt-lamministrazione-trump-spinge-liter-per-7-miliardi-in-armi-a-israele_40abe017-7d84-486d-abcd-7966b8072a86.html",
+   "outlet": "ANSA",
+   "country": "IT",
+   "date": "2026-12-19"
+  },
+  "L61": {
+   "kind": "new",
+   "candidate": "K6",
+   "id": "f1cb70a4f98695da43de44a85eb565127cdeb809",
+   "title": "NY Times: Trumpova administracija Izraelu šalje oružje vrijedno 7 milijardi dolara",
+   "title_en": "NY Times: Trump administration sends Israel weapons worth $7 billion",
+   "url": "https://vijesti.hrt.hr/svijet/ny-times-trumpova-administracija-izraelu-salje-oruzje-vrijedno-7-milijardi-dolara-13069089",
+   "outlet": "HRT vijesti",
+   "country": "HR",
+   "date": "2026-12-19"
+  },
+  "L76": {
+   "kind": "new",
+   "candidate": "K9",
+   "id": "7a8738e21f6bfaabd87ce3b27c3ef48d01a0dee6",
+   "title": "French parliament passes 2027 budget as no-confidence measures fail",
+   "title_en": null,
+   "url": "https://www.france24.com/en/french-parliament-passes-2027-budget-as-no-confidence-measures-fail",
+   "outlet": "France 24 (EN)",
+   "country": "FR",
+   "date": "2026-12-19"
+  },
+  "L78": {
+   "kind": "new",
+   "candidate": "K9",
+   "id": "b53e45d40a92b56b98e49dcaa263ae57d46489b9",
+   "title": "France's 2027 budget adopted after 14 no-confidence motions rejected",
+   "title_en": null,
+   "url": "https://www.euronews.com/2026/12/19/frances-2027-budget-adopted-after-14-no-confidence-motions-rejected",
+   "outlet": "Euronews",
+   "country": "—",
+   "date": "2026-12-19"
+  },
+  "L79": {
+   "kind": "new",
+   "candidate": "K9",
+   "id": "bc3dda38a614fd9d97b26b4f67077d52dea72dc5",
+   "title": "Francoska vlada vendarle spravila proračun za 2027 pod streho",
+   "title_en": "French government finally gets 2027 budget passed",
+   "url": "https://www.rtvslo.si/svet/evropa/francoska-vlada-vendarle-spravila-proracun-za-2027-pod-streho/803758",
+   "outlet": "RTV SLO (MMC)",
+   "country": "SI",
+   "date": "2026-12-19"
+  },
+  "L81": {
+   "kind": "new",
+   "candidate": "K9",
+   "id": "ace7f8ca7f6ef9f9e28c64707f752c22e016d239",
+   "title": "Γαλλία: Εγκρίθηκε ο προϋπολογισμός του 2027 – Η κυβέρνηση επιβίωσε από 14 προτάσεις μομφής",
+   "title_en": "France: the 2027 budget was approved, and the government survived 14 no-confidence motions.",
+   "url": "https://www.ertnews.gr/eidiseis/gallia-egkrithike-o-proypologismos-tou-2027-i-kyvernisi-epiviose-apo-14-protaseis-momfis/",
+   "outlet": "ERT (ertnews)",
+   "country": "EL",
+   "date": "2026-12-18"
+  },
+  "L87": {
+   "kind": "new",
+   "candidate": "K10",
+   "id": "7f8961647f8640cff84b6d6247c4f9e4f7c73235",
+   "title": "Le point sur les rassemblements à Paris et en régions pour la mobilisation du 19 décembre",
+   "title_en": "Overview of rallies in Paris and across France for the December 19 mobilization",
+   "url": "https://www.franceinfo.fr/societe/manifestations/le-point-sur-les-rassemblements-a-paris-et-en-regions-pour-la-mobilisation-du-19-decembre_8336592.html#xtor=RSS-3-[lestitres]",
+   "outlet": "France Televisions (franceinfo)",
+   "country": "FR",
+   "date": "2026-12-19"
+  },
+  "L88": {
+   "kind": "new",
+   "candidate": "K10",
+   "id": "835f8f0d6f73d72bbd13cbe3e6267d05a6e5b077",
+   "title": "EN DIRECT, mobilisations du 19 décembre : fouilles systématiques place de la République, à Paris ; ambiance tendue à Marseille",
+   "title_en": "LIVE, December 19 protests: systematic searches at Place de la République in Paris; tense atmosphere in Marseille.",
+   "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxObm4tYlBITUVHNlJ0ZUk5Q3dpVEU4d0ZYdEhkYnY5dWstNjZUZUJuX3cyU1E0Y1NwWWI2Q2RDdERjTEhodF9ZQTd1WmFhekxlNTEtQjdvQ2ZaVWt4a2J1bkxvcFR6dDY5bllqVjNKU3R3STFpdkZrNWttam1LaWE0cFY4T0JQbnJ3a0Y3SFJGMEs4dXFHR2ZzZDhJaTUtVVNxRThGeFY1YzNnZm4tRWUzUDlTSHpPLTVReFFnYXVPenR5dm1SQW9xdTZGUlVYZWhZalpIb29TUTNPVHFBcWJZYWJhZmFRX1Q0YTdwZ0lDcHpHS1luZHBPZXZxcm1vSUx4ODB5SWJKUUFPZFNCUlJ6dWVudGdjZFNIX0Z0YmsyWm1nR0cwczA4Q0hYbVpKM3J0ZHE5OHA0T2w0dGlkSG9ybTVpY1d2VHhVRGNvRl82NnNEMVNiRGt5c2FPemxWaWJJT0E?oc=5",
+   "outlet": "Le Monde.fr (via Google News)",
+   "country": "FR",
+   "date": "2026-12-19"
+  },
+  "L89": {
+   "kind": "new",
+   "candidate": "K10",
+   "id": "5d8361b48a8cbffa1c3f4e66f326287ee80e83a9",
+   "title": "Manifestations partout en France : la CGT refuse d’appeler au rassemblement statique à Paris, qualifié de « nasse",
+   "title_en": "Protests across France: CGT refuses to call for a static rally in Paris, calling it a 'trap'",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcnZLaUE1OE1WLTFKeXAyNWoxeXZicXAzQUd1MjdCaEZ1S3lOUHljWlR3dTZHQTVnWjI0dmlyYnJNUXA0SXBFTmVHYVdBNDhFckVDVFdKLUpkLU1ZNWNTR2plbzBoTkZsWkFHLUJ3QkZrWjFDWU9lS0drSk80SU9aZ0hKcGtyek84THRUc0RVR0l6U0d2amw2RU9fNVFaTzYzV3FILU1TZjFiN2NlZkNXellqOW1WZ3BNODVUQw?oc=5",
+   "outlet": "Le Soir (via Google News)",
+   "country": "BE",
+   "date": "2026-12-19"
+  },
+  "L90": {
+   "kind": "new",
+   "candidate": "K10",
+   "id": "eb82d9a0f97e5728a2224b8551872f0cb7d48078",
+   "title": "DIRECT. Manifestations du 19 décembre: la CGT \"n'appelle pas\" à rejoindre le rassemblement à Paris",
+   "title_en": "LIVE. December 19 protests: the CGT says it is not calling on members to join the rally in Paris.",
+   "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPbzJfZ0FRS0I1UVhueHI4MGRLSGZ0WXJnWS1XS09OcUdscFZZVVJ6WHdLb2ZZOGktTE5PajBVMWZ2eF9oaTJZYTFZOEM0UmNvOU5hUWFzamE1OVA2TmhfNlZjakZHRkwwTkNLWGU1N29hMFNjeFJjUVA4NWFzT0Jsd1NvWkRVSkdRMElVdVhuT2JFNTlxQk5Fek5lM24xRmRWdG5SbHRTeTlQaDBTcnZ0TG1kbU04QlVSeVYtTk1UNXFXZVBwS1E0NkFoNzV0ZlZ6eGVOQW9ZSlVGci05M0FGdVM2Mk9GamJCTV9GWklFQ3hEZm5laGFhejJaR0k3NjFlV2lMMmdPY2plaDJLeTJJOGMzV0VBdENVcG1ITldXNDVHdm1WNlh1c2tGYnBodzI1bnZkS1hELVU?oc=5",
+   "outlet": "BFM (via Google News)",
+   "country": "FR",
+   "date": "2026-12-19"
+  },
+  "L91": {
+   "kind": "new",
+   "candidate": "K10",
+   "id": "2138c4ccf5bafdcdce9f2ed3d8c2461033f25375",
+   "title": "Najavljeni novi prosvjedi u Francuskoj, vlast strahuje od nereda",
+   "title_en": "New protests announced in France, authorities fear riots",
+   "url": "https://vijesti.hrt.hr/eu/najavljeni-novi-prosvjedi-u-francuskoj-vlast-strahuje-od-nereda-13069135",
+   "outlet": "HRT vijesti",
+   "country": "HR",
+   "date": "2026-12-19"
+  },
+  "L97": {
+   "kind": "new",
+   "candidate": "K10",
+   "id": "70bfb31a555bd54d5339c8d251ab4289724d454d",
+   "title": "Mobilisation du samedi 19 décembre : la justice confirme l'interdiction du parcours entre République et Nation à Paris",
+   "title_en": "December 19 mobilization: court confirms ban on route between Republique and Nation in Paris",
+   "url": "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-samedi-19-decembre-la-justice-confirme-l-interdiction-du-parcours-entre-republique-et-nation-a-paris_8335875.html#xtor=RSS-3-[lestitres]",
+   "outlet": "France Televisions (franceinfo)",
+   "country": "FR",
+   "date": "2026-12-18"
+  },
+  "L103": {
+   "kind": "new",
+   "candidate": "K12",
+   "id": "89bcb0c5a29d1c758ab1b015ac93a52466d7e9d8",
+   "title": "Bývalý velitel ukrajinské armády Zalužnyj rezignuje na post velvyslance v Británii, uvádějí média",
+   "title_en": "Former Ukrainian army commander Zaluzhny resigns as ambassador to Britain, media report",
+   "url": "https://www.irozhlas.cz/zpravy-svet/byvaly-velitel-ukrajinske-armady-zaluznyj-rezignuje-na-post-velvyslance-v_2612182209_jor",
+   "outlet": "Cesky rozhlas (iROZHLAS)",
+   "country": "CZ",
+   "date": "2026-12-18"
+  },
+  "L104": {
+   "kind": "new",
+   "candidate": "K12",
+   "id": "47dcc03dd75ad10da871488b6ae8dd893c8d1f7e",
+   "title": "Zalužnyj rezignuje na post velvyslance v Británii, uvádějí média",
+   "title_en": "Zaluzhny reportedly resigns as ambassador to Britain, media say.",
+   "url": "https://ct24.ceskatelevize.cz/clanek/svet/zaluznyj-rezignuje-na-post-velvyslance-v-britanii-uvadeji-media-380602",
+   "outlet": "Ceska televize (CT24)",
+   "country": "CZ",
+   "date": "2026-12-18"
+  },
+  "L124": {
+   "kind": "new",
+   "candidate": "K15",
+   "id": "74c157bc490c71993710e7e1d8b164c5cdcb434f",
+   "title": "VIDEO Nicușor Dan: Dronele care au lovit ieri navele comerciale sunt rusești; dovadă e traiectoria lor",
+   "title_en": "Nicusor Dan: drones that hit commercial ships yesterday are Russian; their trajectory is proof",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMkFLcTlBODVWR0IzYV82dEVucF9Uc3VhcmgwQ3BJYVlaTm9QSlQ4WDZOdEN3cDVqWXkxOVlBTm9kSGNnYXVzWlVUVG5ET2FjaEFvdUltOVozS3hSc3gzeE0wZ19QYW9tckJBaE5fLUN3QmRFMzFNMmhGTS1BUzRBT3l5elZ0WjZhdzh4c1NlUHhpUjRMTVZUU1ZfcTduS05RUGJZRFhsMmtKVWZGVktSQTQ2aEZQLWk1QWpZRUdCLUdXM0FpSVgyMkZTUGNCT3BmclRpYlVPWlZtbFpkcDB6dFp3?oc=5",
+   "outlet": "Agerpres (via Google News)",
+   "country": "RO",
+   "date": "2026-12-19"
+  },
+  "L128": {
+   "kind": "new",
+   "candidate": "K16",
+   "id": "c8c4bea9f7c9c19b5368765f3f2f5b3e8bfcd066",
+   "title": "Prüfung von AfD-Verbot: \"Richtigen Zeitpunkt gibt es nie\"",
+   "title_en": "Examining an AfD ban: \"There is never a right time\"",
+   "url": "https://www.zdfheute.de/politik/deutschland/afd-verbot-pruefverfahren-thiele-arbeitsgruppe-100.html",
+   "outlet": "ZDFheute",
+   "country": "DE",
+   "date": "2026-12-18"
+  },
+  "L129": {
+   "kind": "new",
+   "candidate": "K16",
+   "id": "255207369bc1683f3d3a3ff95816cdf0aa0ed377",
+   "title": "Bundesrat beschließt Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens",
+   "title_en": "Bundesrat sets up working group to examine an AfD ban procedure",
+   "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1703854.html",
+   "outlet": "ARD Tagesschau",
+   "country": "DE",
+   "date": "2026-12-18"
+  },
+  "L130": {
+   "kind": "new",
+   "candidate": "K16",
+   "id": "446dafaab265dc78e06476df8daf0aa94e3ac203",
+   "title": "Τα γερμανικά κρατίδια συζητούν μέτρα για την πιθανή απαγόρευση του ακροδεξιού AfD",
+   "title_en": "German states discuss measures over a possible ban of the far-right AfD",
+   "url": "https://www.ertnews.gr/eidiseis/diethni/ta-germanika-kratidia-syzitoun-metra-gia-tin-pithani-apagoreysi-tou-akrodeksiou-afd/",
+   "outlet": "ERT (ertnews)",
+   "country": "EL",
+   "date": "2026-12-18"
+  },
+  "L131": {
+   "kind": "new",
+   "candidate": "K16",
+   "id": "015a39cda747bb75431bbe9c30a7697f5b35eff9",
+   "title": "Bundesrat zu AfD-Prüfverfahren: Lebhafte Debatte - klares Ergebnis",
+   "title_en": "Bundesrat on AfD review: heated debate, clear result",
+   "url": "https://www.tagesschau.de/inland/innenpolitik/afd-pruefverfahren-100.html",
+   "outlet": "ARD Tagesschau",
+   "country": "DE",
+   "date": "2026-12-18"
+  },
+  "L135": {
+   "kind": "new",
+   "candidate": "K18",
+   "id": "1bfc449c7fed314a47cf57fec7caa4bb4f9dc39f",
+   "title": "Bpost onderzoekt cyberbeveiligingsincident: webshops kunnen momenteel geen nieuwe verzendingen aanmaken",
+   "title_en": "Bpost investigates cybersecurity incident; online shops currently cannot create new shipments",
+   "url": "https://vrtnws.be/p.QAbVGpP49",
+   "outlet": "VRT NWS (NL)",
+   "country": "BE",
+   "date": "2026-12-19"
+  },
+  "L136": {
+   "kind": "new",
+   "candidate": "K18",
+   "id": "c842a184d02be38781407233416103568c52d138",
+   "title": "Persoonsgegevens van meer dan 600.000 Belgen gehackt bij FOD Financiën",
+   "title_en": "Personal data of more than 600,000 Belgians hacked at Belgian Federal Public Service Finance",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQzM5eHhpS0NjaDRYbVMybl96R1BRdnc4b1F2SXlwY01ZYlE1bHF6dmQ1Z29KYUIta1hqdHAyWDhwTEExTUY0NXRBMlBlRmdfbDZaeXE0QVVXUkhCSUJRNXc2UC1JS0xrR3ZGMkllNjFIX2RjZ2hYS3ZWRmM1V1hYX0RaeDJSQjZadUZXTUl0bnZlS19RR0RzVjQxb2hMSDlIaXg0Z01tb1JmcERBYjNGdFR5RHRPV29jR05oMW13?oc=5",
+   "outlet": "De Standaard (via Google News)",
+   "country": "BE",
+   "date": "2026-12-19"
+  }
+ },
+ "run": {
+  "candidates": [
+   {
+    "id": "K1",
+    "name": "Russia–Ukraine war",
+    "storyline": "2c7c5f19f567194a5fa16dd76bcd40970293c5b4",
+    "event": null,
+    "rank": 21.05,
+    "trend": "cooling",
+    "outlets": 41,
+    "countries": [
+     "AT",
+     "BE",
+     "BG",
+     "CZ",
+     "DE",
+     "EE",
+     "EL",
+     "FI",
+     "HU",
+     "IT",
+     "LT",
+     "LV",
+     "NL",
+     "PL",
+     "PT",
+     "RO",
+     "SE",
+     "SI",
+     "SK"
+    ],
+    "named": [],
+    "followed": [
+     "ai",
+     "cyberattacks"
+    ],
+    "new": 47
+   },
+   {
+    "id": "K2",
+    "name": "US pressure on Cuba",
+    "storyline": "428f398fd2179ab964050b99cb8c50da2903ffd4",
+    "event": null,
+    "rank": 18.7,
+    "trend": "steady",
+    "outlets": 25,
+    "countries": [
+     "BE",
+     "BG",
+     "CZ",
+     "DE",
+     "DK",
+     "EE",
+     "EL",
+     "ES",
+     "FI",
+     "FR",
+     "PL",
+     "RO",
+     "SE",
+     "SI",
+     "SK"
+    ],
+    "named": [],
+    "followed": [],
+    "new": 28
+   },
+   {
+    "id": "K3",
+    "name": "Russian drone attacks on Black Sea ships",
+    "storyline": "d71a6203f6becb36810adb538b6399f71fc6bf9d",
+    "event": null,
+    "rank": 18.44,
+    "trend": "new",
+    "outlets": 16,
+    "countries": [
+     "AT",
+     "BG",
+     "DE",
+     "EL",
+     "ES",
+     "FR",
+     "HR",
+     "IT",
+     "LV",
+     "NL",
+     "PT",
+     "SK"
+    ],
+    "named": [],
+    "followed": [],
+    "new": 17
+   },
+   {
+    "id": "K4",
+    "name": "Drone strikes on Black Sea merchant ships",
+    "storyline": "042dd2fc3e2bfe76171bfdbec98a90dea44ce156",
+    "event": null,
+    "rank": 17.32,
+    "trend": "new",
+    "outlets": 9,
+    "countries": [
+     "BG",
+     "CZ",
+     "DE",
+     "EL",
+     "FR",
+     "NL",
+     "SK"
+    ],
+    "named": [],
+    "followed": [
+     "cyberattacks"
+    ],
+    "new": 10
+   },
+   {
+    "id": "K5",
+    "name": "Trump threatens troop withdrawal from South Korea",
+    "storyline": "74f32900b8cfb2eab0bd3bf80f03e5f7b12a75b7",
+    "event": null,
+    "rank": 17.08,
+    "trend": "new",
+    "outlets": 11,
+    "countries": [
+     "AT",
+     "CZ",
+     "DK",
+     "EL",
+     "HR",
+     "HU",
+     "IT"
+    ],
+    "named": [],
+    "followed": [],
+    "new": 11
+   },
+   {
+    "id": "K6",
+    "name": "US arms sale to Israel",
+    "storyline": "9e07c81cdbe5e685a0f0926ff0f55e8a8b918fba",
+    "event": null,
+    "rank": 16.47,
+    "trend": "new",
+    "outlets": 13,
+    "countries": [
+     "BE",
+     "CZ",
+     "EL",
+     "FR",
+     "HR",
+     "IT",
+     "LV",
+     "PT",
+     "RO"
+    ],
+    "named": [],
+    "followed": [
+     "ai",
+     "companies"
+    ],
+    "new": 15
+   },
+   {
+    "id": "K7",
+    "name": "Google researcher resigns over AI safety",
+    "storyline": "59f20cfd961389b6cce5578475259aabff624f6a",
+    "event": null,
+    "rank": 16.45,
+    "trend": "new",
+    "outlets": 30,
+    "countries": [
+     "EL",
+     "IT",
+     "RO"
+    ],
+    "named": [],
+    "followed": [
+     "ai",
+     "ai-markets"
+    ],
+    "new": 31
+   },
+   {
+    "id": "K8",
+    "name": "Iran–US tensions in the Strait of Hormuz",
+    "storyline": "b4e7d5f35c71089d73f4083083eae212890fadbb",
+    "event": null,
+    "rank": 16.29,
+    "trend": "cooling",
+    "outlets": 3,
+    "countries": [
+     "NL",
+     "SE"
+    ],
+    "named": [],
+    "followed": [],
+    "new": 4
+   },
+   {
+    "id": "K9",
+    "name": "France's 2027 budget",
+    "storyline": "fde3e8fbe6972aa154762e42c6057d8ea7c80b77",
+    "event": null,
+    "rank": 16.08,
+    "trend": "new",
+    "outlets": 11,
+    "countries": [
+     "AT",
+     "CZ",
+     "EL",
+     "FR",
+     "HR",
+     "NL",
+     "SI"
+    ],
+    "named": [],
+    "followed": [
+     "flemish-budget-cuts"
+    ],
+    "new": 12
+   },
+   {
+    "id": "K10",
+    "name": "French protests over December 19 mobilization",
+    "storyline": "4fc3c79a887dbc915c18a55341473436afeb5cd7",
+    "event": null,
+    "rank": 15.86,
+    "trend": "rising",
+    "outlets": 10,
+    "countries": [
+     "BE",
+     "BG",
+     "FR",
+     "HR",
+     "PT",
+     "RO"
+    ],
+    "named": [],
+    "followed": [
+     "flemish-budget-cuts"
+    ],
+    "new": 13
+   },
+   {
+    "id": "K11",
+    "name": "Balloons that crossed Romania were reportedly launched by Russians in Ukraine. What role the objects detected by radar had",
+    "storyline": null,
+    "event": "9b67cdd5fcebf997482fc91a94eaf77eb98f6915",
+    "rank": 14.58,
+    "trend": "new",
+    "outlets": 2,
+    "countries": [
+     "RO"
+    ],
+    "named": [],
+    "followed": [],
+    "new": 2
+   },
+   {
+    "id": "K12",
+    "name": "Zaluzhny resigns as Ukraine's ambassador",
+    "storyline": "00b2cc8fb8fa16b7dd1478b7294abbafda19fa67",
+    "event": null,
+    "rank": 14.38,
+    "trend": "rising",
+    "outlets": 11,
+    "countries": [
+     "BG",
+     "CZ",
+     "IT",
+     "PL",
+     "RO"
+    ],
+    "named": [],
+    "followed": [],
+    "new": 11
+   },
+   {
+    "id": "K13",
+    "name": "AI-powered cyberattacks and grid security",
+    "storyline": "a29fe1a22d7fd41a94a35a46353f883cf508dfaf",
+    "event": null,
+    "rank": 14.08,
+    "trend": "rising",
+    "outlets": 11,
+    "countries": [
+     "EL"
+    ],
+    "named": [],
+    "followed": [
+     "ai",
+     "cyberattacks"
+    ],
+    "new": 13
+   },
+   {
+    "id": "K14",
+    "name": "Trump to meet North Korean leader Kim Jong-un 'sometime next year'",
+    "storyline": null,
+    "event": "25a35a79f8314a094ae4376cc5e9a427f684953e",
+    "rank": 14.08,
+    "trend": "new",
+    "outlets": 5,
+    "countries": [
+     "ES",
+     "SE",
+     "SK"
+    ],
+    "named": [],
+    "followed": [],
+    "new": 5
+   },
+   {
+    "id": "K15",
+    "name": "Nicușor Dan: The drones that hit commercial ships near Sulina are Russian. Their flight path is the proof. There is no doubt about it",
+    "storyline": null,
+    "event": "01e05c3278d83ac0f3c01f6309ed94db6d1084a8",
+    "rank": 14.08,
+    "trend": "new",
+    "outlets": 2,
+    "countries": [
+     "RO"
+    ],
+    "named": [],
+    "followed": [],
+    "new": 2
+   },
+   {
+    "id": "K16",
+    "name": "Germany's AfD ban proceedings",
+    "storyline": "45f67e3346338f5c4ec23ddc65b37326c35cd852",
+    "event": null,
+    "rank": 13.32,
+    "trend": "cooling",
+    "outlets": 4,
+    "countries": [
+     "DE",
+     "EL",
+     "SE"
+    ],
+    "named": [],
+    "followed": [
+     "spain-housing"
+    ],
+    "new": 9
+   },
+   {
+    "id": "K17",
+    "name": "Nvidia scandal: US sanctions against many companies",
+    "storyline": null,
+    "event": "ad4a60223ca9da050797bd65cb120ceb13ca339b",
+    "rank": 13.11,
+    "trend": "new",
+    "outlets": 4,
+    "countries": [
+     "AT",
+     "DE"
+    ],
+    "named": [],
+    "followed": [
+     "ai",
+     "companies"
+    ],
+    "new": 4
+   },
+   {
+    "id": "K18",
+    "name": "Cyberattacks in Belgium and beyond",
+    "storyline": "c62c03b7015953937140e41d31fc2a4e02846e53",
+    "event": null,
+    "rank": 13.1,
+    "trend": "cooling",
+    "outlets": 6,
+    "countries": [
+     "BE",
+     "LT"
+    ],
+    "named": [],
+    "followed": [
+     "cyberattacks"
+    ],
+    "new": 6
+   }
+  ],
+  "recalled": {
+   "K16": [
+    {
+     "id": "2026-12-18#4",
+     "similarity": 0.767,
+     "how": "direct"
+    }
+   ]
+  },
+  "answers": [
+   [
+    "sentence \"France's parliament passed the 2027 budget, and 70,000 police were deployed for protests o\" has a number (70000) none of its lines gives",
+    "sentence \"A day of protests against high living costs began in France on 19 December, with 70,000 po\" has a number (70000) none of its lines gives"
+   ],
+   []
+  ],
+  "dropped": [
+   {
+    "where": "K10.why_it_matters",
+    "text": "The restrictions affect people in Paris and other cities where gatherings are limited.",
+    "sources": [
+     "E7"
+    ],
+    "why": "Lines say gatherings are limited in city centres, but do not specifically describe effects on Paris residents"
+   }
+  ],
+  "cost_usd": 0.0762
+ }
+}

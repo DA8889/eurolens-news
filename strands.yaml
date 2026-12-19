@@ -66,3 +66,20 @@ strands:
     examples:
       - Chemicals group cuts 300 jobs at its Belgian site
       - Swedish battery maker files for bankruptcy protection
+
+  # The News page's AI tab (owner 2026-12-19): every story with a headline in this strand, worldwide, since AI
+  # moves European economies, rules and security. stories.py writes them to site/ai.json.
+  - id: ai
+    name: Artificial intelligence
+    description: >-
+      Artificial intelligence anywhere in the world: AI models, chatbots and the companies that
+      make them (OpenAI, Anthropic, Google, Meta, Mistral, DeepSeek), chips and chipmakers for AI
+      (Nvidia, AMD, ASML, TSMC) and AI data centres; AI rules and the EU AI Act; AI in
+      government, work, schools, health and the media; AI-made attacks, deepfakes and AI
+      security; AI investment, valuations and jobs. AI must be the subject: a story that only
+      mentions an app, a robot vacuum or "smart" devices, or a general tech or market report,
+      belongs to no strand.
+    examples:
+      - Nvidia shares fall after US curbs chip sales to China
+      - Brussels delays rules for general-purpose AI models
+      - Hackers use AI tool to break into hospital systems

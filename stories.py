@@ -16,8 +16,9 @@ run's storyline it shares most events with; a new one takes its first event's id
 AI only phrases (Haiku): event titles and strand headlines are translated to English once
 (events/en/YYYY-MM.jsonl), and each storyline of 2+ events is named from its events' English
 titles (prompts/story_name_v1.txt), renamed only once it has doubled in size. Storylines
-with enough headlines get a short summary from summarize.py. Costs go to scores/costs.jsonl,
-under score.py's daily budget.
+with enough headlines get a short summary from summarize.py, and every line the site lists gets a
+standfirst from standfirst.py (owner 2026-12-19). Costs go to scores/costs.jsonl, under score.py's
+daily budget.
 
 Sections: each shown event is put once in one of eight site sections (SECTION_IDS) by Haiku,
 from its English title and two more of its headlines (prompts/sections_v1.txt), and kept in
@@ -27,10 +28,17 @@ asked: the section most of its headlines fall in (story_section).
 
 Outputs:
     site/events.json                 cluster.py's file; each event also gets "title_en", its
-                                     "section" once known and, when its storyline has 2+ events,
-                                     "storyline"
+                                     "section" once known, when its storyline has 2+ events,
+                                     "storyline", and when it stands alone, its "standfirst"
+    site/ai.json                     the AI tab (owner 2026-12-19): events with half or more of
+                                     their headlines tagged "ai" (twice, tag.py), and 2+ outlets
+                                     or relevance 6+ (ai_events), as in events.json (deployed)
+    site/people.json                 the people named in the events listed here (people.py, owner
+                                     2026-12-19): each person's developing storylines and other
+                                     events, for the News search (deployed)
     site/stories.json                storylines of 2+ events seen in the last 7 days, each with
-                                     its summary or null and its section (as are its events), and
+                                     its summary and standfirst or null and its section (as are its
+                                     events), and
                                      the strands you follow with their tagged headlines (deployed)
     site/story/<id>.json             each of those storylines' events with their headlines per
                                      day and their headlines (deployed)
@@ -49,6 +57,7 @@ import math
 import os
 import re
 import time
+from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 
@@ -56,6 +65,8 @@ import numpy as np
 
 import cluster
 import pair_news
+import people
+import standfirst
 import summarize
 from collect import ARCHIVE, ROOT, SCORES, SITE, iso, read_archive, read_tags, tidy_title
 from score import (COSTS, DAILY_BUDGET, MODEL, WORKERS, Meter, chat, gloss, parse_json, spent_today,
@@ -72,6 +83,8 @@ SECTION_PROMPT = "sections_v1"
 SECTION_IDS = ("politics", "economy", "security", "energy", "migration", "tech", "society", "culture")
 SECTION_CHUNK = 40
 RUN_BUDGET = 0.05
+AI_MAX = 60            # the AI tab's events (site/ai.json, owner 2026-12-19)
+AI_MERGE = THRESHOLD   # AI events this alike are one story in several languages: the AI tab lists them as one
 CACHE = ROOT / ".events_cache"
 CENTRES = CACHE / "centres.npz"
 STATE = CACHE / "stories.json"
@@ -544,6 +557,45 @@ def detail(s, records, english):
     return {"id": s["id"], "events": events}
 
 
+def ai_events(events, centres=None):
+    """The AI tab's events (owner 2026-12-19), best first: those AI is the subject of (half or more of their
+    headlines tagged AI, cluster.AI_STRAND) with 2 or more outlets or relevance 6 or more, so a single outlet's
+    strong AI story is listed too. With `centres` ({event id: unit vector}), an event within AI_MERGE of a better
+    one is folded into it first: a story told in several languages is one line, with all its headlines. The AI
+    tab's smaller events never reach a storyline (load_records takes shown events only), so nothing else joins them.
+
+    >>> m = lambda i, c, sig=5: {"id": i, "source_name": i, "source_country_raw": c, "significance": sig, "fetched_at": i}
+    >>> ev = lambda i, out, rel, rank, ms: {"id": i, "ai": True, "outlets": out, "relevance": rel, "significance": 5,
+    ...     "rank": rank, "first_seen": "1", "last_seen": "2", "days": {"2026-12-19": len(ms)}, "members": ms,
+    ...     "countries": sorted({x["source_country_raw"] for x in ms})}
+    >>> evs = [ev("a", 1, 8, 6, [m("a1", "DE")]), ev("b", 1, 5, 5, [m("b1", "FR")]), ev("d", 2, 3, 4, [m("d1", "IT"), m("d2", "IT")]),
+    ...        {"id": "c", "ai": False, "outlets": 9, "relevance": 9, "rank": 9}]
+    >>> [e["id"] for e in ai_events(evs)]
+    ['a', 'd']
+    >>> got = ai_events(evs, {"a": np.array([1.0, 0]), "b": np.array([0.8, 0.6]), "d": np.array([0.0, 1])})
+    >>> [(e["id"], e["outlets"], e["countries"], e["rank"]) for e in got]
+    [('a', 2, ['DE', 'FR'], 6.0), ('d', 2, ['IT'], 4)]
+    """
+    kept = []
+    for e in (e for e in events if e.get("ai")):
+        lead = next((k for k in kept if centres and centres[k["id"]] @ centres[e["id"]] >= AI_MERGE), None)
+        if lead is None:
+            kept.append(e)
+            continue
+        members = sorted(lead["members"] + e["members"], key=lambda m: (-m["significance"], m["fetched_at"]))
+        countries = sorted({m["source_country_raw"] for m in members} - set(cluster.NOT_COUNTRIES))
+        significance = max(lead["significance"], e["significance"])
+        kept[kept.index(lead)] = {
+            **lead, "members": members, "articles": len(members), "countries": countries,
+            "outlets": len({cluster.outlet_key(m["source_name"]) for m in members}),
+            "relevance": max(lead["relevance"], e["relevance"]), "significance": significance,
+            "first_seen": min(lead["first_seen"], e["first_seen"]), "last_seen": max(lead["last_seen"], e["last_seen"]),
+            "days": dict(sorted((Counter(lead["days"]) + Counter(e["days"])).items())),
+            "rank": cluster.rank(significance, countries)}
+    kept.sort(key=lambda e: (-e["rank"], -e.get("articles", 0), e["id"]))
+    return [e for e in kept if e["outlets"] >= 2 or e["relevance"] >= 6][:AI_MAX]
+
+
 def run(now, threshold=THRESHOLD, save=True):
     """Events, then storylines; with `save`, also English titles and names (Haiku).
     Returns (storylines, merged events, this run's events, English titles, meter)."""
@@ -556,6 +608,9 @@ def run(now, threshold=THRESHOLD, save=True):
     events = cluster.build_events(items, vecs, cluster.group(vecs, cluster.THRESHOLD))
     if save:
         cluster.write(now, events, time.monotonic() - t0)
+    row = {r["id"]: i for i, r in enumerate(items)}
+    centres = {e["id"]: unit(vecs[[row[m["id"]] for m in e["members"]]].mean(axis=0)) for e in events if e["ai"]}
+    ai = ai_events(events, centres)
     records = load_records(now, events)
     groups = merge(records)
     merged = merged_events(records, groups)
@@ -568,16 +623,17 @@ def run(now, threshold=THRESHOLD, save=True):
     multi = [s for s in stories if s["n_events"] >= 2]
     if save:
         current = [e for e in events if e["shown"]][:cluster.SHOW_MAX]
+        current += [e for e in ai if e["id"] not in {c["id"] for c in current}]
         english = translate(now, english, [(e["title_id"], e["title"], e["lang"]) for e in current]
                             + [(e["title_id"], e["title"], e["lang"])
                                for s in multi[:SHOW_MAX] for e in s["events"][:EVENTS_PER_STORY]], meter)
         name_stories(multi, english, meter)
     print(f"stories: {len(records)} event records -> {len(merged)} events -> {len(stories)} storylines "
           f"({len(multi)} with 2+ events); {embedded} centres from titles; {time.monotonic() - t0:.0f}s")
-    return stories, merged, events, english, meter
+    return stories, merged, events, english, meter, ai
 
 
-def write(now, stories, events, english, meter):
+def write(now, stories, events, english, meter, ai):
     multi = [s for s in stories if s["n_events"] >= 2]
     recent = iso(now - timedelta(days=DEVELOPING_DAYS))
     developing = [s for s in multi if s["last_seen"] >= recent][:SHOW_MAX]
@@ -587,13 +643,28 @@ def write(now, stories, events, english, meter):
                                read_sections(now), english, meter)
     path = SITE / "events.json"
     site_events = json.loads(path.read_text(encoding="utf-8"))
-    for e in site_events["events"]:
+    # The AI tab's events (owner 2026-12-19), from all of this run's events, not only those shown
+    ai = [{k: v for k, v in e.items() if k not in ("shown", "ai")} for e in ai]
+    for e in site_events["events"] + ai:
         s = story_of.get(e["id"])
         e["title_en"] = english_title(e, english)
         e["section"] = sections.get(e["id"])
         if s:
             e["storyline"], e["storyline_name"] = s["id"], s.get("name")
+    # Standfirsts (standfirst.py) for the lines the site lists: each developing storyline, and each event that stands
+    # alone in events.json or ai.json (as the app groups them: by storyline)
+    alone = [e for es in (site_events["events"], ai) for e in es
+             if sum(1 for x in es if (x.get("storyline") or x["id"]) == (e.get("storyline") or e["id"])) == 1]
+    lines = ([standfirst.story_line(s, s.get("name") or english_title(s["events"][0], english)) for s in developing]
+             + [standfirst.event_line(e, e["title_en"]) for e in alone])
+    written = standfirst.update(now, list({ln["key"]: ln for ln in lines}.values()))
+    story_sf = {s["id"]: written.get(standfirst.story_line(s, "")["key"]) for s in developing}
+    for e in alone:
+        e["standfirst"] = written.get(standfirst.event_line(e, "")["key"])
     path.write_text(json.dumps(site_events, ensure_ascii=False), encoding="utf-8")
+    (SITE / "ai.json").write_text(json.dumps(
+        {"updated": iso(now), "window_hours": cluster.WINDOW_HOURS, "strand": cluster.AI_STRAND, "events": ai},
+        ensure_ascii=False), encoding="utf-8")
     strands = strands_view(now, stories, english, meter, True)
     summaries = summarize.update(now, developing)
     # Counts from the headlines themselves, so a storyline's line, its header and its Coverage
@@ -609,8 +680,23 @@ def write(now, stories, events, english, meter):
             s["articles"], s["countries"] = n, countries
     (SITE / "stories.json").write_text(json.dumps(
         {"updated": iso(now), "days": DAYS, "threshold": THRESHOLD, "developing_days": DEVELOPING_DAYS,
-         "storylines": [public(s, english, summaries[s["id"]], sections) for s in developing], "strands": strands},
+         "storylines": [{**public(s, english, summaries[s["id"]], sections), "standfirst": story_sf[s["id"]]} for s in developing],
+         "strands": strands},
         ensure_ascii=False), encoding="utf-8")
+    # People named in the events the site lists (people.py, owner 2026-12-19), for the News search: a person's
+    # line is the developing storyline of an event naming them, else that event
+    in_story = {s["id"] for s in developing}
+    units = {f"e:{e['id']}": {"key": f"e:{e['id']}", "title": e["title_en"], "ids": [m["id"] for m in e["members"]],
+                              "line": ("storylines", e["storyline"]) if e.get("storyline") in in_story else ("events", e["id"])}
+             for e in site_events["events"] + ai}
+    units.update({f"s:{s['id']}:{e['id']}": {"key": f"s:{s['id']}:{e['id']}", "title": english_title(e, english),
+                                             "ids": e["member_ids"], "line": ("storylines", s["id"])}
+                  for s in developing for e in s["events"][:EVENTS_PER_STORY]})
+    named = people.update(now, list(units.values()))
+    (SITE / "people.json").write_text(json.dumps(
+        {"updated": iso(now), "days": DEVELOPING_DAYS,
+         "people": people.index([(n, *units[k]["line"]) for k, names in named.items() for n in names])},
+        ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     # one file per storyline, fetched only when someone opens it; drop storylines no longer shown
     folder = SITE / "story"
     folder.mkdir(exist_ok=True)
@@ -670,7 +756,7 @@ def review(now, thresholds, budget, pick=None):
 
     rows, results = [], {}
     for t in thresholds:
-        stories, merged, events, english, meter = run(now, t, save=False)
+        stories, merged, events, english, meter, _ = run(now, t, save=False)
         multi = [s for s in stories if s["n_events"] >= 2]
         top = multi[:30]
         english = translate(now, english, [(e["title_id"], e["title"], e["lang"]) for s in top for e in s["events"][:15]],
@@ -755,8 +841,8 @@ def main():
         return
     got = run(now)
     if got:
-        stories, merged, events, english, meter = got
-        write(now, stories, events, english, meter)
+        stories, merged, events, english, meter, ai = got
+        write(now, stories, events, english, meter, ai)
 
 
 if __name__ == "__main__":

@@ -71,6 +71,9 @@ AXIS_B = {
     "B_trade": '(tariff OR tariffs OR sanctions OR "trade deal") (Europe OR European)',
     "B_energy": "(energy OR gas OR oil OR LNG) (Europe OR European)",
     "B_migration": "(migration OR migrants OR asylum OR refugees) (Europe OR European)",
+    # The News page's AI tab (owner 2026-12-19): AI, its companies and chips, as they bear on Europe. GDELT is
+    # probed only; collection does not read it.
+    "B_ai": '("artificial intelligence" OR Nvidia OR OpenAI OR Anthropic OR semiconductor OR chipmaker OR "AI Act") (Europe OR European)',
 }
 QUERIES = {**AXIS_A, **AXIS_B}
 

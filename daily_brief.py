@@ -11,7 +11,7 @@ Run after stories.py, from its site files (stories.json, events.json, story/). S
    in the last HOURS; ranked by the best significance and relevance among those headlines, their outlets and
    countries (`rank`); coverage new, rising, steady or cooling against the HOURS before; FOLLOWED when one of them
    is in a strand you follow (tags/). The top CANDIDATES, plus up to FOLLOWED_EXTRA followed ones below them.
-2. Lines, as the prompt (prompts/daily_brief_v1.txt) describes: NEW (L), the last HOURS' headlines, in English
+2. Lines, as the prompt (prompts/daily_brief_v2.txt) describes: NEW (L), the last HOURS' headlines, in English
    (stories.translate fills a missing title, Haiku); EARLIER (E), from memory (below); VISUALS (V), EuroLens
    pages for the story (the pair page of a pair its headlines are tagged with, the Economies page of the country
    they name most); CONTEXT (C), dates ahead in fixed wording from EuroLens's calendar (--context, the eurolens
@@ -67,7 +67,7 @@ from country_codes import NAMES
 from pairs import read_pairtags
 from score import MODEL as HAIKU, WORKERS, Meter, chat, parse_json, strip_em_dashes, title_key
 
-PROMPT = "daily_brief_v1"
+PROMPT = "daily_brief_v2"   # v2 (owner 2026-12-19): FOLLOWED never earns a place; a bar for "also"
 CHECK_PROMPT = summarize.CHECK_PROMPT
 MEMORY_PROMPT = "memory_check_v1"
 WRITER = "anthropic/claude-sonnet-5.5"
@@ -98,6 +98,8 @@ NAME_STOP = set("the a an in on of for to and with after over as at by from new 
 RECALL_K = 8
 PER_WEEK = 2
 ROUNDS = 3
+WRITER_TOKENS = 32000   # a whole brief: its first answer on 18 Dec used 15,963 (12,009 of them thinking)
+FIX_TOKENS = 8000       # rewriting a few sentences
 SENTENCE_MAX = 35
 TITLE_MAX = 14          # the prompt asks for 12
 WORDS_MAX = 1300
@@ -492,6 +494,34 @@ def sentences(data):
     return out
 
 
+def sentence_problems(s, sources, numbers_in):
+    """What one sentence ({"text", "sources"}) breaks, each problem starting 'sentence "'."""
+    text = strip_em_dashes(" ".join(s["text"].split()))
+    q = f'sentence "{text[:90]}"'
+    out = []
+    cites = [x for x in s.get("sources") or [] if isinstance(x, str)]
+    if not cites:
+        out.append(f"{q} cites no line")
+    for x in cites:
+        if x not in sources:
+            out.append(f"{q} cites {x}, which is not a line")
+        elif sources[x]["kind"] == "visual":
+            out.append(f'{q} cites {x}, a visual: put it in "visual", cite lines')
+    have = set().union(*(numbers_in.get(x, set()) for x in cites)) if cites else set()
+    extra = summarize.numbers(text) - have
+    if extra:
+        out.append(f"{q} has a number ({', '.join(sorted(extra))}) none of its lines gives")
+    for w in JUDGING.findall(QUOTED.sub("", text)):
+        out.append(f'{q} uses "{w[0] if isinstance(w, tuple) else w}", a judging word: drop it or attribute it')
+    if RELATIVE.search(text):
+        out.append(f'{q} says "{RELATIVE.search(text).group(0)}": write the date')
+    if LINE_ID.search(text):
+        out.append(f"{q} names a line id in its text")
+    if words(text) > SENTENCE_MAX:
+        out.append(f"{q} has {words(text)} words; at most {SENTENCE_MAX}")
+    return out
+
+
 def problems(data, sources, cand_ids, numbers_in):
     """What breaks the prompt's rules, in words the writer is sent back. [] when the answer is fine.
 
@@ -519,29 +549,8 @@ def problems(data, sources, cand_ids, numbers_in):
         if not isinstance(s, dict) or not isinstance(s.get("text"), str) or not s["text"].strip():
             out.append(f"a sentence in {where} is not {{\"text\", \"sources\"}}")
             continue
-        text = strip_em_dashes(" ".join(s["text"].split()))
-        q = f'sentence "{text[:90]}"'
-        total += words(text)
-        cites = [x for x in s.get("sources") or [] if isinstance(x, str)]
-        if not cites:
-            out.append(f"{q} cites no line")
-        for x in cites:
-            if x not in sources:
-                out.append(f"{q} cites {x}, which is not a line")
-            elif sources[x]["kind"] == "visual":
-                out.append(f'{q} cites {x}, a visual: put it in "visual", cite lines')
-        have = set().union(*(numbers_in.get(x, set()) for x in cites)) if cites else set()
-        extra = summarize.numbers(text) - have
-        if extra:
-            out.append(f"{q} has a number ({', '.join(sorted(extra))}) none of its lines gives")
-        for w in JUDGING.findall(QUOTED.sub("", text)):
-            out.append(f'{q} uses "{w[0] if isinstance(w, tuple) else w}", a judging word: drop it or attribute it')
-        if RELATIVE.search(text):
-            out.append(f'{q} says "{RELATIVE.search(text).group(0)}": write the date')
-        if LINE_ID.search(text):
-            out.append(f"{q} names a line id in its text")
-        if words(text) > SENTENCE_MAX:
-            out.append(f"{q} has {words(text)} words; at most {SENTENCE_MAX}")
+        total += words(strip_em_dashes(" ".join(s["text"].split())))
+        out += sentence_problems(s, sources, numbers_in)
     for n, it in enumerate(data["items"], 1):
         if not isinstance(it, dict):
             out.append(f"item {n} is not an object")
@@ -569,12 +578,72 @@ def problems(data, sources, cand_ids, numbers_in):
     return list(dict.fromkeys(out))
 
 
+def swap(data, new):
+    """`data` with each sentence whose id() is in `new` replaced by its list of sentences (none drops it); an
+    "also" line's candidate carries over, and an "open" keeps only the first.
+
+    >>> a, b = {"text": "A.", "sources": ["L1"]}, {"text": "B.", "sources": ["L2"], "candidate": "K1"}
+    >>> d = {"bottom_line": [a], "items": [{"open": None}], "also": [b]}
+    >>> swap(d, {id(a): [], id(b): [{"text": "B1.", "sources": ["L2"]}, {"text": "B2.", "sources": ["L2"]}]})["also"]
+    [{'candidate': 'K1', 'text': 'B1.', 'sources': ['L2']}, {'candidate': 'K1', 'text': 'B2.', 'sources': ['L2']}]
+    >>> d["bottom_line"]
+    []
+    """
+    def one(ss):
+        out = []
+        for s in ss:
+            if id(s) not in new:
+                out.append(s)
+                continue
+            out += [{k: s[k] for k in ("candidate",) if k in s} | x for x in new[id(s)]]
+        return out
+
+    data["bottom_line"] = one(data["bottom_line"])
+    for it in data["items"]:
+        for f in FIELDS:
+            it[f] = one(it.get(f) or [])
+        if isinstance(it.get("open"), dict):
+            it["open"] = (one([it["open"]]) or [None])[0]
+    data["also"] = one(data.get("also") or [])
+    return data
+
+
+def fix_sentences(system, data, sources, numbers_in, meter):
+    """`data` with the sentences that break a rule rewritten from their own cited lines, in one small request
+    instead of a whole new brief. Unchanged if the answer is unusable."""
+    bad = [(s, ps) for _, _, s in sentences(data) if (ps := sentence_problems(s, sources, numbers_in))]
+    parts = []
+    for k, (s, ps) in enumerate(bad, 1):
+        cites = [x for x in s.get("sources") or [] if x in sources and sources[x]["kind"] != "visual"]
+        parts.append(f"S{k}. {s['text']}\nBREAKS\n" + "\n".join(f"- {p}" for p in ps) + "\nITS LINES\n"
+                     + "\n".join(f"{x} | {source_text(sources, x)}" for x in cites))
+    user = ("You are not writing the brief this time. Some sentences of a brief you wrote break the rules. Rewrite each "
+            "so it keeps every rule, using only the lines given under it, cited by their ids. You may split a "
+            "sentence in two, or drop it if its lines cannot support it. Answer with one JSON object and nothing "
+            'else: {"S1": [{"text": "...", "sources": ["L3"]}], "S2": []}\n\n' + "\n\n".join(parts))
+    content, finish, usage = chat(WRITER, system, user, FIX_TOKENS, reasoning=None)
+    meter.add(usage)
+    try:
+        got = parse_json(content) if finish != "length" else None
+    except (ValueError, json.JSONDecodeError):
+        got = None
+    if not isinstance(got, dict):
+        return data
+    new = {}
+    for k, (s, _) in enumerate(bad, 1):
+        v = got.get(f"S{k}")
+        if isinstance(v, list) and all(isinstance(x, dict) and isinstance(x.get("text"), str) and isinstance(x.get("sources"), list) for x in v):
+            new[id(s)] = [{"text": x["text"], "sources": [y for y in x["sources"] if isinstance(y, str)]} for x in v[:2]]
+    return swap(data, new)
+
+
 def write_brief(system, user, sources, cand_ids, meter):
-    """The writer's checked answer, or None after ROUNDS failed answers; and the problems of each failed one."""
+    """The writer's checked answer, or None after ROUNDS failed answers; and the problems of each failed one. When
+    only single sentences break the rules, those are rewritten (a few cents less than a whole new brief)."""
     numbers_in = {i: summarize.numbers(source_text(sources, i)) for i in sources}
     ask, history = user, []
     for _ in range(ROUNDS):
-        content, finish, usage = chat(WRITER, system, ask, 16000, reasoning=None)
+        content, finish, usage = chat(WRITER, system, ask, WRITER_TOKENS, reasoning=None)
         meter.add(usage)
         try:
             data = parse_json(content) if finish != "length" else None
@@ -585,6 +654,14 @@ def write_brief(system, user, sources, cand_ids, meter):
         print(f"brief: writer answer {len(history)}: {len(found)} problems", flush=True)
         if not found:
             return data, history
+        if data is not None and all(p.startswith('sentence "') for p in found):
+            data = fix_sentences(system, data, sources, numbers_in, meter)
+            found = problems(data, sources, cand_ids, numbers_in)
+            history.append(found)
+            print(f"brief: after rewriting those sentences: {len(found)} problems", flush=True)
+            if not found:
+                return data, history
+            content = json.dumps(data, ensure_ascii=False)
         ask = (user + "\n\nYOUR LAST ANSWER\n" + (content or "")[:20000] + "\n\nIT BREAKS THESE RULES; ANSWER AGAIN "
                "WITH THE WHOLE BRIEF, FIXED:\n" + "\n".join(f"- {p}" for p in found[:40]))
     return None, history
